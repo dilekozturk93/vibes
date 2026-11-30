@@ -22,7 +22,7 @@ import static com.google.common.base.Preconditions.checkNotNull;
  * original FTS and whose edges represent contiguous transition pairs.
  *
  * <p>This is the FTS analog of the ESG-Fx-side
- * {@code TransformedESGFxGenerator} used in the user's prior published
+ * {@code TransformedESGFxGenerator} used in the earlier
  * study for triple-coverage. The construction here is the L=2 case
  * (pairs); higher coverage levels would iterate the same construction.
  *
@@ -119,7 +119,7 @@ import static com.google.common.base.Preconditions.checkNotNull;
  * {@link be.vibes.testgeneration.conversion.MxeToFtsConverter} as the
  * FTS-side counterpart of the ESG-Fx-side {@code "]" -> "["} rewiring
  * (see {@code SequenceESGFxTransformer.transformIncludingShorterSequences}
- * in the user's prior ESG-Fx codebase, where pseudo {@code "]"} is
+ * in the earlier ESG-Fx codebase, where pseudo {@code "]"} is
  * preserved as an edge endpoint via two split edges {@code (start, r)}
  * and {@code (r, end)} so the back-to-start structure remains
  * traversable). Without keeping {@code __end__}, SPLs whose every event

@@ -51,7 +51,7 @@ import static com.google.common.base.Preconditions.checkNotNull;
  * display, restoring methodologically fair comparison with pair coverage.
  *
  * <p>For now the generator REQUIRES that the projected FTS is strongly
- * connected. The user's currently bundled SPLs (SVM, eMail, Elevator,
+ * connected. The currently bundled SPLs (SVM, eMail, Elevator,
  * BankAccountv2, SAS) all satisfy this. Should that fail, the generator
  * throws.
  */
@@ -87,6 +87,18 @@ public final class TransitionCoverageGenerator {
         // SCC repair: a projected FTS is typically not strongly connected;
         // keep only the SCC containing the initial state.
         FeaturedTransitionSystem repaired = InitialSccFilter.keepInitialScc(projected);
+        return generateForProduct(repaired, testCaseBaseId);
+    }
+
+    /**
+     * Generates the all-transitions suite of a product-level model that is already
+     * projected (and reduced to the strongly connected component of its initial state),
+     * so that a caller can time the projection and the generation separately.
+     */
+    public static List<TestCase> generateForProduct(FeaturedTransitionSystem repaired,
+                                                    String testCaseBaseId) {
+        checkNotNull(repaired, "Product-level model may not be null");
+        checkNotNull(testCaseBaseId, "Test case base id may not be null");
         if (!StronglyConnectedComponents.isStronglyConnected(repaired)) {
             throw new IllegalStateException(
                     "Post-repair FTS for suite '" + testCaseBaseId

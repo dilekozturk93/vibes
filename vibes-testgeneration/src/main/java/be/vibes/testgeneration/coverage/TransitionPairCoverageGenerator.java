@@ -141,6 +141,19 @@ public final class TransitionPairCoverageGenerator {
         FeaturedTransitionSystem repaired = InitialSccFilter.keepInitialScc(projected);
         long t1 = System.nanoTime();
         if (timings != null) timings.projectionAndRepairNanos = t1 - t0;
+        return generateForProduct(repaired, testCaseBaseId, timings);
+    }
+
+    /**
+     * Generates the all-transition-pairs suite of a product-level model that is already
+     * projected (and reduced to the strongly connected component of its initial state).
+     * The projection time of {@code timings} is left as the caller set it.
+     */
+    public static List<TestCase> generateForProduct(FeaturedTransitionSystem repaired,
+                                                    String testCaseBaseId,
+                                                    Timings timings) {
+        checkNotNull(repaired, "Product-level model may not be null");
+        checkNotNull(testCaseBaseId, "Test case base id may not be null");
 
         long t2 = System.nanoTime();
         PairGraphTransformer.Result pgResult = PairGraphTransformer.transform(repaired);

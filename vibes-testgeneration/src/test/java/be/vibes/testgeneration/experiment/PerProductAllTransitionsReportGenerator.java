@@ -501,7 +501,7 @@ public final class PerProductAllTransitionsReportGenerator {
     /**
      * Collapses any embedded whitespace (newlines, tabs, multiple spaces) in
      * an action name down to a single space. Some MXE files carry literal
-     * newlines inside event labels (the user authors them in mxGraph with
+     * newlines inside event labels (they are written in mxGraph with
      * Shift-Enter for visual word-wrap); displaying these verbatim breaks the
      * "a -&gt; b -&gt; c" formatting. This is a pure-rendering normalization;
      * the underlying FTS keeps the raw action name (and so does coverage

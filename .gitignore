@@ -9,7 +9,6 @@ target/
 **/**/nbproject/
 .idea/
 *.iml
-.claude/
 .vscode/
 **/bin/
 vibes-example/*.dot

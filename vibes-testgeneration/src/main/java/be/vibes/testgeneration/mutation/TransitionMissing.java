@@ -15,7 +15,7 @@ import java.util.List;
  * that transition removed.
  *
  * <p>This is the FTS analog of the ESG-Fx-side {@code EdgeOmitter} used in
- * the user's prior published study and is one of the two operators
+ * the earlier ESG-Fx study and is one of the two operators
  * referenced by the ICTSS abstract.
  *
  * <p>Mutant keys are formatted as {@code "TM_<source>__<action>__<target>"},

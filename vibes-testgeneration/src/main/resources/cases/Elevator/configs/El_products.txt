@@ -1,0 +1,45 @@
+P0001: <FirefighterService, ControlButtons, Alarm>:3 features
+P0002: <FirefighterService, ControlButtons, Intercom>:3 features
+P0003: <FirefighterService, ControlButtons, Alarm, Intercom>:4 features
+P0004: <FirefighterService, ControlButtons, Intercom, ManualDoorControl>:4 features
+P0005: <FirefighterService, ControlButtons, Alarm, ManualDoorControl>:4 features
+P0006: <FirefighterService, ControlButtons, Alarm, Intercom, ManualDoorControl>:5 features
+P0007: <ControlButtons, Intercom, CardReader, ManualDoorControl>:4 features
+P0008: <ControlButtons, Alarm, CardReader>:3 features
+P0009: <ControlButtons, Intercom, CardReader>:3 features
+P0010: <ControlButtons, Alarm, Intercom, CardReader>:4 features
+P0011: <ControlButtons, Alarm, Intercom, CardReader, ManualDoorControl>:5 features
+P0012: <ControlButtons, Alarm, CardReader, ManualDoorControl>:4 features
+P0013: <ControlButtons, Intercom, MobileKey, ManualDoorControl>:4 features
+P0014: <ControlButtons, Alarm, MobileKey>:3 features
+P0015: <ControlButtons, Intercom, MobileKey>:3 features
+P0016: <ControlButtons, Alarm, Intercom, MobileKey>:4 features
+P0017: <ControlButtons, Alarm, Intercom, MobileKey, ManualDoorControl>:5 features
+P0018: <ControlButtons, Alarm, MobileKey, ManualDoorControl>:4 features
+P0019: <ControlButtons, Intercom, ManualDoorControl, PinPad>:4 features
+P0020: <ControlButtons, Alarm, PinPad>:3 features
+P0021: <ControlButtons, Intercom, PinPad>:3 features
+P0022: <ControlButtons, Alarm, Intercom, PinPad>:4 features
+P0023: <ControlButtons, Alarm, Intercom, ManualDoorControl, PinPad>:5 features
+P0024: <ControlButtons, Alarm, ManualDoorControl, PinPad>:4 features
+P0025: <ControlButtons, Intercom, ManualDoorControl, ExecutiveFloor, PinPad>:5 features
+P0026: <ControlButtons, Alarm, CardReader, ExecutiveFloor>:4 features
+P0027: <ControlButtons, Intercom, CardReader, ExecutiveFloor>:4 features
+P0028: <ControlButtons, Alarm, Intercom, CardReader, ExecutiveFloor>:5 features
+P0029: <ControlButtons, Intercom, CardReader, ManualDoorControl, ExecutiveFloor>:5 features
+P0030: <ControlButtons, Alarm, CardReader, ManualDoorControl, ExecutiveFloor>:5 features
+P0031: <ControlButtons, Alarm, Intercom, CardReader, ManualDoorControl, ExecutiveFloor>:6 features
+P0032: <ControlButtons, Intercom, MobileKey, ManualDoorControl, ExecutiveFloor>:5 features
+P0033: <ControlButtons, Alarm, MobileKey, ExecutiveFloor>:4 features
+P0034: <ControlButtons, Intercom, MobileKey, ExecutiveFloor>:4 features
+P0035: <ControlButtons, Alarm, Intercom, MobileKey, ExecutiveFloor>:5 features
+P0036: <ControlButtons, Alarm, Intercom, MobileKey, ManualDoorControl, ExecutiveFloor>:6 features
+P0037: <ControlButtons, Alarm, MobileKey, ManualDoorControl, ExecutiveFloor>:5 features
+P0038: <ControlButtons, Alarm, Intercom, ManualDoorControl, ExecutiveFloor, PinPad>:6 features
+P0039: <ControlButtons, Alarm, ExecutiveFloor, PinPad>:4 features
+P0040: <ControlButtons, Intercom, ExecutiveFloor, PinPad>:4 features
+P0041: <ControlButtons, Alarm, Intercom, ExecutiveFloor, PinPad>:5 features
+P0042: <ControlButtons, Alarm, ManualDoorControl, ExecutiveFloor, PinPad>:5 features
+Total Valid Products in SPL: 42
+Total Sampled Products: 42
+--------------------------------------------------

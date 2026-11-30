@@ -82,6 +82,18 @@ public final class StateCoverageGenerator {
         FeaturedTransitionSystem projected =
                 FExpressionPreservingProjection.project(fts, product);
         FeaturedTransitionSystem repaired = InitialSccFilter.keepInitialScc(projected);
+        return generateForProduct(repaired, testCaseBaseId);
+    }
+
+    /**
+     * Generates the all-states suite of a product-level model that is already projected
+     * (and reduced to the strongly connected component of its initial state), so that a
+     * caller can time the projection and the generation separately.
+     */
+    public static List<TestCase> generateForProduct(FeaturedTransitionSystem repaired,
+                                                    String testCaseBaseId) {
+        checkNotNull(repaired, "Product-level model may not be null");
+        checkNotNull(testCaseBaseId, "Test case base id may not be null");
 
         List<Transition> walk = computeStateCoverageWalk(repaired);
 

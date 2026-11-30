@@ -1,0 +1,419 @@
+P001: <Gar, HS, Bd, R1b, Ss, UnT, Sta, In, NAG, Rr, Ches, DSt, DBu, AC, Ord, Shi, PO, Me, SS, LA, CCh, ASta>:22 features
+P002: <Th, HS, NK, Tbc, Ss, UnT, Sta, In, NAG, Go, Cuf, DBu, Ord, Shi, PO, Me, AS, AA, ACh, CSta>:20 features
+P003: <Mcm, HS, Bd, Tbc, Ss, Tu, Np, In, YD, MG, Ches, DSt, CBu, DCu, RB, Ord, Shi, PO, Me, AS, TA, SCh, SSta>:23 features
+P004: <To, HS, Bd, Sc2b, Ls, Tu, Np, In, NAG, Cop, Cuf, OCu, CBu, DC, WB, Ord, Shi, PO, Me, AS, LA, SCh, ASta>:23 features
+P005: <Ben, HS, Rc, Sc1b, Ls, UnT, Sta, In, BAB, MB, Ches, CBu, IC, ICu, BluB, Ord, Shi, PO, Me, StS, AA, SCh, ASta>:23 features
+P006: <Har, HS, Suc, R1b, Ls, Tu, Np, In, BAB, Cop, Ches, CBu, AC, WB, Ord, Shi, PO, Me, StS, LA, SCh, SSta>:22 features
+P007: <Cha, HS, Wc, Sc2b, Ss, Tu, Sta, In, YD, Rr, Cuf, ASt, CBu, ACu, RB, Ord, Shi, PO, Me, StS, TA, CCh, CSta>:23 features
+P008: <Marv, HS, Bd, Sc1b, Ss, UnT, Np, In, BAB, LB, Cuf, ASt, CBu, DC, ACu, BluB, Ord, Shi, PO, Me, SS, AA, ACh, CSta>:24 features
+P009: <Kayc, HS, NK, Ds, Ss, Tu, Sta, In, BAB, Go, Cuf, OCu, DBu, AC, ACu, Ord, Shi, PO, Me, AS, AA, SCh, CSta>:23 features
+P010: <Reg, HS, Kc, Sc1b, Ss, Tu, Sta, In, BAB, Bla, Cuf, DSt, DBu, IC, ACu, Ord, Shi, PO, Me, AS, LA, ACh, SSta>:23 features
+P011: <Kay, HS, Suc, Sc1b, Ls, Tu, Sta, In, BAB, Bla, Cuf, DSt, CBu, AC, ACu, BluB, Ord, Shi, PO, Me, StS, AA, CCh, ASta>:24 features
+P012: <Tr, HS, Kc, R1b, Ss, Tu, Np, In, YD, DB, Cuf, ASt, CBu, IC, DCu, WB, Ord, Shi, PO, Me, SS, TA, SCh, SSta>:24 features
+P013: <Ba, HS, Wc, Ds, Ss, UnT, Np, In, ODI, DG, Ches, DSt, DBu, IC, DCu, Ord, Shi, PO, Me, SS, LA, ACh, ASta>:23 features
+P014: <Ja, HS, Kc, Sc2b, Ss, Tu, Sta, In, BAB, Go, Ches, DSt, DBu, IC, ACu, Ord, Shi, PO, Me, SS, LA, ACh, SSta>:23 features
+P015: <Ev, HS, Bd, Tbc, Ss, Tu, Np, In, NAG, LC, Ches, ASt, CBu, ACu, WB, Ord, Shi, PO, Me, AS, AA, CCh, ASta>:23 features
+P016: <Ya, HS, Suc, Sc1b, Ls, Tu, Np, In, NAG, Rr, Ches, CBu, DC, DCu, WB, Ord, Shi, PO, Me, StS, TA, ACh, SSta>:23 features
+P017: <Alt, HS, Suc, Ds, Ls, Tu, Sta, In, ODI, MG, Ches, ASt, DBu, IC, Ord, Shi, PO, Me, AS, TA, CCh, CSta>:22 features
+P018: <Cha, HS, Bd, Tbc, Ss, Tu, Np, In, NAG, Go, Cuf, ASt, CBu, AC, BluB, Ord, Shi, PO, Me, StS, LA, CCh, SSta>:23 features
+P019: <Set, HS, Bd, Tbc, Ls, UnT, Np, In, NAG, Cop, Ches, DSt, CBu, IC, RB, Ord, Shi, PO, Me, SS, LA, ACh, CSta>:23 features
+P020: <Cal, HS, Wc, Tbc, Ss, Tu, Sta, In, YD, MB, Ches, DSt, CBu, AC, RB, Ord, Shi, PO, Me, AS, TA, ACh, SSta>:23 features
+P021: <Mcc, HS, NK, Sc1b, Ls, UnT, Sta, In, BAB, LG, Ches, ASt, CBu, DC, RB, Ord, Shi, PO, Me, SS, AA, SCh, CSta>:23 features
+P022: <Le, HS, Suc, Ds, Ls, UnT, Np, In, YD, Cop, Ches, ASt, CBu, IC, BB, Ord, Shi, PO, Me, StS, AA, CCh, ASta>:23 features
+P023: <Pr, HS, Rc, Sc1b, Ls, Tu, Np, In, BAB, Bla, Cuf, ASt, CBu, DC, DCu, RB, Ord, Shi, PO, Me, SS, TA, SCh, ASta>:24 features
+P024: <Arm, HS, Wc, R1b, Ls, UnT, Sta, In, NAG, DB, Cuf, CBu, IC, RB, Ord, Shi, PO, Me, StS, TA, CCh, SSta>:22 features
+P025: <Ben, HS, Rc, Ds, Ss, UnT, Np, In, NAG, Rr, Cuf, DSt, CBu, AC, BluB, Ord, Shi, PO, Me, SS, LA, CCh, SSta>:23 features
+P026: <Ry, HS, Kc, Sc2b, Ss, Tu, Sta, In, NAG, MB, Cuf, ASt, CBu, RB, Ord, Shi, PO, Me, StS, TA, SCh, ASta>:22 features
+P027: <Sh, HS, Suc, R1b, Ls, Tu, Np, In, NAG, LG, Cuf, ASt, CBu, IC, RB, Ord, Shi, PO, Me, AS, LA, ACh, CSta>:23 features
+P028: <Mc, HS, Wc, Tbc, Ss, Tu, Np, In, BAB, MB, Ches, ASt, DBu, IC, Ord, Shi, PO, Me, StS, LA, SCh, ASta>:22 features
+P029: <Di, HS, Kc, Sc2b, Ls, Tu, Np, In, BAB, Go, Ches, ASt, CBu, IC, BB, Ord, Shi, PO, Me, AS, TA, ACh, ASta>:23 features
+P030: <Cu, HS, Kc, Sc2b, Ss, Tu, Sta, In, YD, DG, Ches, DBu, DC, ACu, Ord, Shi, PO, Me, StS, AA, ACh, SSta>:22 features
+P031: <By, HS, Rc, Ds, Ls, Tu, Sta, In, BAB, Pu, Ches, ASt, CBu, AC, ICu, BB, Ord, Shi, PO, Me, SS, TA, SCh, SSta>:24 features
+P032: <Val, HS, Bd, R1b, Ls, Tu, Sta, In, NAG, Rr, Ches, DBu, AC, ICu, Ord, Shi, PO, Me, AS, LA, ACh, CSta>:22 features
+P033: <Et, HS, NK, Sc1b, Ls, Tu, Np, In, ODI, LG, Cuf, DBu, IC, ICu, Ord, Shi, PO, Me, SS, TA, ACh, ASta>:22 features
+P034: <Bri, HS, Suc, Ds, Ls, UnT, Np, In, NAG, Bla, Cuf, OCu, CBu, AC, ACu, BB, Ord, Shi, PO, Me, StS, TA, SCh, ASta>:24 features
+P035: <Hu, HS, Wc, Sc2b, Ss, UnT, Sta, In, YD, LP, Cuf, ASt, CBu, DC, ACu, BB, Ord, Shi, PO, Me, AS, TA, SCh, SSta>:24 features
+P036: <Gar, HS, Rc, Sc2b, Ss, UnT, Sta, In, ODI, Bla, Ches, CBu, WB, Ord, Shi, PO, Me, SS, AA, ACh, ASta>:21 features
+P037: <Lev, HS, Rc, Tbc, Ls, UnT, Sta, In, BAB, MG, Cuf, DBu, DCu, Ord, Shi, PO, Me, SS, AA, ACh, SSta>:21 features
+P038: <Ra, HS, Rc, Tbc, Ss, Tu, Sta, In, NAG, Bla, Ches, CBu, IC, ACu, BluB, Ord, Shi, PO, Me, AS, AA, CCh, ASta>:23 features
+P039: <Maj, HS, NK, Sc2b, Ls, UnT, Sta, In, YD, Go, Cuf, DSt, CBu, DC, ICu, RB, Ord, Shi, PO, Me, StS, AA, CCh, ASta>:24 features
+P040: <Marv, HS, Kc, Sc2b, Ls, Tu, Np, In, NAG, LG, Cuf, ASt, DBu, DC, DCu, Ord, Shi, PO, Me, AS, LA, SCh, SSta>:23 features
+P041: <Ke, HS, Rc, Sc1b, Ss, UnT, Sta, In, ODI, Bla, Ches, ASt, CBu, IC, BB, Ord, Shi, PO, Me, AS, LA, CCh, SSta>:23 features
+P042: <Ti, HS, Rc, Ds, Ls, Tu, Np, In, ODI, Gr, Cuf, OCu, CBu, AC, RB, Ord, Shi, PO, Me, AS, LA, SCh, CSta>:23 features
+P043: <M, HS, Kc, Sc2b, Ss, Tu, Sta, In, BAB, Go, Cuf, ASt, DBu, AC, ACu, Ord, Shi, PO, Me, AS, TA, SCh, CSta>:23 features
+P044: <Bri, HS, Bd, Sc1b, Ls, UnT, Np, In, NAG, DB, Cuf, ASt, DBu, AC, DCu, Ord, Shi, PO, Me, AS, AA, CCh, SSta>:23 features
+P045: <Bro, HS, Kc, Tbc, Ls, UnT, Np, In, BAB, DB, Cuf, CBu, IC, DCu, BB, Ord, Shi, PO, Me, AS, LA, CCh, CSta>:23 features
+P046: <Ch, HS, Rc, Tbc, Ss, Tu, Sta, CBu, IC, ICu, BluB, Ord, Shi, PO, Me, AS, AA, SCh, SSta>:19 features
+P047: <Mar, HS, Wc, Sc1b, Ss, UnT, Sta, In, ODI, Pu, Ches, OCu, CBu, DC, DCu, RB, Ord, Shi, PO, Me, SS, TA, SCh, CSta>:24 features
+P048: <Be, HS, Suc, R1b, Ls, UnT, Sta, In, BAB, LB, Ches, CBu, DC, RB, Ord, Shi, PO, Me, SS, LA, SCh, SSta>:22 features
+P049: <Ja, HS, Kc, Ds, Ss, Tu, Sta, In, BAB, LG, Cuf, ASt, CBu, BluB, Ord, Shi, PO, Me, StS, TA, SCh, CSta>:22 features
+P050: <Mcc, HS, Kc, R1b, Ls, UnT, Np, In, NAG, DB, Ches, DBu, AC, ACu, Ord, Shi, PO, Me, SS, LA, SCh, ASta>:22 features
+P051: <Ry, HS, NK, Tbc, Ss, UnT, Sta, In, ODI, DB, Cuf, ASt, CBu, AC, DCu, WB, Ord, Shi, PO, Me, SS, AA, CCh, CSta>:24 features
+P052: <Ar, HS, Kc, Sc2b, Ss, UnT, Sta, In, YD, LC, Cuf, OCu, DBu, IC, ICu, Ord, Shi, PO, Me, StS, AA, ACh, CSta>:23 features
+P053: <Ak, HS, Rc, R1b, Ls, UnT, Sta, In, ODI, Bla, Cuf, OCu, DBu, IC, ACu, Ord, Shi, PO, Me, SS, AA, CCh, CSta>:23 features
+P054: <Pe, HS, Wc, Sc1b, Ls, UnT, Sta, In, YD, MB, Ches, ASt, CBu, IC, ACu, BB, Ord, Shi, PO, Me, SS, AA, SCh, CSta>:24 features
+P055: <N, HS, Suc, Ds, Ss, Tu, Sta, DSt, CBu, BB, Ord, Shi, PO, Me, AS, LA, CCh, CSta>:18 features
+P056: <Mcg, HS, Rc, Sc1b, Ls, UnT, Sta, In, NAG, LP, Cuf, ASt, CBu, DC, ICu, BB, Ord, Shi, PO, Me, AS, LA, SCh, CSta>:24 features
+P057: <A, HS, Rc, Tbc, Ss, Tu, Np, In, NAG, Pu, Ches, ASt, DBu, AC, ICu, Ord, Shi, PO, Me, SS, TA, SCh, ASta>:23 features
+P058: <By, HS, Bd, Sc1b, Ss, UnT, Sta, In, ODI, Bla, Cuf, DBu, IC, Ord, Shi, PO, Me, AS, AA, ACh, ASta>:21 features
+P059: <Ha, HS, Suc, Sc1b, Ls, Tu, Sta, In, YD, MG, Ches, OCu, CBu, AC, DCu, BluB, Ord, Shi, PO, Me, StS, AA, CCh, SSta>:24 features
+P060: <So, HS, NK, Sc2b, Ls, UnT, Sta, In, ODI, LC, Ches, CBu, IC, ICu, BluB, Ord, Shi, PO, Me, SS, TA, ACh, ASta>:23 features
+P061: <Ga, HS, Bd, Sc1b, Ss, UnT, Np, In, ODI, LC, Cuf, OCu, CBu, AC, ICu, BluB, Ord, Shi, PO, Me, AS, LA, CCh, SSta>:24 features
+P062: <An, HS, Wc, Tbc, Ss, Tu, Sta, In, NAG, LC, Ches, OCu, CBu, DC, ACu, BB, Ord, Shi, PO, Me, AS, LA, ACh, SSta>:24 features
+P063: <J, HS, Suc, Sc1b, Ss, Tu, Sta, In, ODI, Rr, Cuf, OCu, DBu, DC, ACu, Ord, Shi, PO, Me, SS, AA, SCh, ASta>:23 features
+P064: <Li, HS, Suc, Sc2b, Ls, UnT, Sta, In, YD, Sil, Cuf, DSt, CBu, ACu, BB, Ord, Shi, PO, Me, StS, AA, ACh, CSta>:23 features
+P065: <W, HS, Bd, Tbc, Ss, UnT, Np, In, ODI, LC, Cuf, DSt, CBu, AC, ICu, BluB, Ord, Shi, PO, Me, SS, TA, ACh, CSta>:24 features
+P066: <Car, HS, Rc, Sc1b, Ls, Tu, Sta, In, BAB, MG, Cuf, CBu, DC, DCu, BluB, Ord, Shi, PO, Me, SS, TA, CCh, CSta>:23 features
+P067: <Mcd, HS, Wc, R1b, Ls, UnT, Sta, In, BAB, DB, Cuf, CBu, DC, ACu, RB, Ord, Shi, PO, Me, StS, TA, SCh, SSta>:23 features
+P068: <Mu, HS, Wc, Tbc, Ls, Tu, Np, In, ODI, DB, Ches, CBu, IC, ACu, RB, Ord, Shi, PO, Me, StS, TA, CCh, ASta>:23 features
+P069: <Bro, HS, Wc, Sc2b, Ls, UnT, Np, In, YD, Go, Cuf, OCu, CBu, AC, BB, Ord, Shi, PO, Me, StS, AA, ACh, ASta>:23 features
+P070: <Ya, HS, Rc, Ds, Ss, UnT, Sta, In, BAB, Sil, Ches, DSt, CBu, DCu, BB, Ord, Shi, PO, Me, AS, TA, CCh, CSta>:23 features
+P071: <Eli, HS, Kc, R1b, Ss, Tu, Sta, In, NAG, Rr, Cuf, OCu, DBu, DC, Ord, Shi, PO, Me, StS, LA, CCh, CSta>:22 features
+P072: <F, HS, NK, Sc1b, Ls, UnT, Np, In, ODI, Gr, Ches, CBu, IC, DCu, RB, Ord, Shi, PO, Me, StS, LA, SCh, CSta>:23 features
+P073: <D, HS, Suc, R1b, Ss, UnT, Np, In, YD, Cop, Ches, DSt, CBu, ACu, WB, Ord, Shi, PO, Me, SS, TA, CCh, CSta>:23 features
+P074: <Arm, HS, Kc, Ds, Ls, UnT, Np, In, NAG, LG, Cuf, CBu, DC, WB, Ord, Shi, PO, Me, StS, AA, SCh, CSta>:22 features
+P075: <Vi, HS, Bd, Tbc, Ss, UnT, Np, In, YD, LG, Cuf, DSt, DBu, DC, ICu, Ord, Shi, PO, Me, SS, TA, SCh, ASta>:23 features
+P076: <Ja, HS, Rc, Sc2b, Ss, UnT, Sta, In, BAB, MG, Ches, OCu, CBu, DC, ACu, WB, Ord, Shi, PO, Me, AS, TA, CCh, ASta>:24 features
+P077: <At, HS, Suc, Ds, Ss, Tu, Sta, In, ODI, Bla, Cuf, DSt, CBu, AC, ACu, WB, Ord, Shi, PO, Me, SS, LA, CCh, SSta>:24 features
+P078: <Ken, HS, Bd, R1b, Ss, UnT, Sta, In, BAB, DG, Ches, OCu, DBu, IC, DCu, Ord, Shi, PO, Me, AS, LA, CCh, SSta>:23 features
+P079: <W, HS, Rc, Sc2b, Ls, Tu, Np, In, NAG, Go, Cuf, ASt, DBu, DC, ICu, Ord, Shi, PO, Me, SS, LA, ACh, CSta>:23 features
+P080: <Va, HS, Rc, Sc2b, Ss, UnT, Sta, In, ODI, LP, Ches, DSt, CBu, IC, DCu, WB, Ord, Shi, PO, Me, SS, AA, SCh, CSta>:24 features
+P081: <Fe, HS, Wc, Sc1b, Ls, UnT, Sta, In, YD, Bla, Cuf, OCu, CBu, IC, ACu, RB, Ord, Shi, PO, Me, StS, AA, SCh, CSta>:24 features
+P082: <Co, HS, Kc, Ds, Ls, UnT, Sta, In, NAG, MG, Cuf, DSt, CBu, WB, Ord, Shi, PO, Me, SS, TA, CCh, CSta>:22 features
+P083: <Ho, HS, Kc, Sc2b, Ls, Tu, Np, In, ODI, Gr, Cuf, ASt, CBu, IC, ICu, WB, Ord, Shi, PO, Me, StS, AA, CCh, SSta>:24 features
+P084: <Eli, HS, Suc, Tbc, Ss, Tu, Np, In, ODI, Cop, Ches, ASt, CBu, IC, BB, Ord, Shi, PO, Me, AS, TA, CCh, SSta>:23 features
+P085: <Gl, HS, Rc, Sc2b, Ls, UnT, Sta, In, BAB, MG, Ches, OCu, CBu, DCu, BB, Ord, Shi, PO, Me, SS, LA, ACh, ASta>:23 features
+P086: <By, HS, NK, R1b, Ss, UnT, Sta, In, BAB, DG, Cuf, ASt, CBu, DC, ICu, RB, Ord, Shi, PO, Me, StS, AA, ACh, CSta>:24 features
+P087: <Ti, HS, Suc, Sc2b, Ss, UnT, Np, In, BAB, LB, Ches, ASt, CBu, AC, ICu, WB, Ord, Shi, PO, Me, AS, TA, SCh, CSta>:24 features
+P088: <El, HS, Suc, R1b, Ls, Tu, Sta, In, YD, Cop, Ches, OCu, CBu, DC, DCu, WB, Ord, Shi, PO, Me, AS, LA, CCh, SSta>:24 features
+P089: <Am, HS, Rc, Tbc, Ss, Tu, Sta, In, YD, Sil, Cuf, OCu, CBu, AC, DCu, WB, Ord, Shi, PO, Me, SS, LA, SCh, SSta>:24 features
+P090: <Ak, HS, NK, Sc2b, Ls, UnT, Sta, In, BAB, MB, Cuf, ASt, CBu, DC, ACu, WB, Ord, Shi, PO, Me, AS, AA, SCh, CSta>:24 features
+P091: <We, HS, Rc, Sc2b, Ss, UnT, Np, In, ODI, LG, Cuf, OCu, DBu, AC, Ord, Shi, PO, Me, SS, AA, CCh, SSta>:22 features
+P092: <C, HS, Kc, Ds, Ls, UnT, Sta, In, YD, DB, Ches, DSt, CBu, DC, DCu, RB, Ord, Shi, PO, Me, AS, TA, ACh, ASta>:24 features
+P093: <Kay, HS, Rc, Sc2b, Ls, UnT, Np, In, NAG, Rr, Ches, CBu, IC, DCu, BluB, Ord, Shi, PO, Me, StS, LA, CCh, CSta>:23 features
+P094: <Am, HS, Kc, Sc2b, Ss, UnT, Np, In, YD, Sil, Ches, DBu, DC, ICu, Ord, Shi, PO, Me, StS, AA, SCh, SSta>:22 features
+P095: <B, HS, Suc, Sc2b, Ss, UnT, Sta, In, NAG, Go, Cuf, DSt, CBu, DC, ICu, BB, Ord, Shi, PO, Me, StS, LA, CCh, ASta>:24 features
+P096: <Ga, HS, Wc, Ds, Ss, Tu, Np, In, BAB, LC, Cuf, ASt, CBu, AC, ICu, BluB, Ord, Shi, PO, Me, SS, LA, SCh, SSta>:24 features
+P097: <Mid, HS, NK, Tbc, Ls, Tu, Sta, In, NAG, LB, Cuf, DSt, CBu, IC, ICu, BB, Ord, Shi, PO, Me, SS, LA, ACh, SSta>:24 features
+P098: <Gar, HS, NK, Ds, Ls, UnT, Sta, In, YD, Cop, Cuf, CBu, IC, ACu, WB, Ord, Shi, PO, Me, SS, AA, SCh, CSta>:23 features
+P099: <Be, HS, Suc, Ds, Ls, UnT, Np, In, ODI, Gr, Ches, DSt, CBu, DC, ICu, WB, Ord, Shi, PO, Me, StS, TA, ACh, ASta>:24 features
+P100: <Fl, HS, NK, R1b, Ls, UnT, Np, In, BAB, DG, Cuf, ASt, DBu, AC, DCu, Ord, Shi, PO, Me, StS, LA, ACh, CSta>:23 features
+P101: <Arm, HS, Suc, Sc1b, Ss, Tu, Sta, In, BAB, MB, Cuf, CBu, IC, BB, Ord, Shi, PO, Me, StS, AA, SCh, ASta>:22 features
+P102: <Ew, HS, Rc, R1b, Ls, UnT, Np, In, NAG, Sil, Ches, DSt, DBu, IC, ICu, Ord, Shi, PO, Me, SS, AA, CCh, ASta>:23 features
+P103: <So, HS, Rc, Sc2b, Ss, Tu, Sta, In, YD, DB, Ches, ASt, CBu, AC, ACu, BluB, Ord, Shi, PO, Me, SS, AA, ACh, SSta>:24 features
+P104: <Tam, HS, Kc, Tbc, Ss, UnT, Sta, In, YD, LB, Cuf, ASt, CBu, ACu, WB, Ord, Shi, PO, Me, AS, AA, ACh, ASta>:23 features
+P105: <Rk, HS, NK, Sc2b, Ss, UnT, Sta, In, BAB, LB, Cuf, ASt, CBu, ACu, BluB, Ord, Shi, PO, Me, SS, AA, SCh, ASta>:23 features
+P106: <Si, HS, Wc, R1b, Ss, Tu, Np, In, YD, MG, Ches, DSt, CBu, DCu, RB, Ord, Shi, PO, Me, AS, LA, SCh, ASta>:23 features
+P107: <Car, HS, Bd, Sc2b, Ls, Tu, Sta, In, NAG, Go, Cuf, DBu, AC, ICu, Ord, Shi, PO, Me, AS, AA, CCh, SSta>:22 features
+P108: <By, HS, Wc, Sc1b, Ss, Tu, Np, In, BAB, DG, Cuf, ASt, CBu, AC, WB, Ord, Shi, PO, Me, SS, AA, ACh, CSta>:23 features
+P109: <Ak, HS, Bd, Ds, Ss, UnT, Np, In, ODI, DG, Cuf, ASt, CBu, AC, ACu, BB, Ord, Shi, PO, Me, SS, LA, ACh, CSta>:24 features
+P110: <Gar, HS, Rc, R1b, Ss, UnT, Np, In, YD, Bla, Ches, DBu, DCu, Ord, Shi, PO, Me, AS, LA, CCh, CSta>:21 features
+P111: <Nu, HS, Bd, R1b, Ss, Tu, Sta, In, YD, Rr, Ches, CBu, IC, ICu, BluB, Ord, Shi, PO, Me, AS, AA, SCh, SSta>:23 features
+P112: <Cu, HS, NK, Tbc, Ss, UnT, Sta, In, NAG, DB, Cuf, CBu, DCu, BB, Ord, Shi, PO, Me, AS, AA, SCh, CSta>:22 features
+P113: <So, HS, Wc, Sc1b, Ls, Tu, Sta, In, YD, LP, Ches, DSt, CBu, AC, ICu, BluB, Ord, Shi, PO, Me, StS, AA, ACh, ASta>:24 features
+P114: <Sa, HS, Rc, Sc1b, Ls, UnT, Np, In, ODI, Bla, Ches, OCu, CBu, IC, RB, Ord, Shi, PO, Me, StS, LA, CCh, ASta>:23 features
+P115: <Har, HS, Bd, Sc2b, Ss, UnT, Sta, In, NAG, DB, Ches, CBu, DC, DCu, BluB, Ord, Shi, PO, Me, StS, LA, ACh, SSta>:23 features
+P116: <Cu, HS, Wc, Tbc, Ls, UnT, Np, In, BAB, LC, Cuf, DSt, CBu, DC, ICu, BB, Ord, Shi, PO, Me, StS, AA, ACh, SSta>:24 features
+P117: <Coa, HS, Rc, Ds, Ls, Tu, Np, In, YD, DG, Cuf, OCu, CBu, DCu, BB, Ord, Shi, PO, Me, AS, AA, SCh, ASta>:23 features
+P118: <Cl, HS, Wc, R1b, Ls, UnT, Sta, In, YD, Rr, Cuf, DSt, CBu, AC, ACu, BB, Ord, Shi, PO, Me, AS, LA, SCh, ASta>:24 features
+P119: <Th, HS, Suc, Sc1b, Ls, UnT, Np, In, ODI, MG, Cuf, DSt, CBu, IC, ACu, BB, Ord, Shi, PO, Me, AS, TA, SCh, ASta>:24 features
+P120: <We, HS, Bd, Sc2b, Ss, UnT, Sta, In, NAG, Gr, Ches, ASt, DBu, Ord, Shi, PO, Me, StS, TA, CCh, ASta>:21 features
+P121: <Calh, HS, Wc, Sc2b, Ss, UnT, Np, In, ODI, LG, Cuf, ASt, DBu, IC, DCu, Ord, Shi, PO, Me, SS, LA, CCh, CSta>:23 features
+P122: <Ha, HS, Rc, R1b, Ss, Tu, Np, In, YD, Gr, Ches, CBu, ACu, BluB, Ord, Shi, PO, Me, AS, LA, ACh, SSta>:22 features
+P123: <M, HS, Bd, Ds, Ss, Tu, Np, In, BAB, Go, Cuf, OCu, DBu, IC, ICu, Ord, Shi, PO, Me, StS, AA, ACh, SSta>:23 features
+P124: <Arm, HS, Rc, R1b, Ls, UnT, Sta, In, YD, Bla, Cuf, ASt, CBu, IC, ACu, BluB, Ord, Shi, PO, Me, StS, AA, CCh, ASta>:24 features
+P125: <Li, HS, Suc, Ds, Ss, UnT, Np, In, YD, Sil, Ches, DSt, CBu, IC, ACu, BluB, Ord, Shi, PO, Me, AS, LA, ACh, SSta>:24 features
+P126: <Po, HS, Wc, Sc1b, Ls, UnT, Np, In, BAB, Cop, Cuf, DSt, CBu, IC, ICu, BluB, Ord, Shi, PO, Me, StS, LA, SCh, SSta>:24 features
+P127: <Co, HS, Wc, R1b, Ss, Tu, Sta, In, YD, MB, Cuf, DSt, CBu, DCu, RB, Ord, Shi, PO, Me, StS, AA, CCh, SSta>:23 features
+P128: <Mcg, HS, Wc, R1b, Ss, UnT, Sta, In, YD, LG, Cuf, ASt, DBu, DC, DCu, Ord, Shi, PO, Me, StS, TA, CCh, ASta>:23 features
+P129: <Ry, HS, Rc, Sc1b, Ss, Tu, Sta, In, ODI, Cop, Ches, OCu, CBu, DC, DCu, BluB, Ord, Shi, PO, Me, AS, LA, ACh, ASta>:24 features
+P130: <Tr, HS, Suc, Tbc, Ss, Tu, Np, In, BAB, LG, Cuf, OCu, CBu, IC, ICu, BluB, Ord, Shi, PO, Me, AS, LA, SCh, CSta>:24 features
+P131: <Ell, HS, Wc, R1b, Ls, Tu, Sta, In, YD, Rr, Ches, CBu, AC, ACu, BB, Ord, Shi, PO, Me, AS, TA, SCh, CSta>:23 features
+P132: <Arm, HS, Bd, Sc1b, Ls, Tu, Np, In, BAB, LB, Cuf, CBu, DCu, WB, Ord, Shi, PO, Me, SS, LA, CCh, CSta>:22 features
+P133: <Nu, HS, Wc, Sc2b, Ss, UnT, Np, In, ODI, Bla, Ches, ASt, CBu, DC, WB, Ord, Shi, PO, Me, AS, LA, CCh, SSta>:23 features
+P134: <Holl, HS, Rc, Sc1b, Ss, UnT, Np, In, ODI, LP, Ches, OCu, CBu, IC, ICu, RB, Ord, Shi, PO, Me, SS, AA, CCh, SSta>:24 features
+P135: <Et, HS, Rc, R1b, Ss, Tu, Np, In, BAB, MG, Cuf, DSt, CBu, IC, ICu, RB, Ord, Shi, PO, Me, AS, LA, CCh, SSta>:24 features
+P136: <Ol, HS, Bd, Tbc, Ss, UnT, Sta, In, BAB, DB, Ches, OCu, CBu, IC, ICu, BB, Ord, Shi, PO, Me, AS, LA, CCh, CSta>:24 features
+P137: <Kl, HS, Suc, R1b, Ls, UnT, Sta, In, BAB, Cop, Cuf, ASt, CBu, DC, ACu, RB, Ord, Shi, PO, Me, AS, AA, SCh, SSta>:24 features
+P138: <Ar, HS, Wc, Sc2b, Ls, Tu, Sta, In, BAB, MB, Cuf, OCu, CBu, IC, DCu, BluB, Ord, Shi, PO, Me, StS, AA, SCh, ASta>:24 features
+P139: <Kayc, HS, Suc, Sc1b, Ls, UnT, Sta, In, BAB, LP, Cuf, CBu, DC, BluB, Ord, Shi, PO, Me, AS, AA, CCh, SSta>:22 features
+P140: <Ho, HS, NK, R1b, Ss, UnT, Np, In, YD, DB, Cuf, DSt, CBu, DC, BB, Ord, Shi, PO, Me, StS, AA, CCh, SSta>:23 features
+P141: <Ri, HS, NK, Sc1b, Ls, Tu, Sta, In, NAG, MB, Ches, ASt, DBu, AC, ACu, Ord, Shi, PO, Me, AS, LA, CCh, ASta>:23 features
+P142: <Hu, HS, Rc, Sc2b, Ls, UnT, Sta, In, BAB, LG, Ches, DBu, IC, DCu, Ord, Shi, PO, Me, AS, LA, SCh, CSta>:22 features
+P143: <Pr, HS, NK, Sc1b, Ls, Tu, Np, In, NAG, DB, Cuf, ASt, CBu, AC, DCu, WB, Ord, Shi, PO, Me, StS, AA, ACh, CSta>:24 features
+P144: <Hu, HS, Suc, Tbc, Ss, UnT, Np, In, NAG, MB, Ches, OCu, CBu, AC, DCu, WB, Ord, Shi, PO, Me, SS, AA, CCh, CSta>:24 features
+P145: <Arm, HS, Suc, Sc2b, Ls, Tu, Np, In, NAG, Bla, Ches, CBu, DCu, RB, Ord, Shi, PO, Me, AS, LA, ACh, CSta>:22 features
+P146: <Ke, HS, NK, Sc1b, Ls, UnT, Sta, In, BAB, Go, Ches, ASt, CBu, IC, DCu, RB, Ord, Shi, PO, Me, SS, TA, CCh, SSta>:24 features
+P147: <Y, HS, Bd, Sc2b, Ss, UnT, Np, In, YD, DG, Ches, OCu, CBu, DC, ACu, WB, Ord, Shi, PO, Me, StS, AA, CCh, ASta>:24 features
+P148: <Mc, HS, Rc, Ds, Ls, UnT, Np, In, YD, Pu, Ches, ASt, DBu, ICu, Ord, Shi, PO, Me, AS, LA, ACh, SSta>:22 features
+P149: <Be, HS, Kc, Ds, Ls, Tu, Sta, In, YD, MG, Cuf, CBu, IC, DCu, RB, Ord, Shi, PO, Me, AS, TA, ACh, ASta>:23 features
+P150: <By, HS, NK, Sc2b, Ss, UnT, Sta, In, NAG, LC, Ches, ASt, CBu, AC, DCu, BluB, Ord, Shi, PO, Me, SS, AA, CCh, SSta>:24 features
+P151: <Wa, HS, Suc, Sc2b, Ss, UnT, Np, In, YD, LC, Cuf, ASt, CBu, ACu, WB, Ord, Shi, PO, Me, StS, LA, CCh, CSta>:23 features
+P152: <Eli, HS, NK, Tbc, Ss, Tu, Np, In, ODI, Go, Ches, DSt, DBu, AC, ICu, Ord, Shi, PO, Me, SS, TA, ACh, ASta>:23 features
+P153: <Reg, HS, Suc, Sc2b, Ss, UnT, Np, In, NAG, DG, Ches, ASt, DBu, AC, ICu, Ord, Shi, PO, Me, AS, LA, SCh, ASta>:23 features
+P154: <Kat, HS, NK, Sc1b, Ls, UnT, Sta, In, ODI, MB, Cuf, ASt, DBu, DC, Ord, Shi, PO, Me, AS, LA, SCh, ASta>:22 features
+P155: <Mc, HS, Bd, Sc2b, Ls, UnT, Np, In, ODI, Cop, Cuf, ASt, DBu, IC, ICu, Ord, Shi, PO, Me, AS, TA, SCh, SSta>:23 features
+P156: <Nu, HS, Bd, Tbc, Ss, Tu, Np, ASt, CBu, DCu, BluB, Ord, Shi, PO, Me, SS, TA, ACh, CSta>:19 features
+P157: <Ra, HS, Suc, Sc2b, Ls, UnT, Np, In, NAG, Pu, Ches, ASt, CBu, DC, DCu, RB, Ord, Shi, PO, Me, SS, AA, SCh, ASta>:24 features
+P158: <Ak, HS, Kc, Ds, Ss, UnT, Sta, In, ODI, LC, Ches, DSt, CBu, DC, DCu, RB, Ord, Shi, PO, Me, AS, AA, SCh, ASta>:24 features
+P159: <Kayc, HS, Wc, Ds, Ls, UnT, Np, In, BAB, LP, Cuf, DSt, CBu, IC, DCu, WB, Ord, Shi, PO, Me, AS, AA, CCh, ASta>:24 features
+P160: <Si, HS, Suc, Ds, Ls, Tu, Sta, In, NAG, Bla, Ches, DSt, CBu, AC, BB, Ord, Shi, PO, Me, AS, TA, SCh, ASta>:23 features
+P161: <Mcc, HS, Kc, Sc1b, Ls, Tu, Np, In, YD, Pu, Ches, OCu, CBu, ICu, BluB, Ord, Shi, PO, Me, StS, LA, ACh, SSta>:23 features
+P162: <Mart, HS, Rc, Ds, Ls, UnT, Np, In, NAG, Rr, Ches, DSt, CBu, AC, DCu, WB, Ord, Shi, PO, Me, AS, TA, SCh, SSta>:24 features
+P163: <Bens, HS, Rc, Sc2b, Ls, UnT, Np, In, ODI, LG, Ches, DSt, CBu, ICu, BluB, Ord, Shi, PO, Me, SS, LA, CCh, SSta>:23 features
+P164: <Coa, HS, Suc, Sc2b, Ls, UnT, Sta, In, YD, Pu, Ches, OCu, CBu, IC, DCu, BluB, Ord, Shi, PO, Me, AS, AA, ACh, ASta>:24 features
+P165: <Van, HS, Rc, R1b, Ss, Tu, Sta, In, NAG, Cop, Ches, DBu, AC, ICu, Ord, Shi, PO, Me, SS, AA, SCh, CSta>:22 features
+P166: <Ree, HS, Suc, Ds, Ss, UnT, Np, In, NAG, Gr, Cuf, CBu, AC, RB, Ord, Shi, PO, Me, SS, AA, CCh, CSta>:22 features
+P167: <Re, HS, Bd, Ds, Ss, Tu, Np, In, ODI, LG, Cuf, OCu, CBu, IC, RB, Ord, Shi, PO, Me, StS, TA, CCh, ASta>:23 features
+P168: <Tap, HS, Suc, Sc1b, Ss, UnT, Sta, In, ODI, Bla, Cuf, OCu, DBu, DCu, Ord, Shi, PO, Me, StS, AA, ACh, SSta>:22 features
+P169: <S, HS, Suc, Sc2b, Ss, Tu, Sta, In, BAB, LB, Ches, ASt, CBu, ICu, WB, Ord, Shi, PO, Me, StS, LA, SCh, SSta>:23 features
+P170: <Ew, HS, Bd, Tbc, Ss, Tu, Np, In, NAG, Sil, Ches, DSt, DBu, IC, ICu, Ord, Shi, PO, Me, StS, TA, SCh, ASta>:23 features
+P171: <Ga, HS, Wc, Sc1b, Ss, UnT, Np, In, NAG, Pu, Cuf, CBu, AC, BluB, Ord, Shi, PO, Me, StS, AA, SCh, ASta>:22 features
+P172: <Pr, HS, Kc, Sc2b, Ss, Tu, Sta, In, NAG, Cop, Ches, ASt, CBu, AC, ICu, BluB, Ord, Shi, PO, Me, AS, TA, SCh, CSta>:24 features
+P173: <Ol, HS, NK, Sc1b, Ls, Tu, Np, In, ODI, Pu, Ches, DBu, IC, ACu, Ord, Shi, PO, Me, AS, LA, ACh, SSta>:22 features
+P174: <He, HS, NK, Sc1b, Ls, Tu, Sta, In, YD, MB, Cuf, CBu, AC, ICu, RB, Ord, Shi, PO, Me, AS, TA, SCh, SSta>:23 features
+P175: <A, HS, NK, Tbc, Ls, Tu, Np, In, BAB, DB, Ches, ASt, CBu, DC, DCu, BB, Ord, Shi, PO, Me, SS, LA, ACh, SSta>:24 features
+P176: <P, HS, Kc, Tbc, Ls, UnT, Sta, In, ODI, Go, Ches, ASt, CBu, IC, WB, Ord, Shi, PO, Me, AS, LA, ACh, SSta>:23 features
+P177: <Se, HS, Rc, Ds, Ss, Tu, Np, In, NAG, Cop, Ches, ASt, CBu, DC, ICu, BB, Ord, Shi, PO, Me, StS, LA, ACh, CSta>:24 features
+P178: <Set, HS, Wc, Sc2b, Ls, Tu, Np, In, BAB, Rr, Ches, ASt, CBu, AC, ACu, BB, Ord, Shi, PO, Me, StS, TA, SCh, CSta>:24 features
+P179: <F, HS, Wc, Tbc, Ss, UnT, Np, In, NAG, Cop, Cuf, DBu, DC, DCu, Ord, Shi, PO, Me, SS, LA, ACh, SSta>:22 features
+P180: <Reu, HS, Rc, Ds, Ss, Tu, Np, In, NAG, Go, Ches, CBu, AC, DCu, RB, Ord, Shi, PO, Me, AS, LA, ACh, ASta>:23 features
+P181: <Eli, HS, Wc, Tbc, Ss, UnT, Np, In, NAG, LP, Cuf, CBu, IC, ICu, RB, Ord, Shi, PO, Me, AS, LA, CCh, CSta>:23 features
+P182: <Mu, HS, Wc, Tbc, Ss, UnT, Sta, In, ODI, Pu, Cuf, DSt, CBu, DC, DCu, RB, Ord, Shi, PO, Me, StS, TA, ACh, SSta>:24 features
+P183: <Lev, HS, Wc, Sc1b, Ss, UnT, Sta, In, ODI, Gr, Ches, OCu, CBu, DC, ACu, WB, Ord, Shi, PO, Me, SS, LA, SCh, SSta>:24 features
+P184: <Cr, HS, Suc, R1b, Ls, Tu, Sta, In, YD, MG, Cuf, CBu, IC, DCu, RB, Ord, Shi, PO, Me, SS, LA, SCh, SSta>:23 features
+P185: <Che, HS, Rc, Sc2b, Ss, UnT, Sta, In, NAG, MG, Ches, ASt, CBu, DC, ACu, RB, Ord, Shi, PO, Me, SS, LA, SCh, ASta>:24 features
+P186: <Ba, HS, Kc, Tbc, Ss, Tu, Sta, In, BAB, Rr, Cuf, DSt, CBu, DC, BluB, Ord, Shi, PO, Me, SS, AA, CCh, CSta>:23 features
+P187: <Reg, HS, Wc, Sc1b, Ls, UnT, Sta, In, YD, LC, Cuf, OCu, CBu, IC, BB, Ord, Shi, PO, Me, AS, LA, ACh, SSta>:23 features
+P188: <El, HS, Bd, Sc1b, Ss, Tu, Sta, In, ODI, Bla, Ches, DSt, DBu, IC, DCu, Ord, Shi, PO, Me, SS, AA, ACh, ASta>:23 features
+P189: <C, HS, Wc, Ds, Ss, Tu, Sta, In, NAG, Rr, Ches, OCu, DBu, DCu, Ord, Shi, PO, Me, AS, TA, ACh, SSta>:22 features
+P190: <Wn, HS, Bd, R1b, Ls, Tu, Sta, In, BAB, DB, Cuf, CBu, IC, DCu, BB, Ord, Shi, PO, Me, SS, AA, SCh, ASta>:23 features
+P191: <Vi, HS, Wc, Ds, Ls, Tu, Sta, In, YD, LB, Cuf, DSt, DBu, AC, ACu, Ord, Shi, PO, Me, AS, TA, CCh, SSta>:23 features
+P192: <My, HS, NK, R1b, Ss, UnT, Np, In, NAG, Bla, Cuf, OCu, CBu, DC, ACu, RB, Ord, Shi, PO, Me, SS, LA, ACh, ASta>:24 features
+P193: <Va, HS, Wc, Ds, Ls, UnT, Np, In, NAG, DG, Cuf, CBu, IC, ICu, WB, Ord, Shi, PO, Me, AS, LA, SCh, SSta>:23 features
+P194: <T, HS, Wc, Tbc, Ss, Tu, Sta, In, YD, Gr, Cuf, CBu, AC, RB, Ord, Shi, PO, Me, SS, TA, SCh, SSta>:22 features
+P195: <Set, HS, Rc, Sc1b, Ss, Tu, Sta, In, ODI, Go, Ches, ASt, CBu, DCu, RB, Ord, Shi, PO, Me, StS, AA, SCh, ASta>:23 features
+P196: <Bri, HS, Rc, Sc2b, Ls, UnT, Np, In, ODI, LC, Ches, OCu, CBu, AC, ACu, RB, Ord, Shi, PO, Me, SS, LA, SCh, CSta>:24 features
+P197: <Bens, HS, Kc, Sc1b, Ss, Tu, Sta, In, ODI, Bla, Cuf, ASt, CBu, IC, ACu, BluB, Ord, Shi, PO, Me, SS, AA, ACh, SSta>:24 features
+P198: <Ro, HS, Suc, Sc2b, Ls, UnT, Np, In, BAB, LC, Cuf, OCu, CBu, ACu, WB, Ord, Shi, PO, Me, AS, AA, CCh, SSta>:23 features
+P199: <Kat, HS, Kc, R1b, Ls, Tu, Np, In, ODI, Rr, Ches, DSt, CBu, IC, BB, Ord, Shi, PO, Me, SS, TA, SCh, ASta>:23 features
+P200: <Ha, HS, Rc, Ds, Ls, Tu, Sta, In, NAG, Pu, Ches, DSt, CBu, IC, DCu, WB, Ord, Shi, PO, Me, AS, LA, CCh, CSta>:24 features
+P201: <Cas, HS, Bd, Tbc, Ls, UnT, Np, In, NAG, Sil, Ches, DSt, DBu, AC, ICu, Ord, Shi, PO, Me, StS, AA, SCh, ASta>:23 features
+P202: <B, HS, Rc, Tbc, Ls, Tu, Sta, In, YD, Go, Ches, DSt, CBu, IC, ICu, BluB, Ord, Shi, PO, Me, StS, AA, ACh, SSta>:24 features
+P203: <So, HS, Suc, Sc2b, Ss, UnT, Sta, In, NAG, Rr, Cuf, ASt, CBu, DC, DCu, BluB, Ord, Shi, PO, Me, StS, TA, ACh, CSta>:24 features
+P204: <T, HS, Rc, R1b, Ls, Tu, Np, In, BAB, Gr, Ches, DSt, CBu, AC, ICu, BB, Ord, Shi, PO, Me, StS, TA, CCh, SSta>:24 features
+P205: <Saf, HS, Bd, Sc1b, Ls, UnT, Np, In, YD, Go, Cuf, ASt, DBu, DC, Ord, Shi, PO, Me, SS, AA, ACh, ASta>:22 features
+P206: <Ha, HS, Kc, Tbc, Ss, UnT, Sta, In, ODI, Gr, Ches, DBu, IC, ICu, Ord, Shi, PO, Me, AS, AA, CCh, CSta>:22 features
+P207: <Bro, HS, Kc, Ds, Ss, Tu, Sta, In, NAG, Rr, Ches, DSt, CBu, AC, ICu, BB, Ord, Shi, PO, Me, AS, AA, SCh, SSta>:24 features
+P208: <Jo, HS, Bd, R1b, Ss, Tu, Np, In, ODI, Gr, Ches, OCu, DBu, Ord, Shi, PO, Me, SS, LA, ACh, ASta>:21 features
+P209: <Rei, HS, Rc, R1b, Ss, UnT, Sta, In, BAB, Rr, Ches, DSt, CBu, AC, WB, Ord, Shi, PO, Me, StS, TA, SCh, ASta>:23 features
+P210: <Reg, HS, NK, Ds, Ls, Tu, Sta, In, BAB, Rr, Cuf, ASt, CBu, AC, BB, Ord, Shi, PO, Me, AS, TA, ACh, CSta>:23 features
+P211: <L, HS, Kc, Tbc, Ls, UnT, Sta, In, NAG, Pu, Cuf, DSt, CBu, AC, WB, Ord, Shi, PO, Me, SS, TA, ACh, ASta>:23 features
+P212: <Rei, HS, Bd, R1b, Ss, Tu, Np, In, YD, Pu, Ches, ASt, CBu, IC, BluB, Ord, Shi, PO, Me, StS, TA, SCh, SSta>:23 features
+P213: <Mart, HS, Wc, Ds, Ls, Tu, Np, In, ODI, Cop, Ches, DSt, CBu, DCu, BB, Ord, Shi, PO, Me, AS, AA, CCh, CSta>:23 features
+P214: <Ka, HS, NK, Ds, Ss, UnT, Np, In, BAB, LC, Cuf, DSt, CBu, BB, Ord, Shi, PO, Me, StS, LA, SCh, CSta>:22 features
+P215: <Kay, HS, Suc, Ds, Ss, Tu, Sta, In, ODI, Cop, Ches, CBu, IC, DCu, BB, Ord, Shi, PO, Me, StS, AA, SCh, SSta>:23 features
+P216: <D, HS, NK, Ds, Ss, UnT, Np, In, BAB, Go, Ches, DSt, CBu, IC, BB, Ord, Shi, PO, Me, StS, TA, ACh, SSta>:23 features
+P217: <Marv, HS, Bd, Ds, Ss, UnT, Sta, In, YD, Go, Cuf, CBu, DC, ICu, BB, Ord, Shi, PO, Me, SS, LA, ACh, CSta>:23 features
+P218: <Ja, HS, Wc, R1b, Ss, Tu, Np, In, YD, Gr, Ches, DSt, CBu, AC, ACu, WB, Ord, Shi, PO, Me, SS, AA, ACh, CSta>:24 features
+P219: <Mau, HS, Rc, Sc2b, Ss, Tu, Np, In, NAG, MG, Cuf, DSt, CBu, DCu, BluB, Ord, Shi, PO, Me, SS, TA, ACh, CSta>:23 features
+P220: <Val, HS, Kc, Ds, Ls, UnT, Np, In, ODI, LG, Ches, OCu, CBu, AC, DCu, RB, Ord, Shi, PO, Me, SS, TA, ACh, CSta>:24 features
+P221: <Vic, HS, Wc, Ds, Ss, Tu, Sta, In, BAB, Bla, Ches, ASt, DBu, AC, ACu, Ord, Shi, PO, Me, SS, LA, SCh, CSta>:23 features
+P222: <Cas, HS, Kc, Tbc, Ls, UnT, Np, In, ODI, LC, Cuf, DSt, CBu, DC, ICu, BluB, Ord, Shi, PO, Me, AS, LA, CCh, SSta>:24 features
+P223: <Cra, HS, Bd, Ds, Ls, Tu, Sta, In, BAB, Rr, Ches, CBu, DC, ACu, RB, Ord, Shi, PO, Me, StS, LA, CCh, ASta>:23 features
+P224: <Li, HS, Kc, Sc1b, Ls, UnT, Sta, In, ODI, DB, Cuf, OCu, CBu, DC, BluB, Ord, Shi, PO, Me, SS, TA, CCh, CSta>:23 features
+P225: <Marv, HS, Bd, R1b, Ss, UnT, Np, In, ODI, LG, Cuf, ASt, DBu, DC, ACu, Ord, Shi, PO, Me, StS, AA, ACh, SSta>:23 features
+P226: <Sw, HS, Rc, Sc1b, Ss, UnT, Sta, In, BAB, Pu, Ches, OCu, CBu, DC, ICu, BB, Ord, Shi, PO, Me, SS, LA, ACh, SSta>:24 features
+P227: <Nu, HS, Kc, R1b, Ls, UnT, Sta, In, ODI, Bla, Cuf, OCu, CBu, AC, ICu, RB, Ord, Shi, PO, Me, AS, LA, ACh, SSta>:24 features
+P228: <Nu, HS, NK, Tbc, Ls, Tu, Np, In, NAG, MG, Ches, DBu, Ord, Shi, PO, Me, StS, AA, SCh, SSta>:20 features
+P229: <Ri, HS, Wc, Ds, Ls, UnT, Sta, In, YD, Cop, Cuf, CBu, AC, DCu, WB, Ord, Shi, PO, Me, AS, LA, ACh, SSta>:23 features
+P230: <Rk, HS, Rc, R1b, Ls, Tu, Sta, In, BAB, MG, Ches, CBu, AC, DCu, WB, Ord, Shi, PO, Me, StS, AA, CCh, CSta>:23 features
+P231: <Set, HS, Kc, Ds, Ls, UnT, Np, In, NAG, LB, Cuf, OCu, CBu, IC, WB, Ord, Shi, PO, Me, AS, LA, CCh, CSta>:23 features
+P232: <My, HS, Suc, Sc2b, Ls, Tu, Sta, In, NAG, Sil, Ches, DSt, CBu, ACu, BB, Ord, Shi, PO, Me, StS, TA, CCh, SSta>:23 features
+P233: <Ch, HS, Bd, Ds, Ls, UnT, Np, In, ODI, DG, Ches, ASt, CBu, DC, ACu, WB, Ord, Shi, PO, Me, StS, LA, CCh, ASta>:24 features
+P234: <Co, HS, Suc, Sc2b, Ss, UnT, Sta, In, BAB, DB, Cuf, CBu, ACu, BluB, Ord, Shi, PO, Me, SS, LA, ACh, SSta>:22 features
+P235: <Al, HS, Suc, Ds, Ss, UnT, Np, In, YD, LG, Cuf, ASt, DBu, AC, Ord, Shi, PO, Me, SS, AA, SCh, SSta>:22 features
+P236: <Mid, HS, Wc, Ds, Ss, UnT, Np, In, NAG, Rr, Ches, OCu, CBu, AC, WB, Ord, Shi, PO, Me, SS, AA, CCh, ASta>:23 features
+P237: <Lev, HS, Rc, Sc1b, Ls, UnT, Np, In, ODI, LB, Cuf, ASt, CBu, IC, ACu, RB, Ord, Shi, PO, Me, SS, TA, SCh, SSta>:24 features
+P238: <Vic, HS, Rc, Ds, Ls, Tu, Sta, In, ODI, Bla, Ches, DBu, DCu, Ord, Shi, PO, Me, SS, TA, SCh, SSta>:21 features
+P239: <Holl, HS, Suc, Sc2b, Ls, UnT, Sta, In, NAG, MB, Cuf, ASt, CBu, RB, Ord, Shi, PO, Me, StS, TA, SCh, ASta>:22 features
+P240: <Z, HS, Suc, Ds, Ss, UnT, Sta, In, NAG, Cop, Ches, CBu, AC, ICu, RB, Ord, Shi, PO, Me, StS, TA, CCh, SSta>:23 features
+P241: <Bri, HS, Wc, Ds, Ls, Tu, Np, In, ODI, MB, Cuf, CBu, DC, DCu, BluB, Ord, Shi, PO, Me, SS, TA, CCh, CSta>:23 features
+P242: <Na, HS, Bd, Ds, Ss, Tu, Sta, In, NAG, Go, Ches, OCu, CBu, AC, ICu, WB, Ord, Shi, PO, Me, SS, TA, ACh, ASta>:24 features
+P243: <N, HS, Rc, Ds, Ls, UnT, Np, In, YD, MG, Cuf, ASt, CBu, DC, ICu, BluB, Ord, Shi, PO, Me, SS, LA, CCh, CSta>:24 features
+P244: <I, HS, Wc, R1b, Ss, Tu, Np, In, BAB, MB, Cuf, ASt, CBu, AC, WB, Ord, Shi, PO, Me, StS, LA, ACh, CSta>:23 features
+P245: <Cr, HS, Wc, Sc1b, Ls, UnT, Np, In, YD, MB, Cuf, CBu, IC, ACu, BB, Ord, Shi, PO, Me, AS, LA, CCh, CSta>:23 features
+P246: <B, HS, Wc, Sc2b, Ls, UnT, Sta, In, BAB, LG, Cuf, DSt, CBu, DCu, BB, Ord, Shi, PO, Me, AS, LA, SCh, ASta>:23 features
+P247: <Ve, HS, Wc, Tbc, Ls, UnT, Np, In, ODI, Bla, Cuf, OCu, CBu, DC, DCu, WB, Ord, Shi, PO, Me, SS, TA, ACh, ASta>:24 features
+P248: <Vic, HS, Kc, Sc2b, Ss, Tu, Sta, In, NAG, DB, Ches, DBu, ACu, Ord, Shi, PO, Me, AS, LA, CCh, ASta>:21 features
+P249: <Ya, HS, NK, Tbc, Ss, Tu, Sta, In, NAG, MB, Ches, DBu, ICu, Ord, Shi, PO, Me, StS, LA, CCh, ASta>:21 features
+P250: <Or, HS, NK, Sc2b, Ss, Tu, Np, In, BAB, Bla, Cuf, CBu, ACu, RB, Ord, Shi, PO, Me, SS, AA, ACh, SSta>:22 features
+P251: <Ru, HS, Wc, Tbc, Ls, Tu, Sta, In, NAG, MG, Cuf, OCu, CBu, AC, DCu, BB, Ord, Shi, PO, Me, AS, AA, ACh, CSta>:24 features
+P252: <Bev, HS, Bd, Ds, Ls, Tu, Sta, In, NAG, LB, Cuf, DBu, IC, DCu, Ord, Shi, PO, Me, AS, TA, SCh, SSta>:22 features
+P253: <Va, HS, Wc, R1b, Ls, UnT, Np, In, YD, Rr, Ches, ASt, CBu, AC, BB, Ord, Shi, PO, Me, AS, TA, SCh, ASta>:23 features
+P254: <F, HS, NK, Sc1b, Ls, UnT, Sta, In, BAB, MG, Cuf, DSt, CBu, AC, ACu, BB, Ord, Shi, PO, Me, StS, AA, SCh, CSta>:24 features
+P255: <I, HS, Bd, Sc1b, Ls, Tu, Np, In, NAG, LB, Ches, CBu, DC, DCu, BB, Ord, Shi, PO, Me, StS, AA, SCh, ASta>:23 features
+P256: <N, HS, Kc, Ds, Ss, Tu, Np, In, NAG, Cop, Cuf, ASt, CBu, IC, RB, Ord, Shi, PO, Me, SS, LA, ACh, CSta>:23 features
+P257: <Mcd, HS, Kc, Sc1b, Ss, Tu, Sta, In, NAG, LB, Cuf, ASt, CBu, AC, BB, Ord, Shi, PO, Me, StS, AA, ACh, SSta>:23 features
+P258: <Ri, HS, Suc, Sc2b, Ss, UnT, Sta, In, YD, LG, Cuf, OCu, CBu, DC, ACu, RB, Ord, Shi, PO, Me, SS, AA, ACh, SSta>:24 features
+P259: <E, HS, Wc, Sc1b, Ls, UnT, Np, In, BAB, MB, Cuf, CBu, IC, ACu, WB, Ord, Shi, PO, Me, StS, AA, CCh, ASta>:23 features
+P260: <L, HS, Suc, Tbc, Ls, Tu, Sta, In, ODI, Sil, Ches, OCu, CBu, ICu, BluB, Ord, Shi, PO, Me, SS, AA, SCh, CSta>:23 features
+P261: <Eli, HS, Wc, Sc1b, Ss, Tu, Sta, In, NAG, DG, Ches, CBu, AC, BB, Ord, Shi, PO, Me, AS, LA, CCh, SSta>:22 features
+P262: <Cr, HS, Wc, Sc1b, Ss, Tu, Np, In, YD, Go, Ches, OCu, CBu, IC, DCu, BluB, Ord, Shi, PO, Me, AS, TA, ACh, SSta>:24 features
+P263: <Holl, HS, Bd, Sc2b, Ls, UnT, Sta, In, ODI, Rr, Ches, ASt, CBu, AC, ACu, BluB, Ord, Shi, PO, Me, AS, AA, ACh, CSta>:24 features
+P264: <He, HS, NK, Sc2b, Ss, UnT, Np, In, NAG, DB, Cuf, DSt, CBu, DC, DCu, BB, Ord, Shi, PO, Me, AS, AA, SCh, CSta>:24 features
+P265: <El, HS, Rc, Sc1b, Ss, Tu, Sta, In, NAG, Sil, Cuf, ASt, CBu, BB, Ord, Shi, PO, Me, StS, TA, SCh, CSta>:22 features
+P266: <Ree, HS, NK, Sc1b, Ls, UnT, Np, In, YD, Gr, Ches, ASt, CBu, DC, ACu, RB, Ord, Shi, PO, Me, StS, LA, SCh, ASta>:24 features
+P267: <Man, HS, Bd, R1b, Ls, Tu, Np, In, ODI, Sil, Ches, ASt, CBu, DC, ACu, RB, Ord, Shi, PO, Me, StS, LA, CCh, ASta>:24 features
+P268: <B, HS, Rc, Sc2b, Ss, UnT, Np, In, NAG, Go, Cuf, OCu, DBu, IC, ICu, Ord, Shi, PO, Me, AS, TA, CCh, ASta>:23 features
+P269: <Gl, HS, NK, Tbc, Ss, UnT, Sta, In, YD, MB, Cuf, DBu, AC, DCu, Ord, Shi, PO, Me, StS, LA, CCh, SSta>:22 features
+P270: <Ca, HS, NK, Sc2b, Ss, Tu, Sta, In, NAG, LP, Cuf, DSt, DBu, Ord, Shi, PO, Me, StS, TA, SCh, ASta>:21 features
+P271: <Rei, HS, NK, Sc2b, Ls, Tu, Np, In, NAG, Sil, Cuf, OCu, CBu, ACu, BB, Ord, Shi, PO, Me, AS, TA, SCh, SSta>:23 features
+P272: <Tap, HS, Wc, Sc1b, Ls, UnT, Sta, In, ODI, Gr, Cuf, DBu, ICu, Ord, Shi, PO, Me, StS, LA, SCh, ASta>:21 features
+P273: <Ja, HS, Rc, Sc1b, Ls, Tu, Sta, In, YD, Pu, Ches, DSt, CBu, AC, DCu, BB, Ord, Shi, PO, Me, StS, AA, SCh, ASta>:24 features
+P274: <Bri, HS, Suc, Sc1b, Ss, UnT, Np, In, NAG, Gr, Cuf, OCu, CBu, DCu, BluB, Ord, Shi, PO, Me, SS, AA, ACh, ASta>:23 features
+P275: <Bev, HS, Wc, R1b, Ls, Tu, Sta, In, YD, Pu, Cuf, DBu, AC, ICu, Ord, Shi, PO, Me, StS, LA, CCh, SSta>:22 features
+P276: <Y, HS, Suc, Sc2b, Ss, UnT, Np, In, BAB, Rr, Ches, ASt, CBu, DC, DCu, RB, Ord, Shi, PO, Me, StS, AA, SCh, CSta>:24 features
+P277: <By, HS, NK, Tbc, Ls, UnT, Sta, In, YD, MG, Ches, DSt, CBu, DC, ACu, WB, Ord, Shi, PO, Me, StS, LA, SCh, SSta>:24 features
+P278: <Kayc, HS, Wc, R1b, Ls, Tu, Np, In, BAB, LC, Cuf, OCu, CBu, DC, ACu, WB, Ord, Shi, PO, Me, SS, TA, CCh, ASta>:24 features
+P279: <Man, HS, Bd, Tbc, Ss, Tu, Np, In, ODI, Cop, Cuf, OCu, CBu, DC, RB, Ord, Shi, PO, Me, StS, LA, ACh, SSta>:23 features
+P280: <Reg, HS, Bd, Sc2b, Ls, UnT, Sta, In, ODI, Sil, Ches, DSt, CBu, AC, ICu, RB, Ord, Shi, PO, Me, SS, LA, SCh, CSta>:24 features
+P281: <Rei, HS, Wc, Sc2b, Ls, UnT, Sta, In, YD, Sil, Ches, OCu, CBu, IC, ICu, WB, Ord, Shi, PO, Me, StS, LA, ACh, SSta>:24 features
+P282: <He, HS, Suc, Ds, Ss, UnT, Np, In, NAG, Gr, Ches, OCu, DBu, ICu, Ord, Shi, PO, Me, SS, TA, SCh, SSta>:22 features
+P283: <Be, HS, Wc, Tbc, Ss, UnT, Sta, In, BAB, Rr, Ches, CBu, ICu, BB, Ord, Shi, PO, Me, StS, TA, CCh, CSta>:22 features
+P284: <I, HS, Bd, R1b, Ls, Tu, Np, In, YD, Rr, Cuf, ASt, CBu, AC, WB, Ord, Shi, PO, Me, AS, LA, SCh, SSta>:23 features
+P285: <Ma, HS, Wc, Tbc, Ls, Tu, Np, In, YD, LC, Cuf, OCu, CBu, DC, ACu, WB, Ord, Shi, PO, Me, AS, LA, ACh, SSta>:24 features
+P286: <Holl, HS, Suc, Tbc, Ss, UnT, Np, In, NAG, LP, Ches, OCu, CBu, IC, BluB, Ord, Shi, PO, Me, StS, LA, ACh, SSta>:23 features
+P287: <P, HS, Suc, Tbc, Ss, UnT, Sta, In, ODI, DG, Ches, ASt, CBu, IC, WB, Ord, Shi, PO, Me, AS, TA, SCh, SSta>:23 features
+P288: <Ell, HS, Suc, Sc1b, Ss, Tu, Np, In, NAG, Pu, Cuf, OCu, CBu, DC, RB, Ord, Shi, PO, Me, StS, LA, CCh, ASta>:23 features
+P289: <Ke, HS, Rc, R1b, Ss, Tu, Np, In, NAG, LB, Ches, DBu, AC, ICu, Ord, Shi, PO, Me, AS, AA, SCh, ASta>:22 features
+P290: <Bea, HS, NK, R1b, Ls, Tu, Sta, In, ODI, Cop, Cuf, ASt, CBu, IC, ACu, BluB, Ord, Shi, PO, Me, StS, TA, ACh, ASta>:24 features
+P291: <Mcg, HS, Kc, Tbc, Ss, Tu, Sta, In, YD, Go, Cuf, DSt, DBu, IC, ICu, Ord, Shi, PO, Me, AS, TA, SCh, CSta>:23 features
+P292: <Pe, HS, Wc, Sc1b, Ss, UnT, Sta, In, BAB, MG, Ches, DSt, CBu, DC, DCu, BB, Ord, Shi, PO, Me, StS, AA, CCh, ASta>:24 features
+P293: <Tap, HS, Bd, Sc2b, Ls, Tu, Np, In, ODI, MG, Ches, DSt, DBu, Ord, Shi, PO, Me, StS, AA, SCh, ASta>:21 features
+P294: <Sc, HS, Rc, Tbc, Ss, Tu, Np, In, NAG, Gr, Cuf, ASt, CBu, DC, ACu, WB, Ord, Shi, PO, Me, SS, AA, SCh, SSta>:24 features
+P295: <Set, HS, Bd, Sc1b, Ss, UnT, Sta, In, ODI, Sil, Ches, CBu, AC, DCu, BluB, Ord, Shi, PO, Me, AS, AA, SCh, ASta>:23 features
+P296: <Bl, HS, Wc, Sc1b, Ss, UnT, Sta, In, NAG, Cop, Cuf, DSt, DBu, DC, DCu, Ord, Shi, PO, Me, AS, LA, SCh, ASta>:23 features
+P297: <Val, HS, Wc, Ds, Ss, Tu, Sta, In, ODI, Cop, Cuf, ASt, DBu, ACu, Ord, Shi, PO, Me, AS, AA, CCh, SSta>:22 features
+P298: <Jay, HS, Kc, Sc2b, Ss, UnT, Sta, In, ODI, LB, Cuf, DSt, CBu, IC, ICu, BluB, Ord, Shi, PO, Me, SS, LA, SCh, SSta>:24 features
+P299: <Car, HS, Kc, Sc1b, Ls, Tu, Sta, In, NAG, Cop, Cuf, CBu, DCu, WB, Ord, Shi, PO, Me, SS, AA, CCh, SSta>:22 features
+P300: <Hut, HS, NK, Ds, Ss, Tu, Np, In, ODI, LP, Ches, DBu, IC, DCu, Ord, Shi, PO, Me, AS, AA, CCh, CSta>:22 features
+P301: <Ree, HS, Rc, Ds, Ss, UnT, Sta, In, NAG, LP, Cuf, ASt, CBu, IC, RB, Ord, Shi, PO, Me, AS, LA, SCh, ASta>:23 features
+P302: <Maj, HS, Kc, Ds, Ss, UnT, Np, In, YD, MG, Cuf, CBu, AC, ICu, BluB, Ord, Shi, PO, Me, StS, AA, ACh, SSta>:23 features
+P303: <Hu, HS, Rc, Ds, Ls, Tu, Np, In, YD, Cop, Cuf, DSt, CBu, DC, ICu, BB, Ord, Shi, PO, Me, StS, AA, CCh, CSta>:24 features
+P304: <Br, HS, Suc, Ds, Ls, UnT, Sta, In, YD, Bla, Cuf, ASt, CBu, AC, ACu, BluB, Ord, Shi, PO, Me, SS, LA, CCh, ASta>:24 features
+P305: <Se, HS, Bd, Sc1b, Ss, UnT, Sta, In, YD, Rr, Ches, OCu, CBu, DC, WB, Ord, Shi, PO, Me, SS, AA, ACh, CSta>:23 features
+P306: <Calh, HS, Rc, Ds, Ls, UnT, Np, In, BAB, Cop, Ches, OCu, CBu, DCu, BluB, Ord, Shi, PO, Me, StS, LA, SCh, ASta>:23 features
+P307: <Tap, HS, Bd, Ds, Ss, Tu, Np, In, BAB, Pu, Ches, ASt, CBu, AC, DCu, RB, Ord, Shi, PO, Me, StS, TA, ACh, SSta>:24 features
+P308: <Wi, HS, NK, Ds, Ss, Tu, Np, In, BAB, MB, Cuf, CBu, AC, DCu, BluB, Ord, Shi, PO, Me, StS, AA, CCh, SSta>:23 features
+P309: <Reg, HS, Wc, Tbc, Ls, UnT, Np, In, YD, Bla, Cuf, OCu, DBu, AC, DCu, Ord, Shi, PO, Me, AS, AA, ACh, CSta>:23 features
+P310: <M, HS, NK, Tbc, Ls, UnT, Np, In, YD, MB, Ches, DSt, CBu, DC, ICu, BB, Ord, Shi, PO, Me, StS, AA, CCh, CSta>:24 features
+P311: <Mar, HS, Rc, Tbc, Ss, Tu, Np, In, YD, MB, Ches, OCu, CBu, AC, DCu, RB, Ord, Shi, PO, Me, StS, TA, ACh, CSta>:24 features
+P312: <Br, HS, Suc, Tbc, Ss, Tu, Sta, In, BAB, Pu, Ches, ASt, CBu, AC, ACu, BB, Ord, Shi, PO, Me, StS, AA, CCh, ASta>:24 features
+P313: <Ca, HS, Bd, Sc1b, Ls, Tu, Np, In, NAG, Cop, Ches, DSt, CBu, IC, DCu, BB, Ord, Shi, PO, Me, StS, LA, SCh, ASta>:24 features
+P314: <Vic, HS, Suc, Ds, Ls, UnT, Np, In, YD, LC, Ches, ASt, CBu, DC, DCu, RB, Ord, Shi, PO, Me, SS, TA, CCh, ASta>:24 features
+P315: <Ev, HS, NK, Sc2b, Ss, Tu, Sta, In, ODI, LB, Ches, ASt, CBu, AC, DCu, BB, Ord, Shi, PO, Me, SS, AA, ACh, SSta>:24 features
+P316: <Har, HS, Bd, Sc2b, Ss, Tu, Np, In, NAG, Bla, Cuf, DSt, CBu, IC, RB, Ord, Shi, PO, Me, StS, AA, ACh, CSta>:23 features
+P317: <Se, HS, Rc, Sc1b, Ss, UnT, Np, In, ODI, Bla, Ches, DSt, DBu, AC, ACu, Ord, Shi, PO, Me, StS, LA, SCh, ASta>:23 features
+P318: <Re, HS, NK, Sc2b, Ls, Tu, Np, In, BAB, Pu, Cuf, OCu, CBu, IC, ICu, BB, Ord, Shi, PO, Me, StS, LA, CCh, ASta>:24 features
+P319: <Calh, HS, Rc, Sc2b, Ls, Tu, Np, In, ODI, Pu, Ches, CBu, AC, ICu, RB, Ord, Shi, PO, Me, SS, AA, SCh, SSta>:23 features
+P320: <N, HS, NK, Ds, Ls, Tu, Np, In, ODI, Rr, Ches, OCu, CBu, AC, DCu, RB, Ord, Shi, PO, Me, StS, TA, SCh, CSta>:24 features
+P321: <Sa, HS, Kc, Ds, Ss, Tu, Np, In, NAG, LG, Ches, OCu, CBu, AC, DCu, BluB, Ord, Shi, PO, Me, SS, LA, CCh, SSta>:24 features
+P322: <We, HS, Bd, Tbc, Ls, Tu, Np, In, NAG, Sil, Ches, CBu, ICu, BluB, Ord, Shi, PO, Me, StS, LA, SCh, CSta>:22 features
+P323: <Mcc, HS, Suc, Sc1b, Ls, UnT, Np, In, YD, DB, Ches, DSt, CBu, DCu, WB, Ord, Shi, PO, Me, SS, TA, SCh, SSta>:23 features
+P324: <Ti, HS, NK, Ds, Ls, UnT, Np, In, NAG, DG, Cuf, ASt, CBu, ACu, BluB, Ord, Shi, PO, Me, StS, AA, CCh, ASta>:23 features
+P325: <Ak, HS, Kc, R1b, Ss, UnT, Np, In, BAB, MG, Ches, ASt, CBu, IC, DCu, BluB, Ord, Shi, PO, Me, AS, AA, SCh, CSta>:24 features
+P326: <Mcg, HS, Kc, R1b, Ls, Tu, Np, In, ODI, LB, Ches, OCu, DBu, ICu, Ord, Shi, PO, Me, AS, LA, ACh, CSta>:22 features
+P327: <By, HS, Wc, Ds, Ls, Tu, Sta, In, ODI, LB, Ches, DSt, CBu, ICu, BB, Ord, Shi, PO, Me, SS, LA, SCh, SSta>:23 features
+P328: <Van, HS, Wc, R1b, Ss, Tu, Np, In, BAB, Sil, Ches, DSt, CBu, DC, RB, Ord, Shi, PO, Me, StS, TA, CCh, SSta>:23 features
+P329: <Mcm, HS, Kc, Sc2b, Ls, UnT, Sta, In, BAB, LP, Cuf, ASt, CBu, AC, ICu, WB, Ord, Shi, PO, Me, AS, LA, CCh, SSta>:24 features
+P330: <Ew, HS, Suc, Ds, Ls, UnT, Np, In, BAB, Rr, Ches, ASt, CBu, AC, ICu, BB, Ord, Shi, PO, Me, StS, TA, ACh, CSta>:24 features
+P331: <Wi, HS, Kc, Ds, Ss, Tu, Np, In, NAG, MB, Cuf, DSt, DBu, IC, ACu, Ord, Shi, PO, Me, AS, AA, CCh, SSta>:23 features
+P332: <Gl, HS, NK, R1b, Ls, Tu, Sta, In, NAG, LC, Cuf, CBu, AC, ICu, WB, Ord, Shi, PO, Me, SS, TA, ACh, CSta>:23 features
+P333: <O, HS, Rc, Ds, Ls, UnT, Np, In, NAG, MG, Ches, OCu, CBu, AC, ICu, BluB, Ord, Shi, PO, Me, StS, AA, ACh, SSta>:24 features
+P334: <At, HS, NK, Tbc, Ss, Tu, Np, In, BAB, Bla, Ches, DSt, CBu, DC, ICu, WB, Ord, Shi, PO, Me, SS, TA, CCh, CSta>:24 features
+P335: <Mcc, HS, Rc, Sc2b, Ss, UnT, Np, In, YD, Bla, Ches, ASt, CBu, ICu, WB, Ord, Shi, PO, Me, SS, AA, SCh, ASta>:23 features
+P336: <Che, HS, Rc, Sc2b, Ss, UnT, Sta, In, ODI, Pu, Cuf, OCu, CBu, IC, DCu, WB, Ord, Shi, PO, Me, AS, AA, ACh, SSta>:24 features
+P337: <Sh, HS, Wc, Sc2b, Ls, UnT, Sta, In, BAB, LG, Ches, DSt, CBu, ACu, WB, Ord, Shi, PO, Me, AS, AA, SCh, CSta>:23 features
+P338: <Pe, HS, Wc, R1b, Ls, UnT, Np, In, BAB, Go, Cuf, ASt, CBu, ACu, WB, Ord, Shi, PO, Me, SS, LA, CCh, CSta>:23 features
+P339: <Alt, HS, Rc, Sc2b, Ss, Tu, Sta, In, NAG, Pu, Ches, DSt, CBu, BluB, Ord, Shi, PO, Me, AS, TA, SCh, SSta>:22 features
+P340: <Hal, HS, Rc, Sc1b, Ls, UnT, Np, In, ODI, LB, Ches, ASt, CBu, DC, BB, Ord, Shi, PO, Me, AS, TA, CCh, ASta>:23 features
+P341: <Ri, HS, NK, Ds, Ls, Tu, Sta, In, ODI, Rr, Ches, CBu, IC, ICu, RB, Ord, Shi, PO, Me, StS, TA, SCh, SSta>:23 features
+P342: <Jo, HS, NK, Sc1b, Ls, UnT, Np, In, BAB, Cop, Ches, OCu, DBu, AC, DCu, Ord, Shi, PO, Me, SS, LA, ACh, CSta>:23 features
+P343: <Mcd, HS, Suc, Tbc, Ss, Tu, Sta, In, NAG, LG, Cuf, CBu, DC, ICu, BB, Ord, Shi, PO, Me, AS, LA, ACh, ASta>:23 features
+P344: <Ber, HS, Suc, Ds, Ss, UnT, Np, In, YD, Gr, Ches, OCu, DBu, DC, Ord, Shi, PO, Me, AS, LA, ACh, ASta>:22 features
+P345: <D, HS, Kc, Ds, Ls, UnT, Np, In, NAG, LC, Cuf, OCu, DBu, IC, ACu, Ord, Shi, PO, Me, AS, AA, CCh, SSta>:23 features
+P346: <So, HS, Suc, Sc2b, Ls, UnT, Sta, In, BAB, Rr, Ches, DSt, CBu, DC, ICu, BB, Ord, Shi, PO, Me, StS, AA, CCh, CSta>:24 features
+P347: <Sw, HS, Suc, Ds, Ss, UnT, Sta, In, BAB, LP, Ches, DSt, CBu, IC, RB, Ord, Shi, PO, Me, AS, LA, SCh, CSta>:23 features
+P348: <Arb, HS, Bd, Sc2b, Ls, UnT, Np, In, ODI, Rr, Ches, DBu, AC, ACu, Ord, Shi, PO, Me, StS, AA, ACh, SSta>:22 features
+P349: <F, HS, Wc, Ds, Ss, Tu, Sta, In, YD, Bla, Ches, ASt, CBu, ACu, WB, Ord, Shi, PO, Me, StS, AA, ACh, CSta>:23 features
+P350: <Mart, HS, Suc, R1b, Ss, Tu, Np, In, YD, Sil, Cuf, ASt, DBu, IC, ICu, Ord, Shi, PO, Me, StS, TA, CCh, ASta>:23 features
+P351: <Reu, HS, Kc, Sc1b, Ls, Tu, Np, In, ODI, LG, Ches, DSt, DBu, AC, ACu, Ord, Shi, PO, Me, StS, AA, CCh, CSta>:23 features
+P352: <Ry, HS, Wc, Ds, Ls, Tu, Sta, In, NAG, LC, Cuf, ASt, CBu, DC, ICu, WB, Ord, Shi, PO, Me, AS, AA, SCh, SSta>:24 features
+P353: <Ja, HS, Wc, R1b, Ls, Tu, Np, In, NAG, LG, Cuf, OCu, CBu, DC, ICu, RB, Ord, Shi, PO, Me, AS, TA, CCh, ASta>:24 features
+P354: <Be, HS, Suc, Sc2b, Ss, UnT, Np, In, YD, Gr, Ches, ASt, CBu, AC, ACu, WB, Ord, Shi, PO, Me, SS, LA, CCh, CSta>:24 features
+P355: <N, HS, Kc, Ds, Ss, UnT, Sta, In, NAG, Rr, Ches, OCu, CBu, IC, ICu, BB, Ord, Shi, PO, Me, StS, AA, SCh, CSta>:24 features
+P356: <Calh, HS, Rc, R1b, Ls, Tu, Sta, In, BAB, Cop, Ches, DSt, CBu, ACu, RB, Ord, Shi, PO, Me, SS, AA, ACh, ASta>:23 features
+P357: <Rei, HS, Suc, Sc2b, Ls, UnT, Np, In, BAB, LP, Cuf, OCu, CBu, DC, DCu, BB, Ord, Shi, PO, Me, AS, AA, SCh, ASta>:24 features
+P358: <S, HS, Wc, Ds, Ls, UnT, Np, In, BAB, Go, Ches, DSt, CBu, ACu, BluB, Ord, Shi, PO, Me, StS, LA, SCh, SSta>:23 features
+P359: <B, HS, Rc, R1b, Ls, Tu, Sta, In, ODI, MG, Ches, DSt, CBu, RB, Ord, Shi, PO, Me, SS, TA, CCh, CSta>:22 features
+P360: <D, HS, Wc, R1b, Ls, UnT, Sta, In, NAG, Bla, Ches, ASt, CBu, IC, BluB, Ord, Shi, PO, Me, SS, TA, SCh, SSta>:23 features
+P361: <Ga, HS, NK, Sc2b, Ss, Tu, Sta, In, BAB, MG, Cuf, ASt, CBu, AC, DCu, BluB, Ord, Shi, PO, Me, AS, TA, ACh, SSta>:24 features
+P362: <Kat, HS, Suc, Ds, Ss, UnT, Sta, In, YD, Bla, Ches, ASt, DBu, Ord, Shi, PO, Me, AS, TA, SCh, SSta>:21 features
+P363: <Cl, HS, Suc, Tbc, Ss, Tu, Np, In, ODI, Go, Ches, CBu, AC, BB, Ord, Shi, PO, Me, StS, LA, ACh, ASta>:22 features
+P364: <Al, HS, Wc, Sc1b, Ss, Tu, Np, In, BAB, LC, Cuf, ASt, DBu, IC, ACu, Ord, Shi, PO, Me, StS, TA, CCh, SSta>:23 features
+P365: <R, HS, Rc, R1b, Ls, Tu, Sta, In, YD, Pu, Cuf, OCu, CBu, IC, DCu, WB, Ord, Shi, PO, Me, AS, TA, SCh, CSta>:24 features
+P366: <P, HS, Wc, Sc1b, Ls, Tu, Sta, In, ODI, Bla, Ches, DSt, CBu, AC, ICu, WB, Ord, Shi, PO, Me, SS, TA, ACh, CSta>:24 features
+P367: <H, HS, Rc, Sc1b, Ss, Tu, Np, In, YD, LP, Ches, DSt, CBu, AC, DCu, RB, Ord, Shi, PO, Me, SS, LA, CCh, SSta>:24 features
+P368: <Gy, HS, Wc, Tbc, Ls, UnT, Sta, In, YD, Cop, Ches, OCu, CBu, AC, DCu, RB, Ord, Shi, PO, Me, AS, TA, ACh, CSta>:24 features
+P369: <How, HS, Rc, Sc1b, Ls, UnT, Np, In, ODI, Sil, Ches, CBu, ICu, BluB, Ord, Shi, PO, Me, SS, TA, ACh, ASta>:22 features
+P370: <Maj, HS, Kc, Sc1b, Ss, Tu, Np, In, YD, Cop, Ches, DSt, CBu, DC, DCu, BB, Ord, Shi, PO, Me, SS, LA, SCh, CSta>:24 features
+P371: <Eli, HS, Bd, Tbc, Ls, UnT, Sta, In, YD, Cop, Cuf, CBu, DC, ICu, BB, Ord, Shi, PO, Me, SS, TA, SCh, SSta>:23 features
+P372: <Or, HS, Bd, Sc1b, Ls, Tu, Sta, In, NAG, LP, Ches, ASt, CBu, DC, DCu, BluB, Ord, Shi, PO, Me, SS, AA, SCh, SSta>:24 features
+P373: <Fl, HS, Rc, Sc2b, Ss, Tu, Sta, In, ODI, MB, Cuf, ASt, CBu, AC, BluB, Ord, Shi, PO, Me, AS, AA, ACh, ASta>:23 features
+P374: <Mcd, HS, Bd, Ds, Ls, Tu, Np, In, ODI, LP, Ches, DSt, DBu, AC, Ord, Shi, PO, Me, SS, TA, CCh, CSta>:22 features
+P375: <Ho, HS, Wc, R1b, Ls, UnT, Sta, In, BAB, LB, Ches, OCu, CBu, DC, BB, Ord, Shi, PO, Me, SS, LA, CCh, SSta>:23 features
+P376: <Li, HS, Bd, Ds, Ls, UnT, Sta, In, YD, LP, Ches, DSt, CBu, IC, ACu, WB, Ord, Shi, PO, Me, StS, LA, ACh, ASta>:24 features
+P377: <H, HS, Rc, R1b, Ls, UnT, Sta, In, BAB, Sil, Ches, ASt, DBu, ACu, Ord, Shi, PO, Me, SS, TA, CCh, ASta>:22 features
+P378: <Mo, HS, Wc, R1b, Ls, Tu, Np, In, BAB, DG, Cuf, CBu, AC, BluB, Ord, Shi, PO, Me, StS, LA, CCh, SSta>:22 features
+P379: <Wn, HS, Bd, Ds, Ls, Tu, Np, In, YD, Rr, Cuf, ASt, CBu, DC, BB, Ord, Shi, PO, Me, SS, TA, ACh, ASta>:23 features
+P380: <Ho, HS, Rc, Sc1b, Ss, UnT, Sta, In, YD, MG, Ches, DSt, CBu, DC, ICu, BB, Ord, Shi, PO, Me, SS, TA, CCh, SSta>:24 features
+P381: <Ke, HS, NK, Tbc, Ss, UnT, Np, In, BAB, Rr, Cuf, DSt, CBu, ACu, WB, Ord, Shi, PO, Me, SS, AA, CCh, SSta>:23 features
+P382: <Vic, HS, NK, Sc2b, Ss, UnT, Sta, In, YD, Bla, Ches, DBu, Ord, Shi, PO, Me, AS, AA, CCh, ASta>:20 features
+P383: <Cra, HS, Wc, Tbc, Ls, UnT, Np, In, ODI, Rr, Ches, CBu, IC, ACu, BluB, Ord, Shi, PO, Me, SS, AA, SCh, SSta>:23 features
+P384: <Gy, HS, Wc, Tbc, Ls, UnT, Sta, In, ODI, MB, Cuf, ASt, CBu, DC, BB, Ord, Shi, PO, Me, StS, LA, CCh, ASta>:23 features
+P385: <Ma, HS, Rc, Sc2b, Ss, UnT, Sta, In, BAB, LC, Ches, ASt, CBu, DC, DCu, BB, Ord, Shi, PO, Me, SS, TA, SCh, SSta>:24 features
+P386: <Le, HS, Wc, Sc2b, Ls, Tu, Np, In, BAB, Bla, Cuf, CBu, IC, DCu, BluB, Ord, Shi, PO, Me, AS, AA, ACh, CSta>:23 features
+P387: <An, HS, Kc, R1b, Ss, UnT, Sta, In, YD, LC, Ches, OCu, CBu, IC, ACu, BB, Ord, Shi, PO, Me, StS, TA, ACh, SSta>:24 features
+P388: <Kayc, HS, Bd, Sc2b, Ss, Tu, Sta, In, NAG, DB, Cuf, CBu, DC, ICu, WB, Ord, Shi, PO, Me, StS, AA, ACh, ASta>:23 features
+P389: <A, HS, Suc, Tbc, Ss, UnT, Np, In, YD, MB, Cuf, DSt, CBu, ACu, WB, Ord, Shi, PO, Me, SS, TA, ACh, SSta>:23 features
+P390: <Mid, HS, Bd, Tbc, Ls, Tu, Np, In, YD, DG, Cuf, ASt, CBu, AC, ACu, BB, Ord, Shi, PO, Me, AS, LA, ACh, CSta>:24 features
+P391: <Vi, HS, Suc, Tbc, Ls, UnT, Sta, In, ODI, LC, Cuf, OCu, CBu, DC, ACu, WB, Ord, Shi, PO, Me, StS, TA, CCh, CSta>:24 features
+P392: <Har, HS, NK, Sc2b, Ss, UnT, Np, In, NAG, LC, Cuf, CBu, ACu, WB, Ord, Shi, PO, Me, StS, TA, SCh, ASta>:22 features
+P393: <Marv, HS, Rc, Sc2b, Ls, UnT, Sta, In, BAB, Gr, Cuf, DSt, CBu, DCu, BB, Ord, Shi, PO, Me, StS, AA, SCh, CSta>:23 features
+P394: <Ga, HS, Rc, R1b, Ls, UnT, Sta, In, BAB, MG, Cuf, CBu, AC, WB, Ord, Shi, PO, Me, AS, TA, SCh, CSta>:22 features
+P395: <Fa, HS, Kc, Sc1b, Ss, UnT, Np, In, ODI, Sil, Cuf, ASt, CBu, ACu, BB, Ord, Shi, PO, Me, StS, AA, CCh, SSta>:23 features
+P396: <Th, HS, Wc, Tbc, Ss, Tu, Sta, In, YD, LB, Ches, DBu, ACu, Ord, Shi, PO, Me, StS, AA, CCh, SSta>:21 features
+P397: <S, HS, Wc, Ds, Ss, Tu, Sta, In, YD, MG, Ches, OCu, DBu, AC, Ord, Shi, PO, Me, SS, AA, CCh, CSta>:22 features
+P398: <Po, HS, Rc, Ds, Ls, UnT, Np, In, ODI, LB, Ches, OCu, CBu, AC, DCu, WB, Ord, Shi, PO, Me, AS, AA, SCh, CSta>:24 features
+P399: <Val, HS, Suc, Ds, Ss, Tu, Sta, In, ODI, Cop, Cuf, DSt, CBu, IC, ICu, BluB, Ord, Shi, PO, Me, AS, AA, SCh, ASta>:24 features
+P400: <Arm, HS, Kc, Sc1b, Ls, UnT, Np, In, ODI, DB, Cuf, CBu, ACu, BluB, Ord, Shi, PO, Me, SS, TA, ACh, SSta>:22 features
+P401: <Ol, HS, Rc, Sc1b, Ls, Tu, Sta, In, YD, LG, Cuf, ASt, CBu, DC, ICu, WB, Ord, Shi, PO, Me, StS, TA, CCh, ASta>:24 features
+P402: <Ma, HS, Suc, R1b, Ls, UnT, Sta, In, NAG, MG, Cuf, DSt, CBu, DC, ICu, WB, Ord, Shi, PO, Me, SS, AA, CCh, SSta>:24 features
+P403: <E, HS, Bd, Ds, Ss, UnT, Np, In, BAB, Cop, Cuf, OCu, CBu, ACu, BB, Ord, Shi, PO, Me, SS, LA, CCh, CSta>:23 features
+P404: <Wi, HS, Wc, Ds, Ls, Tu, Sta, In, ODI, Gr, Cuf, CBu, AC, ICu, RB, Ord, Shi, PO, Me, StS, LA, ACh, ASta>:23 features
+P405: <Fl, HS, Bd, Sc1b, Ls, Tu, Np, CBu, AC, WB, Ord, Shi, PO, Me, StS, LA, CCh, SSta>:18 features
+P406: <A, HS, Wc, R1b, Ls, UnT, Np, In, BAB, Go, Ches, OCu, CBu, DC, ACu, WB, Ord, Shi, PO, Me, StS, AA, CCh, ASta>:24 features
+P407: <Mu, HS, Bd, Sc2b, Ls, UnT, Sta, In, NAG, DG, Ches, ASt, CBu, DCu, BluB, Ord, Shi, PO, Me, StS, LA, SCh, SSta>:23 features
+P408: <Sh, HS, NK, Tbc, Ls, UnT, Np, In, ODI, Bla, Cuf, OCu, CBu, AC, ICu, BB, Ord, Shi, PO, Me, SS, LA, ACh, ASta>:24 features
+P409: <N, HS, Kc, Sc1b, Ss, UnT, Np, In, YD, LP, Cuf, DSt, CBu, AC, DCu, BB, Ord, Shi, PO, Me, AS, AA, ACh, SSta>:24 features
+P410: <S, HS, Suc, R1b, Ls, Tu, Np, In, ODI, Bla, Ches, DBu, IC, ACu, Ord, Shi, PO, Me, AS, TA, CCh, ASta>:22 features
+P411: <Cas, HS, Kc, Sc2b, Ss, UnT, Sta, In, ODI, Cop, Cuf, DSt, CBu, IC, DCu, BB, Ord, Shi, PO, Me, SS, AA, CCh, SSta>:24 features
+P412: <Ri, HS, Suc, Tbc, Ss, UnT, Np, In, BAB, Gr, Ches, OCu, CBu, AC, BluB, Ord, Shi, PO, Me, AS, LA, ACh, ASta>:23 features
+P413: <P, HS, Suc, Sc1b, Ls, Tu, Sta, In, BAB, Pu, Cuf, DSt, CBu, AC, ICu, WB, Ord, Shi, PO, Me, AS, AA, ACh, SSta>:24 features
+P414: <Cha, HS, Kc, Tbc, Ss, UnT, Sta, In, ODI, MB, Ches, CBu, AC, ICu, WB, Ord, Shi, PO, Me, AS, AA, ACh, CSta>:23 features
+P415: <Hu, HS, Rc, Sc2b, Ls, UnT, Np, In, NAG, LB, Ches, OCu, CBu, AC, ACu, WB, Ord, Shi, PO, Me, SS, LA, SCh, CSta>:24 features
+P416: <Bens, HS, Suc, Tbc, Ls, UnT, Np, In, NAG, MB, Ches, ASt, CBu, DC, DCu, BluB, Ord, Shi, PO, Me, StS, AA, ACh, ASta>:24 features
+Total Valid Products in SPL: 416
+Total Sampled Products read from UniGen: 416
+--------------------------------------------------

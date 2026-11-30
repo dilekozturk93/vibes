@@ -8,7 +8,7 @@ import java.util.Map;
 
 /**
  * Base class for FTS-level mutation operators. Modelled after the
- * ESG-Fx-side {@code MutationOperator} hierarchy used in the user's prior
+ * ESG-Fx-side {@code MutationOperator} hierarchy used in the prior
  * published study, ported to operate on
  * {@link FeaturedTransitionSystem}.
  *
@@ -22,7 +22,7 @@ import java.util.Map;
  * performed here. Invalid mutants are still emitted and counted; downstream
  * coverage / fault-detection analysis is responsible for deciding what to
  * do with them. This mirrors how the ESG-Fx pipeline reports both valid
- * and "invalid" mutants and matches the user's published methodology.
+ * and "invalid" mutants and matches the methodology of the earlier ESG-Fx study.
  */
 public abstract class MutationOperator {
 

@@ -82,7 +82,7 @@ public final class PerProductMutationReportGenerator {
          * {@link SamplesConfigurationLoader} instead of
          * {@link be.vibes.solver.Sat4JSolverFacade#getSolutions()}. Used
          * for SPLs whose feature-model is too large for exhaustive
-         * enumeration (Syngovia, Tesla, HockertyShirts in the user's
+         * enumeration (Syngovia, Tesla, HockertyShirts in the
          * prior published study).
          */
         final String samples;
@@ -174,7 +174,7 @@ public final class PerProductMutationReportGenerator {
 
     /**
      * Per-random-walk step ceiling expressed as a multiple of the repaired
-     * product FTS' transition count. 2× is the user-agreed default (large
+     * product FTS' transition count. 2× is the agreed default (large
      * enough not to truncate sensible walks, small enough to actually cut
      * pathological cycles).
      */
@@ -247,7 +247,7 @@ public final class PerProductMutationReportGenerator {
         // Family-level (SPL-level) all-states baseline per Devroey 2014.
         // Computed ONCE per SPL for SPLs whose feature model is small
         // enough for SAT-driven walk enumeration. For samples-mode SPLs
-        // (Syngovia/Tesla/HockertyShirts in the user's prior published
+        // (Syngovia/Tesla/HockertyShirts in the earlier
         // study) the Devroey AllStates algorithm is intractable —
         // 60+ feature-model variables produce SAT-satisfiability walks
         // that the priority-queue search cannot exhaust in any reasonable
@@ -677,7 +677,7 @@ public final class PerProductMutationReportGenerator {
         // 300 random suites. This is strictly more inclusive of
         // "non-equivalent" than the legacy single-representative random
         // — fewer mutants classified equivalent, denser equivalence
-        // signal, paper-fair under the user-agreed definition.
+        // signal, paper-fair under the agreed definition.
         Set<String> tmEquivalent = equivalentMutantKeys(tmMutants,
                 tmFamilyState, tmState, tmTrans, tmPair, tmRandomUnionKilled);
         Set<String> aexEquivalent = equivalentMutantKeys(aexMutants,
@@ -852,7 +852,7 @@ public final class PerProductMutationReportGenerator {
         // ---- RQ3 CSV: efficiency = killed / total transitions actually
         // EXECUTED by the suite under a strict reset-per-TestCase
         // executor. Denominator is TestExecution.executeSuite(suite,
-        // repaired).getTotalRealTransitions() — the user-original RQ3
+        // repaired).getTotalRealTransitions() — the original RQ3
         // definition. This was temporarily switched to a static raw-count
         // in fc29817 because the pre-refactor pair pipeline produced
         // suites with mass step-0 refusals (executor reset-per-TC vs.

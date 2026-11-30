@@ -22,7 +22,7 @@
 # Output: CSV files in milestone-reports/metrics/ (append mode), per-run
 # logs in milestone-reports/metrics/logs/rq1/runID-NN.log .
 #
-# Inspired by the user's ESG-Fx-side files/bashscripts/RQ2_*.sh.
+# Inspired by the ESG-Fx-side files/bashscripts/RQ2_*.sh.
 
 set -euo pipefail
 

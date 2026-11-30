@@ -1,6 +1,6 @@
 # Cloud Cluster Pipeline (DigitalOcean)
 
-Inspired by the user's prior ESG-Fx cluster scripts (`Setup_And_Run_DigitalOcean.sh`,
+Inspired by the earlier ESG-Fx cluster scripts (`Setup_And_Run_DigitalOcean.sh`,
 `Cluster_Monitor.sh`, `Collect_Results_RQ*.sh`), adapted to VIBeS layout.
 
 ## Why cloud?

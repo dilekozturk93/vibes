@@ -10,7 +10,7 @@ import java.util.Iterator;
 
 /**
  * Counts valid configurations enumerated by VIBeS' Sat4JSolverFacade
- * for every SPL under {@code cases/} and compares them to the user's
+ * for every SPL under {@code cases/} and compares them to the
  * ESG-Fx reference table. No mutation of pipeline state — only counts.
  */
 public class ConfigCountAudit {

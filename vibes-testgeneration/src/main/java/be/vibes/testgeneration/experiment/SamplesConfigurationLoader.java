@@ -17,12 +17,12 @@ import java.util.Map;
  * Builds an {@link Iterator}{@code <Configuration>} from a UniGen-style
  * DIMACS sample file plus its feature-name mapping. Used for SPLs whose
  * feature-model is too large to enumerate exhaustively via
- * {@link be.vibes.solver.Sat4JSolverFacade#getSolutions()}; the user's
+ * {@link be.vibes.solver.Sat4JSolverFacade#getSolutions()}; the
  * prior published study (Syngovia, Tesla, HockertyShirts) pre-sampled
  * 400-product subsets through UniGen and we reuse those files verbatim
  * to keep the evaluation methodologically aligned.
  *
- * <p>Inspired by {@code SamplesToProductESGFx} in the user's ESG-Fx
+ * <p>Inspired by {@code SamplesToProductESGFx} in the ESG-Fx
  * codebase. Two simplifications relative to the ESG-Fx-side loader:
  * <ul>
  *   <li>UniGen samples are already feature-model-valid; this loader

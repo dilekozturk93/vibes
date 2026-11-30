@@ -10,7 +10,7 @@
 #   Step 1: RQ2 + RQ3 single-pass run via run-rq2-rq3-mutation.sh.
 #           - 5 SPLs (SVM, eMail, Elevator, BankAccountv2, SAS)
 #           - RANDOM_SEED_COUNT=100 (paper-fair baseline, explicit)
-#           - XMX=5g (user's machine: 8 GB RAM)
+#           - XMX=5g (machine with 8 GB RAM)
 #           - Writes rq2-coverage-directed.csv + rq2-random-baseline.csv
 #             + rq3-efficiency.csv (one shot, deterministic).
 #           - If java exits non-zero, ABORTS the orchestrator (set -e);

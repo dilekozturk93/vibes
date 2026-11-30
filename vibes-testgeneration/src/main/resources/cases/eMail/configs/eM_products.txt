@@ -1,0 +1,27 @@
+P0001: <e>:1 features
+P0002: <e, ad>:2 features
+P0003: <e, au>:2 features
+P0004: <e, au, ad>:3 features
+P0005: <e, au, f>:3 features
+P0006: <e, f>:2 features
+P0007: <e, ad, f>:3 features
+P0008: <e, au, ad, f>:4 features
+P0009: <e, au, en>:3 features
+P0010: <e, en>:2 features
+P0011: <e, ad, en>:3 features
+P0012: <e, au, ad, en>:4 features
+P0013: <e, au, en, s>:4 features
+P0014: <e, s>:2 features
+P0015: <e, ad, s>:3 features
+P0016: <e, au, s>:3 features
+P0017: <e, au, ad, s>:4 features
+P0018: <e, au, s, f>:4 features
+P0019: <e, s, f>:3 features
+P0020: <e, ad, s, f>:4 features
+P0021: <e, au, ad, s, f>:5 features
+P0022: <e, au, ad, en, s>:5 features
+P0023: <e, en, s>:3 features
+P0024: <e, ad, en, s>:4 features
+Total Valid Products in SPL: 24
+Total Sampled Products: 24
+--------------------------------------------------

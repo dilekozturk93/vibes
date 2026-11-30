@@ -1,0 +1,2667 @@
+P0001: <sas, a, e, vs, vc, vr, sa>:7 features
+P0002: <sas, ta, a, e, vs, vc, vr, sa>:8 features
+P0003: <sas, e, vs, vc, vr, sa, q>:7 features
+P0004: <sas, ta, e, vs, vc, vr, sa, q>:8 features
+P0005: <sas, vs, vc, vr, sa, b, s>:7 features
+P0006: <sas, ta, vs, vc, vr, sa, b, s>:8 features
+P0007: <sas, vs, vc, vr, sa, f, s>:7 features
+P0008: <sas, ta, vs, vc, vr, sa, f, s>:8 features
+P0009: <sas, ta, vs, vc, ur, vr, sa, f, s>:9 features
+P0010: <sas, ta, a, e, vs, vc, ur>:7 features
+P0011: <sas, ta, a, e, vs, vc, ur, sa>:8 features
+P0012: <sas, ta, e, vs, vc, ur, q>:7 features
+P0013: <sas, ta, e, vs, vc, ur, sa, q>:8 features
+P0014: <sas, ta, vs, vc, ur, b, s>:7 features
+P0015: <sas, ta, vs, vc, ur, sa, b, s>:8 features
+P0016: <sas, ta, vs, vc, ur, f, s>:7 features
+P0017: <sas, ta, vs, vc, ur, sa, f, s>:8 features
+P0018: <sas, ta, vs, vc, ur, vr, sa, b, s>:9 features
+P0019: <sas, ta, a, e, vs, vc, ur, vr, sa>:9 features
+P0020: <sas, ta, e, vs, vc, ur, vr, sa, q>:9 features
+P0021: <sas, ta, vs, vc, ur, vr, mas, sa, b, s>:10 features
+P0022: <sas, a, e, vs, vc, mas, sa>:7 features
+P0023: <sas, ta, a, e, vs, vc, mas, sa>:8 features
+P0024: <sas, e, vs, vc, mas, sa, q>:7 features
+P0025: <sas, ta, e, vs, vc, mas, sa, q>:8 features
+P0026: <sas, vs, vc, mas, sa, b, s>:7 features
+P0027: <sas, ta, vs, vc, mas, sa, b, s>:8 features
+P0028: <sas, vs, vc, mas, sa, f, s>:7 features
+P0029: <sas, ta, vs, vc, mas, sa, f, s>:8 features
+P0030: <sas, vs, vc, vr, mas, sa, f, s>:8 features
+P0031: <sas, a, e, vs, vc, vr, mas, sa>:8 features
+P0032: <sas, ta, a, e, vs, vc, vr, mas, sa>:9 features
+P0033: <sas, e, vs, vc, vr, mas, sa, q>:8 features
+P0034: <sas, ta, e, vs, vc, vr, mas, sa, q>:9 features
+P0035: <sas, vs, vc, vr, mas, sa, b, s>:8 features
+P0036: <sas, ta, vs, vc, vr, mas, sa, b, s>:9 features
+P0037: <sas, ta, vs, vc, vr, mas, sa, f, s>:9 features
+P0038: <sas, ta, vs, vc, ur, vr, mas, sa, f, s>:10 features
+P0039: <sas, ta, a, e, vs, vc, ur, mas, sa>:9 features
+P0040: <sas, ta, e, vs, vc, ur, mas, sa, q>:9 features
+P0041: <sas, ta, vs, vc, ur, mas, sa, b, s>:9 features
+P0042: <sas, ta, vs, vc, ur, mas, sa, f, s>:9 features
+P0043: <sas, ta, a, e, vs, vc, ur, vr, mas, sa>:10 features
+P0044: <sas, ta, e, vs, vc, ur, vr, mas, sa, q>:10 features
+P0045: <sas, ta, e, vs, vc, ur, taa, vr, mas, sa, q>:11 features
+P0046: <sas, ta, a, e, vs, vc, ur, taa>:8 features
+P0047: <sas, ta, a, e, vs, vc, ur, taa, sa>:9 features
+P0048: <sas, ta, e, vs, vc, ur, taa, q>:8 features
+P0049: <sas, ta, e, vs, vc, ur, taa, sa, q>:9 features
+P0050: <sas, ta, vs, vc, ur, taa, b, s>:8 features
+P0051: <sas, ta, vs, vc, ur, taa, sa, b, s>:9 features
+P0052: <sas, ta, vs, vc, ur, taa, f, s>:8 features
+P0053: <sas, ta, vs, vc, ur, taa, sa, f, s>:9 features
+P0054: <sas, ta, vs, vc, ur, taa, vr, sa, f, s>:10 features
+P0055: <sas, ta, a, e, vs, vc, ur, taa, vr, sa>:10 features
+P0056: <sas, ta, e, vs, vc, ur, taa, vr, sa, q>:10 features
+P0057: <sas, ta, vs, vc, ur, taa, vr, sa, b, s>:10 features
+P0058: <sas, ta, vs, vc, ur, taa, vr, mas, sa, f, s>:11 features
+P0059: <sas, ta, a, e, vs, vc, ur, taa, mas, sa>:10 features
+P0060: <sas, ta, e, vs, vc, ur, taa, mas, sa, q>:10 features
+P0061: <sas, ta, vs, vc, ur, taa, mas, sa, b, s>:10 features
+P0062: <sas, ta, vs, vc, ur, taa, mas, sa, f, s>:10 features
+P0063: <sas, ta, vs, vc, ur, taa, vr, mas, sa, b, s>:11 features
+P0064: <sas, ta, a, e, vs, vc, ur, taa, vr, mas, sa>:11 features
+P0065: <sas, ta, anc, vs, vc, ur, taa, vr, mas, sa, b, s>:12 features
+P0066: <sas, ta, anc, a, e, vs, vr, sa>:8 features
+P0067: <sas, ta, anc, e, vs, vr, sa, q>:8 features
+P0068: <sas, ta, anc, vs, vr, sa, b, s>:8 features
+P0069: <sas, ta, anc, vs, vr, sa, f, s>:8 features
+P0070: <sas, ta, anc, vs, ur, vr, sa, f, s>:9 features
+P0071: <sas, ta, anc, a, e, vs, ur>:7 features
+P0072: <sas, ta, anc, a, e, vs, ur, sa>:8 features
+P0073: <sas, ta, anc, e, vs, ur, q>:7 features
+P0074: <sas, ta, anc, e, vs, ur, sa, q>:8 features
+P0075: <sas, ta, anc, vs, ur, b, s>:7 features
+P0076: <sas, ta, anc, vs, ur, sa, b, s>:8 features
+P0077: <sas, ta, anc, vs, ur, f, s>:7 features
+P0078: <sas, ta, anc, vs, ur, sa, f, s>:8 features
+P0079: <sas, ta, anc, vs, ur, vr, sa, b, s>:9 features
+P0080: <sas, ta, anc, a, e, vs, ur, vr, sa>:9 features
+P0081: <sas, ta, anc, e, vs, ur, vr, sa, q>:9 features
+P0082: <sas, ta, anc, vs, ur, vr, mas, sa, b, s>:10 features
+P0083: <sas, ta, anc, a, e, vs, mas, sa>:8 features
+P0084: <sas, ta, anc, e, vs, mas, sa, q>:8 features
+P0085: <sas, ta, anc, vs, mas, sa, b, s>:8 features
+P0086: <sas, ta, anc, vs, mas, sa, f, s>:8 features
+P0087: <sas, ta, anc, vs, vr, mas, sa, f, s>:9 features
+P0088: <sas, ta, anc, a, e, vs, vr, mas, sa>:9 features
+P0089: <sas, ta, anc, e, vs, vr, mas, sa, q>:9 features
+P0090: <sas, ta, anc, vs, vr, mas, sa, b, s>:9 features
+P0091: <sas, ta, anc, vs, ur, vr, mas, sa, f, s>:10 features
+P0092: <sas, ta, anc, a, e, vs, ur, mas, sa>:9 features
+P0093: <sas, ta, anc, e, vs, ur, mas, sa, q>:9 features
+P0094: <sas, ta, anc, vs, ur, mas, sa, b, s>:9 features
+P0095: <sas, ta, anc, vs, ur, mas, sa, f, s>:9 features
+P0096: <sas, ta, anc, a, e, vs, ur, vr, mas, sa>:10 features
+P0097: <sas, ta, anc, e, vs, ur, vr, mas, sa, q>:10 features
+P0098: <sas, ta, anc, e, vs, ur, taa, vr, mas, sa, q>:11 features
+P0099: <sas, ta, anc, a, e, vs, ur, taa>:8 features
+P0100: <sas, ta, anc, a, e, vs, ur, taa, sa>:9 features
+P0101: <sas, ta, anc, e, vs, ur, taa, q>:8 features
+P0102: <sas, ta, anc, e, vs, ur, taa, sa, q>:9 features
+P0103: <sas, ta, anc, vs, ur, taa, b, s>:8 features
+P0104: <sas, ta, anc, vs, ur, taa, sa, b, s>:9 features
+P0105: <sas, ta, anc, vs, ur, taa, f, s>:8 features
+P0106: <sas, ta, anc, vs, ur, taa, sa, f, s>:9 features
+P0107: <sas, ta, anc, vs, ur, taa, vr, sa, f, s>:10 features
+P0108: <sas, ta, anc, a, e, vs, ur, taa, vr, sa>:10 features
+P0109: <sas, ta, anc, e, vs, ur, taa, vr, sa, q>:10 features
+P0110: <sas, ta, anc, vs, ur, taa, vr, sa, b, s>:10 features
+P0111: <sas, ta, anc, vs, ur, taa, vr, mas, sa, f, s>:11 features
+P0112: <sas, ta, anc, a, e, vs, ur, taa, mas, sa>:10 features
+P0113: <sas, ta, anc, e, vs, ur, taa, mas, sa, q>:10 features
+P0114: <sas, ta, anc, vs, ur, taa, mas, sa, b, s>:10 features
+P0115: <sas, ta, anc, vs, ur, taa, mas, sa, f, s>:10 features
+P0116: <sas, ta, anc, vs, ur, taa, vr, mas, sa, b, s>:11 features
+P0117: <sas, ta, anc, a, e, vs, ur, taa, vr, mas, sa>:11 features
+P0118: <sas, ta, anc, vs, vc, ur, taa, mas, sa, b, s>:11 features
+P0119: <sas, ta, anc, a, e, vs, vc, vr, sa>:9 features
+P0120: <sas, ta, anc, e, vs, vc, vr, sa, q>:9 features
+P0121: <sas, ta, anc, vs, vc, vr, sa, b, s>:9 features
+P0122: <sas, ta, anc, vs, vc, vr, sa, f, s>:9 features
+P0123: <sas, ta, anc, vs, vc, ur, vr, sa, f, s>:10 features
+P0124: <sas, ta, anc, a, e, vs, vc, ur>:8 features
+P0125: <sas, ta, anc, a, e, vs, vc, ur, sa>:9 features
+P0126: <sas, ta, anc, e, vs, vc, ur, q>:8 features
+P0127: <sas, ta, anc, e, vs, vc, ur, sa, q>:9 features
+P0128: <sas, ta, anc, vs, vc, ur, b, s>:8 features
+P0129: <sas, ta, anc, vs, vc, ur, sa, b, s>:9 features
+P0130: <sas, ta, anc, vs, vc, ur, f, s>:8 features
+P0131: <sas, ta, anc, vs, vc, ur, sa, f, s>:9 features
+P0132: <sas, ta, anc, vs, vc, ur, vr, sa, b, s>:10 features
+P0133: <sas, ta, anc, a, e, vs, vc, ur, vr, sa>:10 features
+P0134: <sas, ta, anc, e, vs, vc, ur, vr, sa, q>:10 features
+P0135: <sas, ta, anc, vs, vc, ur, vr, mas, sa, b, s>:11 features
+P0136: <sas, ta, anc, a, e, vs, vc, mas, sa>:9 features
+P0137: <sas, ta, anc, e, vs, vc, mas, sa, q>:9 features
+P0138: <sas, ta, anc, vs, vc, mas, sa, b, s>:9 features
+P0139: <sas, ta, anc, vs, vc, mas, sa, f, s>:9 features
+P0140: <sas, ta, anc, vs, vc, vr, mas, sa, f, s>:10 features
+P0141: <sas, ta, anc, a, e, vs, vc, vr, mas, sa>:10 features
+P0142: <sas, ta, anc, e, vs, vc, vr, mas, sa, q>:10 features
+P0143: <sas, ta, anc, vs, vc, vr, mas, sa, b, s>:10 features
+P0144: <sas, ta, anc, vs, vc, ur, vr, mas, sa, f, s>:11 features
+P0145: <sas, ta, anc, a, e, vs, vc, ur, mas, sa>:10 features
+P0146: <sas, ta, anc, e, vs, vc, ur, mas, sa, q>:10 features
+P0147: <sas, ta, anc, vs, vc, ur, mas, sa, b, s>:10 features
+P0148: <sas, ta, anc, vs, vc, ur, mas, sa, f, s>:10 features
+P0149: <sas, ta, anc, a, e, vs, vc, ur, vr, mas, sa>:11 features
+P0150: <sas, ta, anc, e, vs, vc, ur, vr, mas, sa, q>:11 features
+P0151: <sas, ta, anc, e, vs, vc, ur, taa, vr, mas, sa, q>:12 features
+P0152: <sas, ta, anc, a, e, vs, vc, ur, taa>:9 features
+P0153: <sas, ta, anc, a, e, vs, vc, ur, taa, sa>:10 features
+P0154: <sas, ta, anc, e, vs, vc, ur, taa, q>:9 features
+P0155: <sas, ta, anc, e, vs, vc, ur, taa, sa, q>:10 features
+P0156: <sas, ta, anc, vs, vc, ur, taa, b, s>:9 features
+P0157: <sas, ta, anc, vs, vc, ur, taa, sa, b, s>:10 features
+P0158: <sas, ta, anc, vs, vc, ur, taa, f, s>:9 features
+P0159: <sas, ta, anc, vs, vc, ur, taa, sa, f, s>:10 features
+P0160: <sas, ta, anc, vs, vc, ur, taa, vr, sa, f, s>:11 features
+P0161: <sas, ta, anc, a, e, vs, vc, ur, taa, vr, sa>:11 features
+P0162: <sas, ta, anc, e, vs, vc, ur, taa, vr, sa, q>:11 features
+P0163: <sas, ta, anc, vs, vc, ur, taa, vr, sa, b, s>:11 features
+P0164: <sas, ta, anc, vs, vc, ur, taa, vr, mas, sa, f, s>:12 features
+P0165: <sas, ta, anc, a, e, vs, vc, ur, taa, mas, sa>:11 features
+P0166: <sas, ta, anc, e, vs, vc, ur, taa, mas, sa, q>:11 features
+P0167: <sas, ta, anc, vs, vc, ur, taa, mas, sa, f, s>:11 features
+P0168: <sas, ta, anc, a, e, vs, vc, ur, taa, vr, mas, sa>:12 features
+P0169: <sas, ta, anc, ucd, e, vs, vc, ur, taa, vr, mas, sa, q>:13 features
+P0170: <sas, ta, anc, ucd, a, e, vs, vr, sa>:9 features
+P0171: <sas, ta, anc, ucd, e, vs, vr, sa, q>:9 features
+P0172: <sas, ta, anc, ucd, vs, vr, sa, b, s>:9 features
+P0173: <sas, ta, anc, ucd, vs, vr, sa, f, s>:9 features
+P0174: <sas, ta, anc, ucd, vs, ur, vr, sa, f, s>:10 features
+P0175: <sas, ta, anc, ucd, a, e, vs, ur>:8 features
+P0176: <sas, ta, anc, ucd, a, e, vs, ur, sa>:9 features
+P0177: <sas, ta, anc, ucd, e, vs, ur, q>:8 features
+P0178: <sas, ta, anc, ucd, e, vs, ur, sa, q>:9 features
+P0179: <sas, ta, anc, ucd, vs, ur, b, s>:8 features
+P0180: <sas, ta, anc, ucd, vs, ur, sa, b, s>:9 features
+P0181: <sas, ta, anc, ucd, vs, ur, f, s>:8 features
+P0182: <sas, ta, anc, ucd, vs, ur, sa, f, s>:9 features
+P0183: <sas, ta, anc, ucd, vs, ur, vr, sa, b, s>:10 features
+P0184: <sas, ta, anc, ucd, a, e, vs, ur, vr, sa>:10 features
+P0185: <sas, ta, anc, ucd, e, vs, ur, vr, sa, q>:10 features
+P0186: <sas, ta, anc, ucd, vs, ur, vr, mas, sa, b, s>:11 features
+P0187: <sas, ta, anc, ucd, a, e, vs, mas, sa>:9 features
+P0188: <sas, ta, anc, ucd, e, vs, mas, sa, q>:9 features
+P0189: <sas, ta, anc, ucd, vs, mas, sa, b, s>:9 features
+P0190: <sas, ta, anc, ucd, vs, mas, sa, f, s>:9 features
+P0191: <sas, ta, anc, ucd, vs, vr, mas, sa, f, s>:10 features
+P0192: <sas, ta, anc, ucd, a, e, vs, vr, mas, sa>:10 features
+P0193: <sas, ta, anc, ucd, e, vs, vr, mas, sa, q>:10 features
+P0194: <sas, ta, anc, ucd, vs, vr, mas, sa, b, s>:10 features
+P0195: <sas, ta, anc, ucd, vs, ur, vr, mas, sa, f, s>:11 features
+P0196: <sas, ta, anc, ucd, a, e, vs, ur, mas, sa>:10 features
+P0197: <sas, ta, anc, ucd, e, vs, ur, mas, sa, q>:10 features
+P0198: <sas, ta, anc, ucd, vs, ur, mas, sa, b, s>:10 features
+P0199: <sas, ta, anc, ucd, vs, ur, mas, sa, f, s>:10 features
+P0200: <sas, ta, anc, ucd, a, e, vs, ur, vr, mas, sa>:11 features
+P0201: <sas, ta, anc, ucd, e, vs, ur, vr, mas, sa, q>:11 features
+P0202: <sas, ta, anc, ucd, e, vs, ur, taa, vr, mas, sa, q>:12 features
+P0203: <sas, ta, anc, ucd, a, e, vs, ur, taa>:9 features
+P0204: <sas, ta, anc, ucd, a, e, vs, ur, taa, sa>:10 features
+P0205: <sas, ta, anc, ucd, e, vs, ur, taa, q>:9 features
+P0206: <sas, ta, anc, ucd, e, vs, ur, taa, sa, q>:10 features
+P0207: <sas, ta, anc, ucd, vs, ur, taa, b, s>:9 features
+P0208: <sas, ta, anc, ucd, vs, ur, taa, sa, b, s>:10 features
+P0209: <sas, ta, anc, ucd, vs, ur, taa, f, s>:9 features
+P0210: <sas, ta, anc, ucd, vs, ur, taa, sa, f, s>:10 features
+P0211: <sas, ta, anc, ucd, vs, ur, taa, vr, sa, f, s>:11 features
+P0212: <sas, ta, anc, ucd, a, e, vs, ur, taa, vr, sa>:11 features
+P0213: <sas, ta, anc, ucd, e, vs, ur, taa, vr, sa, q>:11 features
+P0214: <sas, ta, anc, ucd, vs, ur, taa, vr, sa, b, s>:11 features
+P0215: <sas, ta, anc, ucd, vs, ur, taa, vr, mas, sa, f, s>:12 features
+P0216: <sas, ta, anc, ucd, a, e, vs, ur, taa, mas, sa>:11 features
+P0217: <sas, ta, anc, ucd, e, vs, ur, taa, mas, sa, q>:11 features
+P0218: <sas, ta, anc, ucd, vs, ur, taa, mas, sa, b, s>:11 features
+P0219: <sas, ta, anc, ucd, vs, ur, taa, mas, sa, f, s>:11 features
+P0220: <sas, ta, anc, ucd, vs, ur, taa, vr, mas, sa, b, s>:12 features
+P0221: <sas, ta, anc, ucd, a, e, vs, ur, taa, vr, mas, sa>:12 features
+P0222: <sas, ta, anc, ucd, vs, vc, ur, taa, vr, mas, sa, b, s>:13 features
+P0223: <sas, ta, anc, ucd, a, e, vs, vc, vr, sa>:10 features
+P0224: <sas, ta, anc, ucd, e, vs, vc, vr, sa, q>:10 features
+P0225: <sas, ta, anc, ucd, vs, vc, vr, sa, b, s>:10 features
+P0226: <sas, ta, anc, ucd, vs, vc, vr, sa, f, s>:10 features
+P0227: <sas, ta, anc, ucd, vs, vc, ur, vr, sa, f, s>:11 features
+P0228: <sas, ta, anc, ucd, a, e, vs, vc, ur>:9 features
+P0229: <sas, ta, anc, ucd, a, e, vs, vc, ur, sa>:10 features
+P0230: <sas, ta, anc, ucd, e, vs, vc, ur, q>:9 features
+P0231: <sas, ta, anc, ucd, e, vs, vc, ur, sa, q>:10 features
+P0232: <sas, ta, anc, ucd, vs, vc, ur, b, s>:9 features
+P0233: <sas, ta, anc, ucd, vs, vc, ur, sa, b, s>:10 features
+P0234: <sas, ta, anc, ucd, vs, vc, ur, f, s>:9 features
+P0235: <sas, ta, anc, ucd, vs, vc, ur, sa, f, s>:10 features
+P0236: <sas, ta, anc, ucd, vs, vc, ur, vr, sa, b, s>:11 features
+P0237: <sas, ta, anc, ucd, a, e, vs, vc, ur, vr, sa>:11 features
+P0238: <sas, ta, anc, ucd, e, vs, vc, ur, vr, sa, q>:11 features
+P0239: <sas, ta, anc, ucd, vs, vc, ur, vr, mas, sa, b, s>:12 features
+P0240: <sas, ta, anc, ucd, a, e, vs, vc, mas, sa>:10 features
+P0241: <sas, ta, anc, ucd, e, vs, vc, mas, sa, q>:10 features
+P0242: <sas, ta, anc, ucd, vs, vc, mas, sa, b, s>:10 features
+P0243: <sas, ta, anc, ucd, vs, vc, mas, sa, f, s>:10 features
+P0244: <sas, ta, anc, ucd, vs, vc, vr, mas, sa, f, s>:11 features
+P0245: <sas, ta, anc, ucd, a, e, vs, vc, vr, mas, sa>:11 features
+P0246: <sas, ta, anc, ucd, e, vs, vc, vr, mas, sa, q>:11 features
+P0247: <sas, ta, anc, ucd, vs, vc, vr, mas, sa, b, s>:11 features
+P0248: <sas, ta, anc, ucd, vs, vc, ur, vr, mas, sa, f, s>:12 features
+P0249: <sas, ta, anc, ucd, a, e, vs, vc, ur, mas, sa>:11 features
+P0250: <sas, ta, anc, ucd, e, vs, vc, ur, mas, sa, q>:11 features
+P0251: <sas, ta, anc, ucd, vs, vc, ur, mas, sa, b, s>:11 features
+P0252: <sas, ta, anc, ucd, vs, vc, ur, mas, sa, f, s>:11 features
+P0253: <sas, ta, anc, ucd, a, e, vs, vc, ur, vr, mas, sa>:12 features
+P0254: <sas, ta, anc, ucd, e, vs, vc, ur, vr, mas, sa, q>:12 features
+P0255: <sas, ta, anc, ucd, e, vs, vc, ur, taa, mas, sa, q>:12 features
+P0256: <sas, ta, anc, ucd, a, e, vs, vc, ur, taa>:10 features
+P0257: <sas, ta, anc, ucd, a, e, vs, vc, ur, taa, sa>:11 features
+P0258: <sas, ta, anc, ucd, e, vs, vc, ur, taa, q>:10 features
+P0259: <sas, ta, anc, ucd, e, vs, vc, ur, taa, sa, q>:11 features
+P0260: <sas, ta, anc, ucd, vs, vc, ur, taa, b, s>:10 features
+P0261: <sas, ta, anc, ucd, vs, vc, ur, taa, sa, b, s>:11 features
+P0262: <sas, ta, anc, ucd, vs, vc, ur, taa, f, s>:10 features
+P0263: <sas, ta, anc, ucd, vs, vc, ur, taa, sa, f, s>:11 features
+P0264: <sas, ta, anc, ucd, vs, vc, ur, taa, vr, sa, f, s>:12 features
+P0265: <sas, ta, anc, ucd, a, e, vs, vc, ur, taa, vr, sa>:12 features
+P0266: <sas, ta, anc, ucd, e, vs, vc, ur, taa, vr, sa, q>:12 features
+P0267: <sas, ta, anc, ucd, vs, vc, ur, taa, vr, sa, b, s>:12 features
+P0268: <sas, ta, anc, ucd, vs, vc, ur, taa, vr, mas, sa, f, s>:13 features
+P0269: <sas, ta, anc, ucd, a, e, vs, vc, ur, taa, mas, sa>:12 features
+P0270: <sas, ta, anc, ucd, vs, vc, ur, taa, mas, sa, b, s>:12 features
+P0271: <sas, ta, anc, ucd, vs, vc, ur, taa, mas, sa, f, s>:12 features
+P0272: <sas, ta, anc, ucd, a, e, vs, vc, ur, taa, vr, mas, sa>:13 features
+P0273: <sas, ta, dc, anc, ucd, e, vs, vc, ur, taa, vr, mas, sa, q>:14 features
+P0274: <sas, ta, dc, a, e, vs, vr, sa>:8 features
+P0275: <sas, ta, dc, e, vs, vr, sa, q>:8 features
+P0276: <sas, ta, dc, vs, vr, sa, b, s>:8 features
+P0277: <sas, ta, dc, vs, vr, sa, f, s>:8 features
+P0278: <sas, ta, dc, vs, ur, vr, sa, f, s>:9 features
+P0279: <sas, ta, dc, a, e, vs, ur>:7 features
+P0280: <sas, ta, dc, a, e, vs, ur, sa>:8 features
+P0281: <sas, ta, dc, e, vs, ur, q>:7 features
+P0282: <sas, ta, dc, e, vs, ur, sa, q>:8 features
+P0283: <sas, ta, dc, vs, ur, b, s>:7 features
+P0284: <sas, ta, dc, vs, ur, sa, b, s>:8 features
+P0285: <sas, ta, dc, vs, ur, f, s>:7 features
+P0286: <sas, ta, dc, vs, ur, sa, f, s>:8 features
+P0287: <sas, ta, dc, vs, ur, vr, sa, b, s>:9 features
+P0288: <sas, ta, dc, a, e, vs, ur, vr, sa>:9 features
+P0289: <sas, ta, dc, e, vs, ur, vr, sa, q>:9 features
+P0290: <sas, ta, dc, vs, ur, vr, mas, sa, b, s>:10 features
+P0291: <sas, ta, dc, a, e, vs, mas, sa>:8 features
+P0292: <sas, ta, dc, e, vs, mas, sa, q>:8 features
+P0293: <sas, ta, dc, vs, mas, sa, b, s>:8 features
+P0294: <sas, ta, dc, vs, mas, sa, f, s>:8 features
+P0295: <sas, ta, dc, vs, vr, mas, sa, f, s>:9 features
+P0296: <sas, ta, dc, a, e, vs, vr, mas, sa>:9 features
+P0297: <sas, ta, dc, e, vs, vr, mas, sa, q>:9 features
+P0298: <sas, ta, dc, vs, vr, mas, sa, b, s>:9 features
+P0299: <sas, ta, dc, vs, ur, vr, mas, sa, f, s>:10 features
+P0300: <sas, ta, dc, a, e, vs, ur, mas, sa>:9 features
+P0301: <sas, ta, dc, e, vs, ur, mas, sa, q>:9 features
+P0302: <sas, ta, dc, vs, ur, mas, sa, b, s>:9 features
+P0303: <sas, ta, dc, vs, ur, mas, sa, f, s>:9 features
+P0304: <sas, ta, dc, a, e, vs, ur, vr, mas, sa>:10 features
+P0305: <sas, ta, dc, e, vs, ur, vr, mas, sa, q>:10 features
+P0306: <sas, ta, dc, e, vs, ur, taa, vr, mas, sa, q>:11 features
+P0307: <sas, ta, dc, a, e, vs, ur, taa>:8 features
+P0308: <sas, ta, dc, a, e, vs, ur, taa, sa>:9 features
+P0309: <sas, ta, dc, e, vs, ur, taa, q>:8 features
+P0310: <sas, ta, dc, e, vs, ur, taa, sa, q>:9 features
+P0311: <sas, ta, dc, vs, ur, taa, b, s>:8 features
+P0312: <sas, ta, dc, vs, ur, taa, sa, b, s>:9 features
+P0313: <sas, ta, dc, vs, ur, taa, f, s>:8 features
+P0314: <sas, ta, dc, vs, ur, taa, sa, f, s>:9 features
+P0315: <sas, ta, dc, vs, ur, taa, vr, sa, f, s>:10 features
+P0316: <sas, ta, dc, a, e, vs, ur, taa, vr, sa>:10 features
+P0317: <sas, ta, dc, e, vs, ur, taa, vr, sa, q>:10 features
+P0318: <sas, ta, dc, vs, ur, taa, vr, sa, b, s>:10 features
+P0319: <sas, ta, dc, vs, ur, taa, vr, mas, sa, f, s>:11 features
+P0320: <sas, ta, dc, a, e, vs, ur, taa, mas, sa>:10 features
+P0321: <sas, ta, dc, e, vs, ur, taa, mas, sa, q>:10 features
+P0322: <sas, ta, dc, vs, ur, taa, mas, sa, b, s>:10 features
+P0323: <sas, ta, dc, vs, ur, taa, mas, sa, f, s>:10 features
+P0324: <sas, ta, dc, vs, ur, taa, vr, mas, sa, b, s>:11 features
+P0325: <sas, ta, dc, a, e, vs, ur, taa, vr, mas, sa>:11 features
+P0326: <sas, ta, dc, vs, vc, ur, taa, vr, mas, sa, b, s>:12 features
+P0327: <sas, ta, dc, a, e, vs, vc, vr, sa>:9 features
+P0328: <sas, ta, dc, e, vs, vc, vr, sa, q>:9 features
+P0329: <sas, ta, dc, vs, vc, vr, sa, b, s>:9 features
+P0330: <sas, ta, dc, vs, vc, vr, sa, f, s>:9 features
+P0331: <sas, ta, dc, vs, vc, ur, vr, sa, f, s>:10 features
+P0332: <sas, ta, dc, a, e, vs, vc, ur>:8 features
+P0333: <sas, ta, dc, a, e, vs, vc, ur, sa>:9 features
+P0334: <sas, ta, dc, e, vs, vc, ur, q>:8 features
+P0335: <sas, ta, dc, e, vs, vc, ur, sa, q>:9 features
+P0336: <sas, ta, dc, vs, vc, ur, b, s>:8 features
+P0337: <sas, ta, dc, vs, vc, ur, sa, b, s>:9 features
+P0338: <sas, ta, dc, vs, vc, ur, f, s>:8 features
+P0339: <sas, ta, dc, vs, vc, ur, sa, f, s>:9 features
+P0340: <sas, ta, dc, vs, vc, ur, vr, sa, b, s>:10 features
+P0341: <sas, ta, dc, a, e, vs, vc, ur, vr, sa>:10 features
+P0342: <sas, ta, dc, e, vs, vc, ur, vr, sa, q>:10 features
+P0343: <sas, ta, dc, vs, vc, ur, vr, mas, sa, b, s>:11 features
+P0344: <sas, ta, dc, a, e, vs, vc, mas, sa>:9 features
+P0345: <sas, ta, dc, e, vs, vc, mas, sa, q>:9 features
+P0346: <sas, ta, dc, vs, vc, mas, sa, b, s>:9 features
+P0347: <sas, ta, dc, vs, vc, mas, sa, f, s>:9 features
+P0348: <sas, ta, dc, vs, vc, vr, mas, sa, f, s>:10 features
+P0349: <sas, ta, dc, a, e, vs, vc, vr, mas, sa>:10 features
+P0350: <sas, ta, dc, e, vs, vc, vr, mas, sa, q>:10 features
+P0351: <sas, ta, dc, vs, vc, vr, mas, sa, b, s>:10 features
+P0352: <sas, ta, dc, vs, vc, ur, vr, mas, sa, f, s>:11 features
+P0353: <sas, ta, dc, a, e, vs, vc, ur, mas, sa>:10 features
+P0354: <sas, ta, dc, e, vs, vc, ur, mas, sa, q>:10 features
+P0355: <sas, ta, dc, vs, vc, ur, mas, sa, b, s>:10 features
+P0356: <sas, ta, dc, vs, vc, ur, mas, sa, f, s>:10 features
+P0357: <sas, ta, dc, a, e, vs, vc, ur, vr, mas, sa>:11 features
+P0358: <sas, ta, dc, e, vs, vc, ur, vr, mas, sa, q>:11 features
+P0359: <sas, ta, dc, e, vs, vc, ur, taa, vr, mas, sa, q>:12 features
+P0360: <sas, ta, dc, a, e, vs, vc, ur, taa>:9 features
+P0361: <sas, ta, dc, a, e, vs, vc, ur, taa, sa>:10 features
+P0362: <sas, ta, dc, e, vs, vc, ur, taa, q>:9 features
+P0363: <sas, ta, dc, e, vs, vc, ur, taa, sa, q>:10 features
+P0364: <sas, ta, dc, vs, vc, ur, taa, b, s>:9 features
+P0365: <sas, ta, dc, vs, vc, ur, taa, sa, b, s>:10 features
+P0366: <sas, ta, dc, vs, vc, ur, taa, f, s>:9 features
+P0367: <sas, ta, dc, vs, vc, ur, taa, sa, f, s>:10 features
+P0368: <sas, ta, dc, vs, vc, ur, taa, vr, sa, f, s>:11 features
+P0369: <sas, ta, dc, a, e, vs, vc, ur, taa, vr, sa>:11 features
+P0370: <sas, ta, dc, e, vs, vc, ur, taa, vr, sa, q>:11 features
+P0371: <sas, ta, dc, vs, vc, ur, taa, vr, sa, b, s>:11 features
+P0372: <sas, ta, dc, vs, vc, ur, taa, vr, mas, sa, f, s>:12 features
+P0373: <sas, ta, dc, a, e, vs, vc, ur, taa, mas, sa>:11 features
+P0374: <sas, ta, dc, e, vs, vc, ur, taa, mas, sa, q>:11 features
+P0375: <sas, ta, dc, vs, vc, ur, taa, mas, sa, b, s>:11 features
+P0376: <sas, ta, dc, vs, vc, ur, taa, mas, sa, f, s>:11 features
+P0377: <sas, ta, dc, a, e, vs, vc, ur, taa, vr, mas, sa>:12 features
+P0378: <sas, ta, dc, anc, e, vs, vc, ur, taa, vr, mas, sa, q>:13 features
+P0379: <sas, ta, dc, anc, a, e, vs, vr, sa>:9 features
+P0380: <sas, ta, dc, anc, e, vs, vr, sa, q>:9 features
+P0381: <sas, ta, dc, anc, vs, vr, sa, b, s>:9 features
+P0382: <sas, ta, dc, anc, vs, vr, sa, f, s>:9 features
+P0383: <sas, ta, dc, anc, vs, ur, vr, sa, f, s>:10 features
+P0384: <sas, ta, dc, anc, a, e, vs, ur>:8 features
+P0385: <sas, ta, dc, anc, a, e, vs, ur, sa>:9 features
+P0386: <sas, ta, dc, anc, e, vs, ur, q>:8 features
+P0387: <sas, ta, dc, anc, e, vs, ur, sa, q>:9 features
+P0388: <sas, ta, dc, anc, vs, ur, b, s>:8 features
+P0389: <sas, ta, dc, anc, vs, ur, sa, b, s>:9 features
+P0390: <sas, ta, dc, anc, vs, ur, f, s>:8 features
+P0391: <sas, ta, dc, anc, vs, ur, sa, f, s>:9 features
+P0392: <sas, ta, dc, anc, vs, ur, vr, sa, b, s>:10 features
+P0393: <sas, ta, dc, anc, a, e, vs, ur, vr, sa>:10 features
+P0394: <sas, ta, dc, anc, e, vs, ur, vr, sa, q>:10 features
+P0395: <sas, ta, dc, anc, vs, ur, vr, mas, sa, b, s>:11 features
+P0396: <sas, ta, dc, anc, a, e, vs, mas, sa>:9 features
+P0397: <sas, ta, dc, anc, e, vs, mas, sa, q>:9 features
+P0398: <sas, ta, dc, anc, vs, mas, sa, b, s>:9 features
+P0399: <sas, ta, dc, anc, vs, mas, sa, f, s>:9 features
+P0400: <sas, ta, dc, anc, vs, vr, mas, sa, f, s>:10 features
+P0401: <sas, ta, dc, anc, a, e, vs, vr, mas, sa>:10 features
+P0402: <sas, ta, dc, anc, e, vs, vr, mas, sa, q>:10 features
+P0403: <sas, ta, dc, anc, vs, vr, mas, sa, b, s>:10 features
+P0404: <sas, ta, dc, anc, vs, ur, vr, mas, sa, f, s>:11 features
+P0405: <sas, ta, dc, anc, a, e, vs, ur, mas, sa>:10 features
+P0406: <sas, ta, dc, anc, e, vs, ur, mas, sa, q>:10 features
+P0407: <sas, ta, dc, anc, vs, ur, mas, sa, b, s>:10 features
+P0408: <sas, ta, dc, anc, vs, ur, mas, sa, f, s>:10 features
+P0409: <sas, ta, dc, anc, a, e, vs, ur, vr, mas, sa>:11 features
+P0410: <sas, ta, dc, anc, e, vs, ur, vr, mas, sa, q>:11 features
+P0411: <sas, ta, dc, anc, e, vs, ur, taa, vr, mas, sa, q>:12 features
+P0412: <sas, ta, dc, anc, a, e, vs, ur, taa>:9 features
+P0413: <sas, ta, dc, anc, a, e, vs, ur, taa, sa>:10 features
+P0414: <sas, ta, dc, anc, e, vs, ur, taa, q>:9 features
+P0415: <sas, ta, dc, anc, e, vs, ur, taa, sa, q>:10 features
+P0416: <sas, ta, dc, anc, vs, ur, taa, b, s>:9 features
+P0417: <sas, ta, dc, anc, vs, ur, taa, sa, b, s>:10 features
+P0418: <sas, ta, dc, anc, vs, ur, taa, f, s>:9 features
+P0419: <sas, ta, dc, anc, vs, ur, taa, sa, f, s>:10 features
+P0420: <sas, ta, dc, anc, vs, ur, taa, vr, sa, f, s>:11 features
+P0421: <sas, ta, dc, anc, a, e, vs, ur, taa, vr, sa>:11 features
+P0422: <sas, ta, dc, anc, e, vs, ur, taa, vr, sa, q>:11 features
+P0423: <sas, ta, dc, anc, vs, ur, taa, vr, sa, b, s>:11 features
+P0424: <sas, ta, dc, anc, vs, ur, taa, vr, mas, sa, f, s>:12 features
+P0425: <sas, ta, dc, anc, a, e, vs, ur, taa, mas, sa>:11 features
+P0426: <sas, ta, dc, anc, e, vs, ur, taa, mas, sa, q>:11 features
+P0427: <sas, ta, dc, anc, vs, ur, taa, mas, sa, b, s>:11 features
+P0428: <sas, ta, dc, anc, vs, ur, taa, mas, sa, f, s>:11 features
+P0429: <sas, ta, dc, anc, vs, ur, taa, vr, mas, sa, b, s>:12 features
+P0430: <sas, ta, dc, anc, a, e, vs, ur, taa, vr, mas, sa>:12 features
+P0431: <sas, ta, dc, anc, vs, vc, ur, taa, vr, mas, sa, b, s>:13 features
+P0432: <sas, ta, dc, anc, a, e, vs, vc, vr, sa>:10 features
+P0433: <sas, ta, dc, anc, e, vs, vc, vr, sa, q>:10 features
+P0434: <sas, ta, dc, anc, vs, vc, vr, sa, b, s>:10 features
+P0435: <sas, ta, dc, anc, vs, vc, vr, sa, f, s>:10 features
+P0436: <sas, ta, dc, anc, vs, vc, ur, vr, sa, f, s>:11 features
+P0437: <sas, ta, dc, anc, a, e, vs, vc, ur>:9 features
+P0438: <sas, ta, dc, anc, a, e, vs, vc, ur, sa>:10 features
+P0439: <sas, ta, dc, anc, e, vs, vc, ur, q>:9 features
+P0440: <sas, ta, dc, anc, e, vs, vc, ur, sa, q>:10 features
+P0441: <sas, ta, dc, anc, vs, vc, ur, b, s>:9 features
+P0442: <sas, ta, dc, anc, vs, vc, ur, sa, b, s>:10 features
+P0443: <sas, ta, dc, anc, vs, vc, ur, f, s>:9 features
+P0444: <sas, ta, dc, anc, vs, vc, ur, sa, f, s>:10 features
+P0445: <sas, ta, dc, anc, vs, vc, ur, vr, sa, b, s>:11 features
+P0446: <sas, ta, dc, anc, a, e, vs, vc, ur, vr, sa>:11 features
+P0447: <sas, ta, dc, anc, e, vs, vc, ur, vr, sa, q>:11 features
+P0448: <sas, ta, dc, anc, vs, vc, ur, vr, mas, sa, b, s>:12 features
+P0449: <sas, ta, dc, anc, a, e, vs, vc, mas, sa>:10 features
+P0450: <sas, ta, dc, anc, e, vs, vc, mas, sa, q>:10 features
+P0451: <sas, ta, dc, anc, vs, vc, mas, sa, b, s>:10 features
+P0452: <sas, ta, dc, anc, vs, vc, mas, sa, f, s>:10 features
+P0453: <sas, ta, dc, anc, vs, vc, vr, mas, sa, f, s>:11 features
+P0454: <sas, ta, dc, anc, a, e, vs, vc, vr, mas, sa>:11 features
+P0455: <sas, ta, dc, anc, e, vs, vc, vr, mas, sa, q>:11 features
+P0456: <sas, ta, dc, anc, vs, vc, vr, mas, sa, b, s>:11 features
+P0457: <sas, ta, dc, anc, vs, vc, ur, vr, mas, sa, f, s>:12 features
+P0458: <sas, ta, dc, anc, a, e, vs, vc, ur, mas, sa>:11 features
+P0459: <sas, ta, dc, anc, e, vs, vc, ur, mas, sa, q>:11 features
+P0460: <sas, ta, dc, anc, vs, vc, ur, mas, sa, b, s>:11 features
+P0461: <sas, ta, dc, anc, vs, vc, ur, mas, sa, f, s>:11 features
+P0462: <sas, ta, dc, anc, a, e, vs, vc, ur, vr, mas, sa>:12 features
+P0463: <sas, ta, dc, anc, e, vs, vc, ur, vr, mas, sa, q>:12 features
+P0464: <sas, ta, dc, anc, e, vs, vc, ur, taa, mas, sa, q>:12 features
+P0465: <sas, ta, dc, anc, a, e, vs, vc, ur, taa>:10 features
+P0466: <sas, ta, dc, anc, a, e, vs, vc, ur, taa, sa>:11 features
+P0467: <sas, ta, dc, anc, e, vs, vc, ur, taa, q>:10 features
+P0468: <sas, ta, dc, anc, e, vs, vc, ur, taa, sa, q>:11 features
+P0469: <sas, ta, dc, anc, vs, vc, ur, taa, b, s>:10 features
+P0470: <sas, ta, dc, anc, vs, vc, ur, taa, sa, b, s>:11 features
+P0471: <sas, ta, dc, anc, vs, vc, ur, taa, f, s>:10 features
+P0472: <sas, ta, dc, anc, vs, vc, ur, taa, sa, f, s>:11 features
+P0473: <sas, ta, dc, anc, vs, vc, ur, taa, vr, sa, f, s>:12 features
+P0474: <sas, ta, dc, anc, a, e, vs, vc, ur, taa, vr, sa>:12 features
+P0475: <sas, ta, dc, anc, e, vs, vc, ur, taa, vr, sa, q>:12 features
+P0476: <sas, ta, dc, anc, vs, vc, ur, taa, vr, sa, b, s>:12 features
+P0477: <sas, ta, dc, anc, vs, vc, ur, taa, vr, mas, sa, f, s>:13 features
+P0478: <sas, ta, dc, anc, a, e, vs, vc, ur, taa, mas, sa>:12 features
+P0479: <sas, ta, dc, anc, vs, vc, ur, taa, mas, sa, b, s>:12 features
+P0480: <sas, ta, dc, anc, vs, vc, ur, taa, mas, sa, f, s>:12 features
+P0481: <sas, ta, dc, anc, a, e, vs, vc, ur, taa, vr, mas, sa>:13 features
+P0482: <sas, ta, dc, anc, ucd, e, vs, vc, ur, taa, mas, sa, q>:13 features
+P0483: <sas, ta, dc, anc, ucd, a, e, vs, vr, sa>:10 features
+P0484: <sas, ta, dc, anc, ucd, e, vs, vr, sa, q>:10 features
+P0485: <sas, ta, dc, anc, ucd, vs, vr, sa, b, s>:10 features
+P0486: <sas, ta, dc, anc, ucd, vs, vr, sa, f, s>:10 features
+P0487: <sas, ta, dc, anc, ucd, vs, ur, vr, sa, f, s>:11 features
+P0488: <sas, ta, dc, anc, ucd, a, e, vs, ur>:9 features
+P0489: <sas, ta, dc, anc, ucd, a, e, vs, ur, sa>:10 features
+P0490: <sas, ta, dc, anc, ucd, e, vs, ur, q>:9 features
+P0491: <sas, ta, dc, anc, ucd, e, vs, ur, sa, q>:10 features
+P0492: <sas, ta, dc, anc, ucd, vs, ur, b, s>:9 features
+P0493: <sas, ta, dc, anc, ucd, vs, ur, sa, b, s>:10 features
+P0494: <sas, ta, dc, anc, ucd, vs, ur, f, s>:9 features
+P0495: <sas, ta, dc, anc, ucd, vs, ur, sa, f, s>:10 features
+P0496: <sas, ta, dc, anc, ucd, vs, ur, vr, sa, b, s>:11 features
+P0497: <sas, ta, dc, anc, ucd, a, e, vs, ur, vr, sa>:11 features
+P0498: <sas, ta, dc, anc, ucd, e, vs, ur, vr, sa, q>:11 features
+P0499: <sas, ta, dc, anc, ucd, vs, ur, vr, mas, sa, b, s>:12 features
+P0500: <sas, ta, dc, anc, ucd, a, e, vs, mas, sa>:10 features
+P0501: <sas, ta, dc, anc, ucd, e, vs, mas, sa, q>:10 features
+P0502: <sas, ta, dc, anc, ucd, vs, mas, sa, b, s>:10 features
+P0503: <sas, ta, dc, anc, ucd, vs, mas, sa, f, s>:10 features
+P0504: <sas, ta, dc, anc, ucd, vs, vr, mas, sa, f, s>:11 features
+P0505: <sas, ta, dc, anc, ucd, a, e, vs, vr, mas, sa>:11 features
+P0506: <sas, ta, dc, anc, ucd, e, vs, vr, mas, sa, q>:11 features
+P0507: <sas, ta, dc, anc, ucd, vs, vr, mas, sa, b, s>:11 features
+P0508: <sas, ta, dc, anc, ucd, vs, ur, vr, mas, sa, f, s>:12 features
+P0509: <sas, ta, dc, anc, ucd, a, e, vs, ur, mas, sa>:11 features
+P0510: <sas, ta, dc, anc, ucd, e, vs, ur, mas, sa, q>:11 features
+P0511: <sas, ta, dc, anc, ucd, vs, ur, mas, sa, b, s>:11 features
+P0512: <sas, ta, dc, anc, ucd, vs, ur, mas, sa, f, s>:11 features
+P0513: <sas, ta, dc, anc, ucd, a, e, vs, ur, vr, mas, sa>:12 features
+P0514: <sas, ta, dc, anc, ucd, e, vs, ur, vr, mas, sa, q>:12 features
+P0515: <sas, ta, dc, anc, ucd, e, vs, ur, taa, vr, mas, sa, q>:13 features
+P0516: <sas, ta, dc, anc, ucd, a, e, vs, ur, taa>:10 features
+P0517: <sas, ta, dc, anc, ucd, a, e, vs, ur, taa, sa>:11 features
+P0518: <sas, ta, dc, anc, ucd, e, vs, ur, taa, q>:10 features
+P0519: <sas, ta, dc, anc, ucd, e, vs, ur, taa, sa, q>:11 features
+P0520: <sas, ta, dc, anc, ucd, vs, ur, taa, b, s>:10 features
+P0521: <sas, ta, dc, anc, ucd, vs, ur, taa, sa, b, s>:11 features
+P0522: <sas, ta, dc, anc, ucd, vs, ur, taa, f, s>:10 features
+P0523: <sas, ta, dc, anc, ucd, vs, ur, taa, sa, f, s>:11 features
+P0524: <sas, ta, dc, anc, ucd, vs, ur, taa, vr, sa, f, s>:12 features
+P0525: <sas, ta, dc, anc, ucd, a, e, vs, ur, taa, vr, sa>:12 features
+P0526: <sas, ta, dc, anc, ucd, e, vs, ur, taa, vr, sa, q>:12 features
+P0527: <sas, ta, dc, anc, ucd, vs, ur, taa, vr, sa, b, s>:12 features
+P0528: <sas, ta, dc, anc, ucd, vs, ur, taa, vr, mas, sa, f, s>:13 features
+P0529: <sas, ta, dc, anc, ucd, a, e, vs, ur, taa, mas, sa>:12 features
+P0530: <sas, ta, dc, anc, ucd, e, vs, ur, taa, mas, sa, q>:12 features
+P0531: <sas, ta, dc, anc, ucd, vs, ur, taa, mas, sa, b, s>:12 features
+P0532: <sas, ta, dc, anc, ucd, vs, ur, taa, mas, sa, f, s>:12 features
+P0533: <sas, ta, dc, anc, ucd, vs, ur, taa, vr, mas, sa, b, s>:13 features
+P0534: <sas, ta, dc, anc, ucd, a, e, vs, ur, taa, vr, mas, sa>:13 features
+P0535: <sas, ta, dc, anc, ucd, vs, vc, ur, taa, vr, mas, sa, b, s>:14 features
+P0536: <sas, ta, dc, anc, ucd, a, e, vs, vc, vr, sa>:11 features
+P0537: <sas, ta, dc, anc, ucd, e, vs, vc, vr, sa, q>:11 features
+P0538: <sas, ta, dc, anc, ucd, vs, vc, vr, sa, b, s>:11 features
+P0539: <sas, ta, dc, anc, ucd, vs, vc, vr, sa, f, s>:11 features
+P0540: <sas, ta, dc, anc, ucd, vs, vc, ur, vr, sa, f, s>:12 features
+P0541: <sas, ta, dc, anc, ucd, a, e, vs, vc, ur>:10 features
+P0542: <sas, ta, dc, anc, ucd, a, e, vs, vc, ur, sa>:11 features
+P0543: <sas, ta, dc, anc, ucd, e, vs, vc, ur, q>:10 features
+P0544: <sas, ta, dc, anc, ucd, e, vs, vc, ur, sa, q>:11 features
+P0545: <sas, ta, dc, anc, ucd, vs, vc, ur, b, s>:10 features
+P0546: <sas, ta, dc, anc, ucd, vs, vc, ur, sa, b, s>:11 features
+P0547: <sas, ta, dc, anc, ucd, vs, vc, ur, f, s>:10 features
+P0548: <sas, ta, dc, anc, ucd, vs, vc, ur, sa, f, s>:11 features
+P0549: <sas, ta, dc, anc, ucd, vs, vc, ur, vr, sa, b, s>:12 features
+P0550: <sas, ta, dc, anc, ucd, a, e, vs, vc, ur, vr, sa>:12 features
+P0551: <sas, ta, dc, anc, ucd, e, vs, vc, ur, vr, sa, q>:12 features
+P0552: <sas, ta, dc, anc, ucd, vs, vc, ur, vr, mas, sa, b, s>:13 features
+P0553: <sas, ta, dc, anc, ucd, a, e, vs, vc, mas, sa>:11 features
+P0554: <sas, ta, dc, anc, ucd, e, vs, vc, mas, sa, q>:11 features
+P0555: <sas, ta, dc, anc, ucd, vs, vc, mas, sa, b, s>:11 features
+P0556: <sas, ta, dc, anc, ucd, vs, vc, mas, sa, f, s>:11 features
+P0557: <sas, ta, dc, anc, ucd, vs, vc, vr, mas, sa, f, s>:12 features
+P0558: <sas, ta, dc, anc, ucd, a, e, vs, vc, vr, mas, sa>:12 features
+P0559: <sas, ta, dc, anc, ucd, e, vs, vc, vr, mas, sa, q>:12 features
+P0560: <sas, ta, dc, anc, ucd, vs, vc, vr, mas, sa, b, s>:12 features
+P0561: <sas, ta, dc, anc, ucd, vs, vc, ur, vr, mas, sa, f, s>:13 features
+P0562: <sas, ta, dc, anc, ucd, a, e, vs, vc, ur, mas, sa>:12 features
+P0563: <sas, ta, dc, anc, ucd, e, vs, vc, ur, mas, sa, q>:12 features
+P0564: <sas, ta, dc, anc, ucd, vs, vc, ur, mas, sa, b, s>:12 features
+P0565: <sas, ta, dc, anc, ucd, vs, vc, ur, mas, sa, f, s>:12 features
+P0566: <sas, ta, dc, anc, ucd, a, e, vs, vc, ur, vr, mas, sa>:13 features
+P0567: <sas, ta, dc, anc, ucd, e, vs, vc, ur, vr, mas, sa, q>:13 features
+P0568: <sas, ta, dc, anc, ucd, e, vs, vc, ur, taa, vr, sa, q>:13 features
+P0569: <sas, ta, dc, anc, ucd, a, e, vs, vc, ur, taa>:11 features
+P0570: <sas, ta, dc, anc, ucd, a, e, vs, vc, ur, taa, sa>:12 features
+P0571: <sas, ta, dc, anc, ucd, e, vs, vc, ur, taa, q>:11 features
+P0572: <sas, ta, dc, anc, ucd, e, vs, vc, ur, taa, sa, q>:12 features
+P0573: <sas, ta, dc, anc, ucd, vs, vc, ur, taa, b, s>:11 features
+P0574: <sas, ta, dc, anc, ucd, vs, vc, ur, taa, sa, b, s>:12 features
+P0575: <sas, ta, dc, anc, ucd, vs, vc, ur, taa, f, s>:11 features
+P0576: <sas, ta, dc, anc, ucd, vs, vc, ur, taa, sa, f, s>:12 features
+P0577: <sas, ta, dc, anc, ucd, vs, vc, ur, taa, vr, sa, f, s>:13 features
+P0578: <sas, ta, dc, anc, ucd, a, e, vs, vc, ur, taa, vr, sa>:13 features
+P0579: <sas, ta, dc, anc, ucd, vs, vc, ur, taa, vr, sa, b, s>:13 features
+P0580: <sas, ta, dc, anc, ucd, vs, vc, ur, taa, vr, mas, sa, f, s>:14 features
+P0581: <sas, ta, dc, anc, ucd, a, e, vs, vc, ur, taa, mas, sa>:13 features
+P0582: <sas, ta, dc, anc, ucd, vs, vc, ur, taa, mas, sa, f, s>:13 features
+P0583: <sas, ta, dc, anc, ucd, vs, vc, ur, taa, mas, sa, b, s>:13 features
+P0584: <sas, ta, dc, anc, ucd, a, e, vs, vc, ur, taa, vr, mas, sa>:14 features
+P0585: <sas, ta, dc, anc, ucd, ans, a, e, vs, vc, ur, taa, vr, mas, sa>:15 features
+P0586: <sas, ta, ans, a, e, vc, vr, sa>:8 features
+P0587: <sas, ta, ans, e, vc, vr, sa, q>:8 features
+P0588: <sas, ta, ans, vc, vr, sa, b, s>:8 features
+P0589: <sas, ta, ans, vc, vr, sa, f, s>:8 features
+P0590: <sas, ta, ans, vc, ur, vr, sa, f, s>:9 features
+P0591: <sas, ta, ans, a, e, vc, ur>:7 features
+P0592: <sas, ta, ans, a, e, vc, ur, sa>:8 features
+P0593: <sas, ta, ans, e, vc, ur, q>:7 features
+P0594: <sas, ta, ans, e, vc, ur, sa, q>:8 features
+P0595: <sas, ta, ans, vc, ur, b, s>:7 features
+P0596: <sas, ta, ans, vc, ur, sa, b, s>:8 features
+P0597: <sas, ta, ans, vc, ur, f, s>:7 features
+P0598: <sas, ta, ans, vc, ur, sa, f, s>:8 features
+P0599: <sas, ta, ans, vc, ur, vr, sa, b, s>:9 features
+P0600: <sas, ta, ans, a, e, vc, ur, vr, sa>:9 features
+P0601: <sas, ta, ans, e, vc, ur, vr, sa, q>:9 features
+P0602: <sas, ta, ans, vc, ur, vr, mas, sa, b, s>:10 features
+P0603: <sas, ta, ans, a, e, vc, mas, sa>:8 features
+P0604: <sas, ta, ans, e, vc, mas, sa, q>:8 features
+P0605: <sas, ta, ans, vc, mas, sa, b, s>:8 features
+P0606: <sas, ta, ans, vc, mas, sa, f, s>:8 features
+P0607: <sas, ta, ans, vc, vr, mas, sa, f, s>:9 features
+P0608: <sas, ta, ans, a, e, vc, vr, mas, sa>:9 features
+P0609: <sas, ta, ans, e, vc, vr, mas, sa, q>:9 features
+P0610: <sas, ta, ans, vc, vr, mas, sa, b, s>:9 features
+P0611: <sas, ta, ans, vc, ur, vr, mas, sa, f, s>:10 features
+P0612: <sas, ta, ans, a, e, vc, ur, mas, sa>:9 features
+P0613: <sas, ta, ans, e, vc, ur, mas, sa, q>:9 features
+P0614: <sas, ta, ans, vc, ur, mas, sa, b, s>:9 features
+P0615: <sas, ta, ans, vc, ur, mas, sa, f, s>:9 features
+P0616: <sas, ta, ans, a, e, vc, ur, vr, mas, sa>:10 features
+P0617: <sas, ta, ans, e, vc, ur, vr, mas, sa, q>:10 features
+P0618: <sas, ta, ans, e, vc, ur, taa, vr, mas, sa, q>:11 features
+P0619: <sas, ta, ans, a, e, vc, ur, taa>:8 features
+P0620: <sas, ta, ans, a, e, vc, ur, taa, sa>:9 features
+P0621: <sas, ta, ans, e, vc, ur, taa, q>:8 features
+P0622: <sas, ta, ans, e, vc, ur, taa, sa, q>:9 features
+P0623: <sas, ta, ans, vc, ur, taa, b, s>:8 features
+P0624: <sas, ta, ans, vc, ur, taa, sa, b, s>:9 features
+P0625: <sas, ta, ans, vc, ur, taa, f, s>:8 features
+P0626: <sas, ta, ans, vc, ur, taa, sa, f, s>:9 features
+P0627: <sas, ta, ans, vc, ur, taa, vr, sa, f, s>:10 features
+P0628: <sas, ta, ans, a, e, vc, ur, taa, vr, sa>:10 features
+P0629: <sas, ta, ans, e, vc, ur, taa, vr, sa, q>:10 features
+P0630: <sas, ta, ans, vc, ur, taa, vr, sa, b, s>:10 features
+P0631: <sas, ta, ans, vc, ur, taa, vr, mas, sa, f, s>:11 features
+P0632: <sas, ta, ans, a, e, vc, ur, taa, mas, sa>:10 features
+P0633: <sas, ta, ans, e, vc, ur, taa, mas, sa, q>:10 features
+P0634: <sas, ta, ans, vc, ur, taa, mas, sa, b, s>:10 features
+P0635: <sas, ta, ans, vc, ur, taa, mas, sa, f, s>:10 features
+P0636: <sas, ta, ans, vc, ur, taa, vr, mas, sa, b, s>:11 features
+P0637: <sas, ta, ans, a, e, vc, ur, taa, vr, mas, sa>:11 features
+P0638: <sas, ta, anc, ans, vc, ur, taa, vr, mas, sa, b, s>:12 features
+P0639: <sas, ta, anc, ans, a, e, vc, vr, sa>:9 features
+P0640: <sas, ta, anc, ans, e, vc, vr, sa, q>:9 features
+P0641: <sas, ta, anc, ans, vc, vr, sa, b, s>:9 features
+P0642: <sas, ta, anc, ans, vc, vr, sa, f, s>:9 features
+P0643: <sas, ta, anc, ans, vc, ur, vr, sa, f, s>:10 features
+P0644: <sas, ta, anc, ans, a, e, vc, ur>:8 features
+P0645: <sas, ta, anc, ans, a, e, vc, ur, sa>:9 features
+P0646: <sas, ta, anc, ans, e, vc, ur, q>:8 features
+P0647: <sas, ta, anc, ans, e, vc, ur, sa, q>:9 features
+P0648: <sas, ta, anc, ans, vc, ur, b, s>:8 features
+P0649: <sas, ta, anc, ans, vc, ur, sa, b, s>:9 features
+P0650: <sas, ta, anc, ans, vc, ur, f, s>:8 features
+P0651: <sas, ta, anc, ans, vc, ur, sa, f, s>:9 features
+P0652: <sas, ta, anc, ans, vc, ur, vr, sa, b, s>:10 features
+P0653: <sas, ta, anc, ans, a, e, vc, ur, vr, sa>:10 features
+P0654: <sas, ta, anc, ans, e, vc, ur, vr, sa, q>:10 features
+P0655: <sas, ta, anc, ans, vc, ur, vr, mas, sa, b, s>:11 features
+P0656: <sas, ta, anc, ans, a, e, vc, mas, sa>:9 features
+P0657: <sas, ta, anc, ans, e, vc, mas, sa, q>:9 features
+P0658: <sas, ta, anc, ans, vc, mas, sa, b, s>:9 features
+P0659: <sas, ta, anc, ans, vc, mas, sa, f, s>:9 features
+P0660: <sas, ta, anc, ans, vc, vr, mas, sa, f, s>:10 features
+P0661: <sas, ta, anc, ans, a, e, vc, vr, mas, sa>:10 features
+P0662: <sas, ta, anc, ans, e, vc, vr, mas, sa, q>:10 features
+P0663: <sas, ta, anc, ans, vc, vr, mas, sa, b, s>:10 features
+P0664: <sas, ta, anc, ans, vc, ur, vr, mas, sa, f, s>:11 features
+P0665: <sas, ta, anc, ans, a, e, vc, ur, mas, sa>:10 features
+P0666: <sas, ta, anc, ans, e, vc, ur, mas, sa, q>:10 features
+P0667: <sas, ta, anc, ans, vc, ur, mas, sa, b, s>:10 features
+P0668: <sas, ta, anc, ans, vc, ur, mas, sa, f, s>:10 features
+P0669: <sas, ta, anc, ans, a, e, vc, ur, vr, mas, sa>:11 features
+P0670: <sas, ta, anc, ans, e, vc, ur, vr, mas, sa, q>:11 features
+P0671: <sas, ta, anc, ans, e, vc, ur, taa, vr, mas, sa, q>:12 features
+P0672: <sas, ta, anc, ans, a, e, vc, ur, taa>:9 features
+P0673: <sas, ta, anc, ans, a, e, vc, ur, taa, sa>:10 features
+P0674: <sas, ta, anc, ans, e, vc, ur, taa, q>:9 features
+P0675: <sas, ta, anc, ans, e, vc, ur, taa, sa, q>:10 features
+P0676: <sas, ta, anc, ans, vc, ur, taa, b, s>:9 features
+P0677: <sas, ta, anc, ans, vc, ur, taa, sa, b, s>:10 features
+P0678: <sas, ta, anc, ans, vc, ur, taa, f, s>:9 features
+P0679: <sas, ta, anc, ans, vc, ur, taa, sa, f, s>:10 features
+P0680: <sas, ta, anc, ans, vc, ur, taa, vr, sa, f, s>:11 features
+P0681: <sas, ta, anc, ans, a, e, vc, ur, taa, vr, sa>:11 features
+P0682: <sas, ta, anc, ans, e, vc, ur, taa, vr, sa, q>:11 features
+P0683: <sas, ta, anc, ans, vc, ur, taa, vr, sa, b, s>:11 features
+P0684: <sas, ta, anc, ans, vc, ur, taa, vr, mas, sa, f, s>:12 features
+P0685: <sas, ta, anc, ans, a, e, vc, ur, taa, mas, sa>:11 features
+P0686: <sas, ta, anc, ans, e, vc, ur, taa, mas, sa, q>:11 features
+P0687: <sas, ta, anc, ans, vc, ur, taa, mas, sa, b, s>:11 features
+P0688: <sas, ta, anc, ans, vc, ur, taa, mas, sa, f, s>:11 features
+P0689: <sas, ta, anc, ans, a, e, vc, ur, taa, vr, mas, sa>:12 features
+P0690: <sas, ta, anc, ucd, ans, e, vc, ur, taa, vr, mas, sa, q>:13 features
+P0691: <sas, ta, anc, ucd, ans, a, e, vc, vr, sa>:10 features
+P0692: <sas, ta, anc, ucd, ans, e, vc, vr, sa, q>:10 features
+P0693: <sas, ta, anc, ucd, ans, vc, vr, sa, b, s>:10 features
+P0694: <sas, ta, anc, ucd, ans, vc, vr, sa, f, s>:10 features
+P0695: <sas, ta, anc, ucd, ans, vc, ur, vr, sa, f, s>:11 features
+P0696: <sas, ta, anc, ucd, ans, a, e, vc, ur>:9 features
+P0697: <sas, ta, anc, ucd, ans, a, e, vc, ur, sa>:10 features
+P0698: <sas, ta, anc, ucd, ans, e, vc, ur, q>:9 features
+P0699: <sas, ta, anc, ucd, ans, e, vc, ur, sa, q>:10 features
+P0700: <sas, ta, anc, ucd, ans, vc, ur, b, s>:9 features
+P0701: <sas, ta, anc, ucd, ans, vc, ur, sa, b, s>:10 features
+P0702: <sas, ta, anc, ucd, ans, vc, ur, f, s>:9 features
+P0703: <sas, ta, anc, ucd, ans, vc, ur, sa, f, s>:10 features
+P0704: <sas, ta, anc, ucd, ans, vc, ur, vr, sa, b, s>:11 features
+P0705: <sas, ta, anc, ucd, ans, a, e, vc, ur, vr, sa>:11 features
+P0706: <sas, ta, anc, ucd, ans, e, vc, ur, vr, sa, q>:11 features
+P0707: <sas, ta, anc, ucd, ans, vc, ur, vr, mas, sa, b, s>:12 features
+P0708: <sas, ta, anc, ucd, ans, a, e, vc, mas, sa>:10 features
+P0709: <sas, ta, anc, ucd, ans, e, vc, mas, sa, q>:10 features
+P0710: <sas, ta, anc, ucd, ans, vc, mas, sa, b, s>:10 features
+P0711: <sas, ta, anc, ucd, ans, vc, mas, sa, f, s>:10 features
+P0712: <sas, ta, anc, ucd, ans, vc, vr, mas, sa, f, s>:11 features
+P0713: <sas, ta, anc, ucd, ans, a, e, vc, vr, mas, sa>:11 features
+P0714: <sas, ta, anc, ucd, ans, e, vc, vr, mas, sa, q>:11 features
+P0715: <sas, ta, anc, ucd, ans, vc, vr, mas, sa, b, s>:11 features
+P0716: <sas, ta, anc, ucd, ans, vc, ur, vr, mas, sa, f, s>:12 features
+P0717: <sas, ta, anc, ucd, ans, a, e, vc, ur, mas, sa>:11 features
+P0718: <sas, ta, anc, ucd, ans, e, vc, ur, mas, sa, q>:11 features
+P0719: <sas, ta, anc, ucd, ans, vc, ur, mas, sa, b, s>:11 features
+P0720: <sas, ta, anc, ucd, ans, vc, ur, mas, sa, f, s>:11 features
+P0721: <sas, ta, anc, ucd, ans, a, e, vc, ur, vr, mas, sa>:12 features
+P0722: <sas, ta, anc, ucd, ans, e, vc, ur, vr, mas, sa, q>:12 features
+P0723: <sas, ta, anc, ucd, ans, e, vc, ur, taa, mas, sa, q>:12 features
+P0724: <sas, ta, anc, ucd, ans, a, e, vc, ur, taa>:10 features
+P0725: <sas, ta, anc, ucd, ans, a, e, vc, ur, taa, sa>:11 features
+P0726: <sas, ta, anc, ucd, ans, e, vc, ur, taa, q>:10 features
+P0727: <sas, ta, anc, ucd, ans, e, vc, ur, taa, sa, q>:11 features
+P0728: <sas, ta, anc, ucd, ans, vc, ur, taa, b, s>:10 features
+P0729: <sas, ta, anc, ucd, ans, vc, ur, taa, sa, b, s>:11 features
+P0730: <sas, ta, anc, ucd, ans, vc, ur, taa, f, s>:10 features
+P0731: <sas, ta, anc, ucd, ans, vc, ur, taa, sa, f, s>:11 features
+P0732: <sas, ta, anc, ucd, ans, vc, ur, taa, vr, sa, f, s>:12 features
+P0733: <sas, ta, anc, ucd, ans, a, e, vc, ur, taa, vr, sa>:12 features
+P0734: <sas, ta, anc, ucd, ans, e, vc, ur, taa, vr, sa, q>:12 features
+P0735: <sas, ta, anc, ucd, ans, vc, ur, taa, vr, sa, b, s>:12 features
+P0736: <sas, ta, anc, ucd, ans, vc, ur, taa, vr, mas, sa, f, s>:13 features
+P0737: <sas, ta, anc, ucd, ans, a, e, vc, ur, taa, mas, sa>:12 features
+P0738: <sas, ta, anc, ucd, ans, vc, ur, taa, mas, sa, b, s>:12 features
+P0739: <sas, ta, anc, ucd, ans, vc, ur, taa, mas, sa, f, s>:12 features
+P0740: <sas, ta, anc, ucd, ans, vc, ur, taa, vr, mas, sa, b, s>:13 features
+P0741: <sas, ta, anc, ucd, ans, a, e, vc, ur, taa, vr, mas, sa>:13 features
+P0742: <sas, ta, dc, anc, ucd, ans, vc, ur, taa, vr, mas, sa, b, s>:14 features
+P0743: <sas, ta, dc, ans, a, e, vc, vr, sa>:9 features
+P0744: <sas, ta, dc, ans, e, vc, vr, sa, q>:9 features
+P0745: <sas, ta, dc, ans, vc, vr, sa, b, s>:9 features
+P0746: <sas, ta, dc, ans, vc, vr, sa, f, s>:9 features
+P0747: <sas, ta, dc, ans, vc, ur, vr, sa, f, s>:10 features
+P0748: <sas, ta, dc, ans, a, e, vc, ur>:8 features
+P0749: <sas, ta, dc, ans, a, e, vc, ur, sa>:9 features
+P0750: <sas, ta, dc, ans, e, vc, ur, q>:8 features
+P0751: <sas, ta, dc, ans, e, vc, ur, sa, q>:9 features
+P0752: <sas, ta, dc, ans, vc, ur, b, s>:8 features
+P0753: <sas, ta, dc, ans, vc, ur, sa, b, s>:9 features
+P0754: <sas, ta, dc, ans, vc, ur, f, s>:8 features
+P0755: <sas, ta, dc, ans, vc, ur, sa, f, s>:9 features
+P0756: <sas, ta, dc, ans, vc, ur, vr, sa, b, s>:10 features
+P0757: <sas, ta, dc, ans, a, e, vc, ur, vr, sa>:10 features
+P0758: <sas, ta, dc, ans, e, vc, ur, vr, sa, q>:10 features
+P0759: <sas, ta, dc, ans, vc, ur, vr, mas, sa, b, s>:11 features
+P0760: <sas, ta, dc, ans, a, e, vc, mas, sa>:9 features
+P0761: <sas, ta, dc, ans, e, vc, mas, sa, q>:9 features
+P0762: <sas, ta, dc, ans, vc, mas, sa, b, s>:9 features
+P0763: <sas, ta, dc, ans, vc, mas, sa, f, s>:9 features
+P0764: <sas, ta, dc, ans, vc, vr, mas, sa, f, s>:10 features
+P0765: <sas, ta, dc, ans, a, e, vc, vr, mas, sa>:10 features
+P0766: <sas, ta, dc, ans, e, vc, vr, mas, sa, q>:10 features
+P0767: <sas, ta, dc, ans, vc, vr, mas, sa, b, s>:10 features
+P0768: <sas, ta, dc, ans, vc, ur, vr, mas, sa, f, s>:11 features
+P0769: <sas, ta, dc, ans, a, e, vc, ur, mas, sa>:10 features
+P0770: <sas, ta, dc, ans, e, vc, ur, mas, sa, q>:10 features
+P0771: <sas, ta, dc, ans, vc, ur, mas, sa, b, s>:10 features
+P0772: <sas, ta, dc, ans, vc, ur, mas, sa, f, s>:10 features
+P0773: <sas, ta, dc, ans, a, e, vc, ur, vr, mas, sa>:11 features
+P0774: <sas, ta, dc, ans, e, vc, ur, vr, mas, sa, q>:11 features
+P0775: <sas, ta, dc, ans, e, vc, ur, taa, vr, mas, sa, q>:12 features
+P0776: <sas, ta, dc, ans, a, e, vc, ur, taa>:9 features
+P0777: <sas, ta, dc, ans, a, e, vc, ur, taa, sa>:10 features
+P0778: <sas, ta, dc, ans, e, vc, ur, taa, q>:9 features
+P0779: <sas, ta, dc, ans, e, vc, ur, taa, sa, q>:10 features
+P0780: <sas, ta, dc, ans, vc, ur, taa, b, s>:9 features
+P0781: <sas, ta, dc, ans, vc, ur, taa, sa, b, s>:10 features
+P0782: <sas, ta, dc, ans, vc, ur, taa, f, s>:9 features
+P0783: <sas, ta, dc, ans, vc, ur, taa, sa, f, s>:10 features
+P0784: <sas, ta, dc, ans, vc, ur, taa, vr, sa, f, s>:11 features
+P0785: <sas, ta, dc, ans, a, e, vc, ur, taa, vr, sa>:11 features
+P0786: <sas, ta, dc, ans, e, vc, ur, taa, vr, sa, q>:11 features
+P0787: <sas, ta, dc, ans, vc, ur, taa, vr, sa, b, s>:11 features
+P0788: <sas, ta, dc, ans, vc, ur, taa, vr, mas, sa, f, s>:12 features
+P0789: <sas, ta, dc, ans, a, e, vc, ur, taa, mas, sa>:11 features
+P0790: <sas, ta, dc, ans, e, vc, ur, taa, mas, sa, q>:11 features
+P0791: <sas, ta, dc, ans, vc, ur, taa, mas, sa, b, s>:11 features
+P0792: <sas, ta, dc, ans, vc, ur, taa, mas, sa, f, s>:11 features
+P0793: <sas, ta, dc, ans, vc, ur, taa, vr, mas, sa, b, s>:12 features
+P0794: <sas, ta, dc, ans, a, e, vc, ur, taa, vr, mas, sa>:12 features
+P0795: <sas, ta, dc, anc, ans, vc, ur, taa, vr, mas, sa, b, s>:13 features
+P0796: <sas, ta, dc, anc, ans, a, e, vc, vr, sa>:10 features
+P0797: <sas, ta, dc, anc, ans, e, vc, vr, sa, q>:10 features
+P0798: <sas, ta, dc, anc, ans, vc, vr, sa, b, s>:10 features
+P0799: <sas, ta, dc, anc, ans, vc, vr, sa, f, s>:10 features
+P0800: <sas, ta, dc, anc, ans, vc, ur, vr, sa, f, s>:11 features
+P0801: <sas, ta, dc, anc, ans, a, e, vc, ur>:9 features
+P0802: <sas, ta, dc, anc, ans, a, e, vc, ur, sa>:10 features
+P0803: <sas, ta, dc, anc, ans, e, vc, ur, q>:9 features
+P0804: <sas, ta, dc, anc, ans, e, vc, ur, sa, q>:10 features
+P0805: <sas, ta, dc, anc, ans, vc, ur, b, s>:9 features
+P0806: <sas, ta, dc, anc, ans, vc, ur, sa, b, s>:10 features
+P0807: <sas, ta, dc, anc, ans, vc, ur, f, s>:9 features
+P0808: <sas, ta, dc, anc, ans, vc, ur, sa, f, s>:10 features
+P0809: <sas, ta, dc, anc, ans, vc, ur, vr, sa, b, s>:11 features
+P0810: <sas, ta, dc, anc, ans, a, e, vc, ur, vr, sa>:11 features
+P0811: <sas, ta, dc, anc, ans, e, vc, ur, vr, sa, q>:11 features
+P0812: <sas, ta, dc, anc, ans, vc, ur, vr, mas, sa, b, s>:12 features
+P0813: <sas, ta, dc, anc, ans, a, e, vc, mas, sa>:10 features
+P0814: <sas, ta, dc, anc, ans, e, vc, mas, sa, q>:10 features
+P0815: <sas, ta, dc, anc, ans, vc, mas, sa, b, s>:10 features
+P0816: <sas, ta, dc, anc, ans, vc, mas, sa, f, s>:10 features
+P0817: <sas, ta, dc, anc, ans, vc, vr, mas, sa, f, s>:11 features
+P0818: <sas, ta, dc, anc, ans, a, e, vc, vr, mas, sa>:11 features
+P0819: <sas, ta, dc, anc, ans, e, vc, vr, mas, sa, q>:11 features
+P0820: <sas, ta, dc, anc, ans, vc, vr, mas, sa, b, s>:11 features
+P0821: <sas, ta, dc, anc, ans, vc, ur, vr, mas, sa, f, s>:12 features
+P0822: <sas, ta, dc, anc, ans, a, e, vc, ur, mas, sa>:11 features
+P0823: <sas, ta, dc, anc, ans, e, vc, ur, mas, sa, q>:11 features
+P0824: <sas, ta, dc, anc, ans, vc, ur, mas, sa, b, s>:11 features
+P0825: <sas, ta, dc, anc, ans, vc, ur, mas, sa, f, s>:11 features
+P0826: <sas, ta, dc, anc, ans, a, e, vc, ur, vr, mas, sa>:12 features
+P0827: <sas, ta, dc, anc, ans, e, vc, ur, vr, mas, sa, q>:12 features
+P0828: <sas, ta, dc, anc, ans, e, vc, ur, taa, vr, mas, sa, q>:13 features
+P0829: <sas, ta, dc, anc, ans, a, e, vc, ur, taa>:10 features
+P0830: <sas, ta, dc, anc, ans, a, e, vc, ur, taa, sa>:11 features
+P0831: <sas, ta, dc, anc, ans, e, vc, ur, taa, q>:10 features
+P0832: <sas, ta, dc, anc, ans, e, vc, ur, taa, sa, q>:11 features
+P0833: <sas, ta, dc, anc, ans, vc, ur, taa, b, s>:10 features
+P0834: <sas, ta, dc, anc, ans, vc, ur, taa, sa, b, s>:11 features
+P0835: <sas, ta, dc, anc, ans, vc, ur, taa, f, s>:10 features
+P0836: <sas, ta, dc, anc, ans, vc, ur, taa, sa, f, s>:11 features
+P0837: <sas, ta, dc, anc, ans, vc, ur, taa, vr, sa, f, s>:12 features
+P0838: <sas, ta, dc, anc, ans, a, e, vc, ur, taa, vr, sa>:12 features
+P0839: <sas, ta, dc, anc, ans, e, vc, ur, taa, vr, sa, q>:12 features
+P0840: <sas, ta, dc, anc, ans, vc, ur, taa, vr, sa, b, s>:12 features
+P0841: <sas, ta, dc, anc, ans, vc, ur, taa, vr, mas, sa, f, s>:13 features
+P0842: <sas, ta, dc, anc, ans, a, e, vc, ur, taa, mas, sa>:12 features
+P0843: <sas, ta, dc, anc, ans, e, vc, ur, taa, mas, sa, q>:12 features
+P0844: <sas, ta, dc, anc, ans, vc, ur, taa, mas, sa, b, s>:12 features
+P0845: <sas, ta, dc, anc, ans, vc, ur, taa, mas, sa, f, s>:12 features
+P0846: <sas, ta, dc, anc, ans, a, e, vc, ur, taa, vr, mas, sa>:13 features
+P0847: <sas, ta, dc, anc, ucd, ans, e, vc, ur, taa, vr, mas, sa, q>:14 features
+P0848: <sas, ta, dc, anc, ucd, ans, a, e, vc, vr, sa>:11 features
+P0849: <sas, ta, dc, anc, ucd, ans, e, vc, vr, sa, q>:11 features
+P0850: <sas, ta, dc, anc, ucd, ans, vc, vr, sa, b, s>:11 features
+P0851: <sas, ta, dc, anc, ucd, ans, vc, vr, sa, f, s>:11 features
+P0852: <sas, ta, dc, anc, ucd, ans, vc, ur, vr, sa, f, s>:12 features
+P0853: <sas, ta, dc, anc, ucd, ans, a, e, vc, ur>:10 features
+P0854: <sas, ta, dc, anc, ucd, ans, a, e, vc, ur, sa>:11 features
+P0855: <sas, ta, dc, anc, ucd, ans, e, vc, ur, q>:10 features
+P0856: <sas, ta, dc, anc, ucd, ans, e, vc, ur, sa, q>:11 features
+P0857: <sas, ta, dc, anc, ucd, ans, vc, ur, b, s>:10 features
+P0858: <sas, ta, dc, anc, ucd, ans, vc, ur, sa, b, s>:11 features
+P0859: <sas, ta, dc, anc, ucd, ans, vc, ur, f, s>:10 features
+P0860: <sas, ta, dc, anc, ucd, ans, vc, ur, sa, f, s>:11 features
+P0861: <sas, ta, dc, anc, ucd, ans, vc, ur, vr, sa, b, s>:12 features
+P0862: <sas, ta, dc, anc, ucd, ans, a, e, vc, ur, vr, sa>:12 features
+P0863: <sas, ta, dc, anc, ucd, ans, e, vc, ur, vr, sa, q>:12 features
+P0864: <sas, ta, dc, anc, ucd, ans, vc, ur, vr, mas, sa, b, s>:13 features
+P0865: <sas, ta, dc, anc, ucd, ans, a, e, vc, mas, sa>:11 features
+P0866: <sas, ta, dc, anc, ucd, ans, e, vc, mas, sa, q>:11 features
+P0867: <sas, ta, dc, anc, ucd, ans, vc, mas, sa, b, s>:11 features
+P0868: <sas, ta, dc, anc, ucd, ans, vc, mas, sa, f, s>:11 features
+P0869: <sas, ta, dc, anc, ucd, ans, vc, vr, mas, sa, f, s>:12 features
+P0870: <sas, ta, dc, anc, ucd, ans, a, e, vc, vr, mas, sa>:12 features
+P0871: <sas, ta, dc, anc, ucd, ans, e, vc, vr, mas, sa, q>:12 features
+P0872: <sas, ta, dc, anc, ucd, ans, vc, vr, mas, sa, b, s>:12 features
+P0873: <sas, ta, dc, anc, ucd, ans, vc, ur, vr, mas, sa, f, s>:13 features
+P0874: <sas, ta, dc, anc, ucd, ans, a, e, vc, ur, mas, sa>:12 features
+P0875: <sas, ta, dc, anc, ucd, ans, e, vc, ur, mas, sa, q>:12 features
+P0876: <sas, ta, dc, anc, ucd, ans, vc, ur, mas, sa, b, s>:12 features
+P0877: <sas, ta, dc, anc, ucd, ans, vc, ur, mas, sa, f, s>:12 features
+P0878: <sas, ta, dc, anc, ucd, ans, a, e, vc, ur, vr, mas, sa>:13 features
+P0879: <sas, ta, dc, anc, ucd, ans, e, vc, ur, vr, mas, sa, q>:13 features
+P0880: <sas, ta, dc, anc, ucd, ans, e, vc, ur, taa, mas, sa, q>:13 features
+P0881: <sas, ta, dc, anc, ucd, ans, a, e, vc, ur, taa>:11 features
+P0882: <sas, ta, dc, anc, ucd, ans, a, e, vc, ur, taa, sa>:12 features
+P0883: <sas, ta, dc, anc, ucd, ans, e, vc, ur, taa, q>:11 features
+P0884: <sas, ta, dc, anc, ucd, ans, e, vc, ur, taa, sa, q>:12 features
+P0885: <sas, ta, dc, anc, ucd, ans, vc, ur, taa, b, s>:11 features
+P0886: <sas, ta, dc, anc, ucd, ans, vc, ur, taa, sa, b, s>:12 features
+P0887: <sas, ta, dc, anc, ucd, ans, vc, ur, taa, f, s>:11 features
+P0888: <sas, ta, dc, anc, ucd, ans, vc, ur, taa, sa, f, s>:12 features
+P0889: <sas, ta, dc, anc, ucd, ans, vc, ur, taa, vr, sa, f, s>:13 features
+P0890: <sas, ta, dc, anc, ucd, ans, a, e, vc, ur, taa, vr, sa>:13 features
+P0891: <sas, ta, dc, anc, ucd, ans, e, vc, ur, taa, vr, sa, q>:13 features
+P0892: <sas, ta, dc, anc, ucd, ans, vc, ur, taa, vr, sa, b, s>:13 features
+P0893: <sas, ta, dc, anc, ucd, ans, vc, ur, taa, vr, mas, sa, f, s>:14 features
+P0894: <sas, ta, dc, anc, ucd, ans, a, e, vc, ur, taa, mas, sa>:13 features
+P0895: <sas, ta, dc, anc, ucd, ans, vc, ur, taa, mas, sa, b, s>:13 features
+P0896: <sas, ta, dc, anc, ucd, ans, vc, ur, taa, mas, sa, f, s>:13 features
+P0897: <sas, ta, dc, anc, ucd, ans, a, e, vc, ur, taa, vr, mas, sa>:14 features
+P0898: <sas, ta, dc, anc, ucd, ans, e, vs, vc, ur, taa, vr, mas, sa, q>:15 features
+P0899: <sas, ta, ans, a, e, vs, vc, vr, sa>:9 features
+P0900: <sas, ta, ans, e, vs, vc, vr, sa, q>:9 features
+P0901: <sas, ta, ans, vs, vc, vr, sa, b, s>:9 features
+P0902: <sas, ta, ans, vs, vc, vr, sa, f, s>:9 features
+P0903: <sas, ta, ans, vs, vc, ur, vr, sa, f, s>:10 features
+P0904: <sas, ta, ans, a, e, vs, vc, ur>:8 features
+P0905: <sas, ta, ans, a, e, vs, vc, ur, sa>:9 features
+P0906: <sas, ta, ans, e, vs, vc, ur, q>:8 features
+P0907: <sas, ta, ans, e, vs, vc, ur, sa, q>:9 features
+P0908: <sas, ta, ans, vs, vc, ur, b, s>:8 features
+P0909: <sas, ta, ans, vs, vc, ur, sa, b, s>:9 features
+P0910: <sas, ta, ans, vs, vc, ur, f, s>:8 features
+P0911: <sas, ta, ans, vs, vc, ur, sa, f, s>:9 features
+P0912: <sas, ta, ans, vs, vc, ur, vr, sa, b, s>:10 features
+P0913: <sas, ta, ans, a, e, vs, vc, ur, vr, sa>:10 features
+P0914: <sas, ta, ans, e, vs, vc, ur, vr, sa, q>:10 features
+P0915: <sas, ta, ans, vs, vc, ur, vr, mas, sa, b, s>:11 features
+P0916: <sas, ta, ans, a, e, vs, vc, mas, sa>:9 features
+P0917: <sas, ta, ans, e, vs, vc, mas, sa, q>:9 features
+P0918: <sas, ta, ans, vs, vc, mas, sa, b, s>:9 features
+P0919: <sas, ta, ans, vs, vc, mas, sa, f, s>:9 features
+P0920: <sas, ta, ans, vs, vc, vr, mas, sa, f, s>:10 features
+P0921: <sas, ta, ans, a, e, vs, vc, vr, mas, sa>:10 features
+P0922: <sas, ta, ans, e, vs, vc, vr, mas, sa, q>:10 features
+P0923: <sas, ta, ans, vs, vc, vr, mas, sa, b, s>:10 features
+P0924: <sas, ta, ans, vs, vc, ur, vr, mas, sa, f, s>:11 features
+P0925: <sas, ta, ans, a, e, vs, vc, ur, mas, sa>:10 features
+P0926: <sas, ta, ans, e, vs, vc, ur, mas, sa, q>:10 features
+P0927: <sas, ta, ans, vs, vc, ur, mas, sa, b, s>:10 features
+P0928: <sas, ta, ans, vs, vc, ur, mas, sa, f, s>:10 features
+P0929: <sas, ta, ans, a, e, vs, vc, ur, vr, mas, sa>:11 features
+P0930: <sas, ta, ans, e, vs, vc, ur, vr, mas, sa, q>:11 features
+P0931: <sas, ta, ans, e, vs, vc, ur, taa, vr, mas, sa, q>:12 features
+P0932: <sas, ta, ans, a, e, vs, vc, ur, taa>:9 features
+P0933: <sas, ta, ans, a, e, vs, vc, ur, taa, sa>:10 features
+P0934: <sas, ta, ans, e, vs, vc, ur, taa, q>:9 features
+P0935: <sas, ta, ans, e, vs, vc, ur, taa, sa, q>:10 features
+P0936: <sas, ta, ans, vs, vc, ur, taa, b, s>:9 features
+P0937: <sas, ta, ans, vs, vc, ur, taa, sa, b, s>:10 features
+P0938: <sas, ta, ans, vs, vc, ur, taa, f, s>:9 features
+P0939: <sas, ta, ans, vs, vc, ur, taa, sa, f, s>:10 features
+P0940: <sas, ta, ans, vs, vc, ur, taa, vr, sa, f, s>:11 features
+P0941: <sas, ta, ans, a, e, vs, vc, ur, taa, vr, sa>:11 features
+P0942: <sas, ta, ans, e, vs, vc, ur, taa, vr, sa, q>:11 features
+P0943: <sas, ta, ans, vs, vc, ur, taa, vr, sa, b, s>:11 features
+P0944: <sas, ta, ans, vs, vc, ur, taa, vr, mas, sa, f, s>:12 features
+P0945: <sas, ta, ans, a, e, vs, vc, ur, taa, mas, sa>:11 features
+P0946: <sas, ta, ans, e, vs, vc, ur, taa, mas, sa, q>:11 features
+P0947: <sas, ta, ans, vs, vc, ur, taa, mas, sa, b, s>:11 features
+P0948: <sas, ta, ans, vs, vc, ur, taa, mas, sa, f, s>:11 features
+P0949: <sas, ta, ans, vs, vc, ur, taa, vr, mas, sa, b, s>:12 features
+P0950: <sas, ta, ans, a, e, vs, vc, ur, taa, vr, mas, sa>:12 features
+P0951: <sas, ta, anc, ans, vs, vc, ur, taa, vr, mas, sa, b, s>:13 features
+P0952: <sas, ta, anc, ans, a, e, vs, vr, sa>:9 features
+P0953: <sas, ta, anc, ans, e, vs, vr, sa, q>:9 features
+P0954: <sas, ta, anc, ans, vs, vr, sa, b, s>:9 features
+P0955: <sas, ta, anc, ans, vs, vr, sa, f, s>:9 features
+P0956: <sas, ta, anc, ans, vs, ur, vr, sa, f, s>:10 features
+P0957: <sas, ta, anc, ans, a, e, vs, ur>:8 features
+P0958: <sas, ta, anc, ans, a, e, vs, ur, sa>:9 features
+P0959: <sas, ta, anc, ans, e, vs, ur, q>:8 features
+P0960: <sas, ta, anc, ans, e, vs, ur, sa, q>:9 features
+P0961: <sas, ta, anc, ans, vs, ur, b, s>:8 features
+P0962: <sas, ta, anc, ans, vs, ur, sa, b, s>:9 features
+P0963: <sas, ta, anc, ans, vs, ur, f, s>:8 features
+P0964: <sas, ta, anc, ans, vs, ur, sa, f, s>:9 features
+P0965: <sas, ta, anc, ans, vs, ur, vr, sa, b, s>:10 features
+P0966: <sas, ta, anc, ans, a, e, vs, ur, vr, sa>:10 features
+P0967: <sas, ta, anc, ans, e, vs, ur, vr, sa, q>:10 features
+P0968: <sas, ta, anc, ans, vs, ur, vr, mas, sa, b, s>:11 features
+P0969: <sas, ta, anc, ans, a, e, vs, mas, sa>:9 features
+P0970: <sas, ta, anc, ans, e, vs, mas, sa, q>:9 features
+P0971: <sas, ta, anc, ans, vs, mas, sa, b, s>:9 features
+P0972: <sas, ta, anc, ans, vs, mas, sa, f, s>:9 features
+P0973: <sas, ta, anc, ans, vs, vr, mas, sa, f, s>:10 features
+P0974: <sas, ta, anc, ans, a, e, vs, vr, mas, sa>:10 features
+P0975: <sas, ta, anc, ans, e, vs, vr, mas, sa, q>:10 features
+P0976: <sas, ta, anc, ans, vs, vr, mas, sa, b, s>:10 features
+P0977: <sas, ta, anc, ans, vs, ur, vr, mas, sa, f, s>:11 features
+P0978: <sas, ta, anc, ans, a, e, vs, ur, mas, sa>:10 features
+P0979: <sas, ta, anc, ans, e, vs, ur, mas, sa, q>:10 features
+P0980: <sas, ta, anc, ans, vs, ur, mas, sa, b, s>:10 features
+P0981: <sas, ta, anc, ans, vs, ur, mas, sa, f, s>:10 features
+P0982: <sas, ta, anc, ans, a, e, vs, ur, vr, mas, sa>:11 features
+P0983: <sas, ta, anc, ans, e, vs, ur, vr, mas, sa, q>:11 features
+P0984: <sas, ta, anc, ans, e, vs, ur, taa, vr, mas, sa, q>:12 features
+P0985: <sas, ta, anc, ans, a, e, vs, ur, taa>:9 features
+P0986: <sas, ta, anc, ans, a, e, vs, ur, taa, sa>:10 features
+P0987: <sas, ta, anc, ans, e, vs, ur, taa, q>:9 features
+P0988: <sas, ta, anc, ans, e, vs, ur, taa, sa, q>:10 features
+P0989: <sas, ta, anc, ans, vs, ur, taa, b, s>:9 features
+P0990: <sas, ta, anc, ans, vs, ur, taa, sa, b, s>:10 features
+P0991: <sas, ta, anc, ans, vs, ur, taa, f, s>:9 features
+P0992: <sas, ta, anc, ans, vs, ur, taa, sa, f, s>:10 features
+P0993: <sas, ta, anc, ans, vs, ur, taa, vr, sa, f, s>:11 features
+P0994: <sas, ta, anc, ans, a, e, vs, ur, taa, vr, sa>:11 features
+P0995: <sas, ta, anc, ans, e, vs, ur, taa, vr, sa, q>:11 features
+P0996: <sas, ta, anc, ans, vs, ur, taa, vr, sa, b, s>:11 features
+P0997: <sas, ta, anc, ans, vs, ur, taa, vr, mas, sa, f, s>:12 features
+P0998: <sas, ta, anc, ans, a, e, vs, ur, taa, mas, sa>:11 features
+P0999: <sas, ta, anc, ans, e, vs, ur, taa, mas, sa, q>:11 features
+P1000: <sas, ta, anc, ans, vs, ur, taa, mas, sa, b, s>:11 features
+P1001: <sas, ta, anc, ans, vs, ur, taa, mas, sa, f, s>:11 features
+P1002: <sas, ta, anc, ans, vs, ur, taa, vr, mas, sa, b, s>:12 features
+P1003: <sas, ta, anc, ans, a, e, vs, ur, taa, vr, mas, sa>:12 features
+P1004: <sas, ta, anc, ans, vs, vc, ur, taa, mas, sa, b, s>:12 features
+P1005: <sas, ta, anc, ans, a, e, vs, vc, vr, sa>:10 features
+P1006: <sas, ta, anc, ans, e, vs, vc, vr, sa, q>:10 features
+P1007: <sas, ta, anc, ans, vs, vc, vr, sa, b, s>:10 features
+P1008: <sas, ta, anc, ans, vs, vc, vr, sa, f, s>:10 features
+P1009: <sas, ta, anc, ans, vs, vc, ur, vr, sa, f, s>:11 features
+P1010: <sas, ta, anc, ans, a, e, vs, vc, ur>:9 features
+P1011: <sas, ta, anc, ans, a, e, vs, vc, ur, sa>:10 features
+P1012: <sas, ta, anc, ans, e, vs, vc, ur, q>:9 features
+P1013: <sas, ta, anc, ans, e, vs, vc, ur, sa, q>:10 features
+P1014: <sas, ta, anc, ans, vs, vc, ur, b, s>:9 features
+P1015: <sas, ta, anc, ans, vs, vc, ur, sa, b, s>:10 features
+P1016: <sas, ta, anc, ans, vs, vc, ur, f, s>:9 features
+P1017: <sas, ta, anc, ans, vs, vc, ur, sa, f, s>:10 features
+P1018: <sas, ta, anc, ans, vs, vc, ur, vr, sa, b, s>:11 features
+P1019: <sas, ta, anc, ans, a, e, vs, vc, ur, vr, sa>:11 features
+P1020: <sas, ta, anc, ans, e, vs, vc, ur, vr, sa, q>:11 features
+P1021: <sas, ta, anc, ans, vs, vc, ur, vr, mas, sa, b, s>:12 features
+P1022: <sas, ta, anc, ans, a, e, vs, vc, mas, sa>:10 features
+P1023: <sas, ta, anc, ans, e, vs, vc, mas, sa, q>:10 features
+P1024: <sas, ta, anc, ans, vs, vc, mas, sa, b, s>:10 features
+P1025: <sas, ta, anc, ans, vs, vc, mas, sa, f, s>:10 features
+P1026: <sas, ta, anc, ans, vs, vc, vr, mas, sa, f, s>:11 features
+P1027: <sas, ta, anc, ans, a, e, vs, vc, vr, mas, sa>:11 features
+P1028: <sas, ta, anc, ans, e, vs, vc, vr, mas, sa, q>:11 features
+P1029: <sas, ta, anc, ans, vs, vc, vr, mas, sa, b, s>:11 features
+P1030: <sas, ta, anc, ans, vs, vc, ur, vr, mas, sa, f, s>:12 features
+P1031: <sas, ta, anc, ans, a, e, vs, vc, ur, mas, sa>:11 features
+P1032: <sas, ta, anc, ans, e, vs, vc, ur, mas, sa, q>:11 features
+P1033: <sas, ta, anc, ans, vs, vc, ur, mas, sa, b, s>:11 features
+P1034: <sas, ta, anc, ans, vs, vc, ur, mas, sa, f, s>:11 features
+P1035: <sas, ta, anc, ans, a, e, vs, vc, ur, vr, mas, sa>:12 features
+P1036: <sas, ta, anc, ans, e, vs, vc, ur, vr, mas, sa, q>:12 features
+P1037: <sas, ta, anc, ans, e, vs, vc, ur, taa, vr, mas, sa, q>:13 features
+P1038: <sas, ta, anc, ans, a, e, vs, vc, ur, taa>:10 features
+P1039: <sas, ta, anc, ans, a, e, vs, vc, ur, taa, sa>:11 features
+P1040: <sas, ta, anc, ans, e, vs, vc, ur, taa, q>:10 features
+P1041: <sas, ta, anc, ans, e, vs, vc, ur, taa, sa, q>:11 features
+P1042: <sas, ta, anc, ans, vs, vc, ur, taa, b, s>:10 features
+P1043: <sas, ta, anc, ans, vs, vc, ur, taa, sa, b, s>:11 features
+P1044: <sas, ta, anc, ans, vs, vc, ur, taa, f, s>:10 features
+P1045: <sas, ta, anc, ans, vs, vc, ur, taa, sa, f, s>:11 features
+P1046: <sas, ta, anc, ans, vs, vc, ur, taa, vr, sa, f, s>:12 features
+P1047: <sas, ta, anc, ans, a, e, vs, vc, ur, taa, vr, sa>:12 features
+P1048: <sas, ta, anc, ans, e, vs, vc, ur, taa, vr, sa, q>:12 features
+P1049: <sas, ta, anc, ans, vs, vc, ur, taa, vr, sa, b, s>:12 features
+P1050: <sas, ta, anc, ans, vs, vc, ur, taa, vr, mas, sa, f, s>:13 features
+P1051: <sas, ta, anc, ans, a, e, vs, vc, ur, taa, mas, sa>:12 features
+P1052: <sas, ta, anc, ans, e, vs, vc, ur, taa, mas, sa, q>:12 features
+P1053: <sas, ta, anc, ans, vs, vc, ur, taa, mas, sa, f, s>:12 features
+P1054: <sas, ta, anc, ans, a, e, vs, vc, ur, taa, vr, mas, sa>:13 features
+P1055: <sas, ta, anc, ucd, ans, e, vs, vc, ur, taa, vr, mas, sa, q>:14 features
+P1056: <sas, ta, anc, ucd, ans, a, e, vs, vr, sa>:10 features
+P1057: <sas, ta, anc, ucd, ans, e, vs, vr, sa, q>:10 features
+P1058: <sas, ta, anc, ucd, ans, vs, vr, sa, b, s>:10 features
+P1059: <sas, ta, anc, ucd, ans, vs, vr, sa, f, s>:10 features
+P1060: <sas, ta, anc, ucd, ans, vs, ur, vr, sa, f, s>:11 features
+P1061: <sas, ta, anc, ucd, ans, a, e, vs, ur>:9 features
+P1062: <sas, ta, anc, ucd, ans, a, e, vs, ur, sa>:10 features
+P1063: <sas, ta, anc, ucd, ans, e, vs, ur, q>:9 features
+P1064: <sas, ta, anc, ucd, ans, e, vs, ur, sa, q>:10 features
+P1065: <sas, ta, anc, ucd, ans, vs, ur, b, s>:9 features
+P1066: <sas, ta, anc, ucd, ans, vs, ur, sa, b, s>:10 features
+P1067: <sas, ta, anc, ucd, ans, vs, ur, f, s>:9 features
+P1068: <sas, ta, anc, ucd, ans, vs, ur, sa, f, s>:10 features
+P1069: <sas, ta, anc, ucd, ans, vs, ur, vr, sa, b, s>:11 features
+P1070: <sas, ta, anc, ucd, ans, a, e, vs, ur, vr, sa>:11 features
+P1071: <sas, ta, anc, ucd, ans, e, vs, ur, vr, sa, q>:11 features
+P1072: <sas, ta, anc, ucd, ans, vs, ur, vr, mas, sa, b, s>:12 features
+P1073: <sas, ta, anc, ucd, ans, a, e, vs, mas, sa>:10 features
+P1074: <sas, ta, anc, ucd, ans, e, vs, mas, sa, q>:10 features
+P1075: <sas, ta, anc, ucd, ans, vs, mas, sa, b, s>:10 features
+P1076: <sas, ta, anc, ucd, ans, vs, mas, sa, f, s>:10 features
+P1077: <sas, ta, anc, ucd, ans, vs, vr, mas, sa, f, s>:11 features
+P1078: <sas, ta, anc, ucd, ans, a, e, vs, vr, mas, sa>:11 features
+P1079: <sas, ta, anc, ucd, ans, e, vs, vr, mas, sa, q>:11 features
+P1080: <sas, ta, anc, ucd, ans, vs, vr, mas, sa, b, s>:11 features
+P1081: <sas, ta, anc, ucd, ans, vs, ur, vr, mas, sa, f, s>:12 features
+P1082: <sas, ta, anc, ucd, ans, a, e, vs, ur, mas, sa>:11 features
+P1083: <sas, ta, anc, ucd, ans, e, vs, ur, mas, sa, q>:11 features
+P1084: <sas, ta, anc, ucd, ans, vs, ur, mas, sa, b, s>:11 features
+P1085: <sas, ta, anc, ucd, ans, vs, ur, mas, sa, f, s>:11 features
+P1086: <sas, ta, anc, ucd, ans, a, e, vs, ur, vr, mas, sa>:12 features
+P1087: <sas, ta, anc, ucd, ans, e, vs, ur, vr, mas, sa, q>:12 features
+P1088: <sas, ta, anc, ucd, ans, e, vs, ur, taa, vr, mas, sa, q>:13 features
+P1089: <sas, ta, anc, ucd, ans, a, e, vs, ur, taa>:10 features
+P1090: <sas, ta, anc, ucd, ans, a, e, vs, ur, taa, sa>:11 features
+P1091: <sas, ta, anc, ucd, ans, e, vs, ur, taa, q>:10 features
+P1092: <sas, ta, anc, ucd, ans, e, vs, ur, taa, sa, q>:11 features
+P1093: <sas, ta, anc, ucd, ans, vs, ur, taa, b, s>:10 features
+P1094: <sas, ta, anc, ucd, ans, vs, ur, taa, sa, b, s>:11 features
+P1095: <sas, ta, anc, ucd, ans, vs, ur, taa, f, s>:10 features
+P1096: <sas, ta, anc, ucd, ans, vs, ur, taa, sa, f, s>:11 features
+P1097: <sas, ta, anc, ucd, ans, vs, ur, taa, vr, sa, f, s>:12 features
+P1098: <sas, ta, anc, ucd, ans, a, e, vs, ur, taa, vr, sa>:12 features
+P1099: <sas, ta, anc, ucd, ans, e, vs, ur, taa, vr, sa, q>:12 features
+P1100: <sas, ta, anc, ucd, ans, vs, ur, taa, vr, sa, b, s>:12 features
+P1101: <sas, ta, anc, ucd, ans, vs, ur, taa, vr, mas, sa, f, s>:13 features
+P1102: <sas, ta, anc, ucd, ans, a, e, vs, ur, taa, mas, sa>:12 features
+P1103: <sas, ta, anc, ucd, ans, e, vs, ur, taa, mas, sa, q>:12 features
+P1104: <sas, ta, anc, ucd, ans, vs, ur, taa, mas, sa, b, s>:12 features
+P1105: <sas, ta, anc, ucd, ans, vs, ur, taa, mas, sa, f, s>:12 features
+P1106: <sas, ta, anc, ucd, ans, vs, ur, taa, vr, mas, sa, b, s>:13 features
+P1107: <sas, ta, anc, ucd, ans, a, e, vs, ur, taa, vr, mas, sa>:13 features
+P1108: <sas, ta, anc, ucd, ans, vs, vc, ur, taa, vr, mas, sa, b, s>:14 features
+P1109: <sas, ta, anc, ucd, ans, a, e, vs, vc, vr, sa>:11 features
+P1110: <sas, ta, anc, ucd, ans, e, vs, vc, vr, sa, q>:11 features
+P1111: <sas, ta, anc, ucd, ans, vs, vc, vr, sa, b, s>:11 features
+P1112: <sas, ta, anc, ucd, ans, vs, vc, vr, sa, f, s>:11 features
+P1113: <sas, ta, anc, ucd, ans, vs, vc, ur, vr, sa, f, s>:12 features
+P1114: <sas, ta, anc, ucd, ans, a, e, vs, vc, ur>:10 features
+P1115: <sas, ta, anc, ucd, ans, a, e, vs, vc, ur, sa>:11 features
+P1116: <sas, ta, anc, ucd, ans, e, vs, vc, ur, q>:10 features
+P1117: <sas, ta, anc, ucd, ans, e, vs, vc, ur, sa, q>:11 features
+P1118: <sas, ta, anc, ucd, ans, vs, vc, ur, b, s>:10 features
+P1119: <sas, ta, anc, ucd, ans, vs, vc, ur, sa, b, s>:11 features
+P1120: <sas, ta, anc, ucd, ans, vs, vc, ur, f, s>:10 features
+P1121: <sas, ta, anc, ucd, ans, vs, vc, ur, sa, f, s>:11 features
+P1122: <sas, ta, anc, ucd, ans, vs, vc, ur, vr, sa, b, s>:12 features
+P1123: <sas, ta, anc, ucd, ans, a, e, vs, vc, ur, vr, sa>:12 features
+P1124: <sas, ta, anc, ucd, ans, e, vs, vc, ur, vr, sa, q>:12 features
+P1125: <sas, ta, anc, ucd, ans, vs, vc, ur, vr, mas, sa, b, s>:13 features
+P1126: <sas, ta, anc, ucd, ans, a, e, vs, vc, mas, sa>:11 features
+P1127: <sas, ta, anc, ucd, ans, e, vs, vc, mas, sa, q>:11 features
+P1128: <sas, ta, anc, ucd, ans, vs, vc, mas, sa, b, s>:11 features
+P1129: <sas, ta, anc, ucd, ans, vs, vc, mas, sa, f, s>:11 features
+P1130: <sas, ta, anc, ucd, ans, vs, vc, vr, mas, sa, f, s>:12 features
+P1131: <sas, ta, anc, ucd, ans, a, e, vs, vc, vr, mas, sa>:12 features
+P1132: <sas, ta, anc, ucd, ans, e, vs, vc, vr, mas, sa, q>:12 features
+P1133: <sas, ta, anc, ucd, ans, vs, vc, vr, mas, sa, b, s>:12 features
+P1134: <sas, ta, anc, ucd, ans, vs, vc, ur, vr, mas, sa, f, s>:13 features
+P1135: <sas, ta, anc, ucd, ans, a, e, vs, vc, ur, mas, sa>:12 features
+P1136: <sas, ta, anc, ucd, ans, e, vs, vc, ur, mas, sa, q>:12 features
+P1137: <sas, ta, anc, ucd, ans, vs, vc, ur, mas, sa, b, s>:12 features
+P1138: <sas, ta, anc, ucd, ans, vs, vc, ur, mas, sa, f, s>:12 features
+P1139: <sas, ta, anc, ucd, ans, a, e, vs, vc, ur, vr, mas, sa>:13 features
+P1140: <sas, ta, anc, ucd, ans, e, vs, vc, ur, vr, mas, sa, q>:13 features
+P1141: <sas, ta, anc, ucd, ans, e, vs, vc, ur, taa, mas, sa, q>:13 features
+P1142: <sas, ta, anc, ucd, ans, a, e, vs, vc, ur, taa>:11 features
+P1143: <sas, ta, anc, ucd, ans, a, e, vs, vc, ur, taa, sa>:12 features
+P1144: <sas, ta, anc, ucd, ans, e, vs, vc, ur, taa, q>:11 features
+P1145: <sas, ta, anc, ucd, ans, e, vs, vc, ur, taa, sa, q>:12 features
+P1146: <sas, ta, anc, ucd, ans, vs, vc, ur, taa, b, s>:11 features
+P1147: <sas, ta, anc, ucd, ans, vs, vc, ur, taa, sa, b, s>:12 features
+P1148: <sas, ta, anc, ucd, ans, vs, vc, ur, taa, f, s>:11 features
+P1149: <sas, ta, anc, ucd, ans, vs, vc, ur, taa, sa, f, s>:12 features
+P1150: <sas, ta, anc, ucd, ans, vs, vc, ur, taa, vr, sa, f, s>:13 features
+P1151: <sas, ta, anc, ucd, ans, a, e, vs, vc, ur, taa, vr, sa>:13 features
+P1152: <sas, ta, anc, ucd, ans, e, vs, vc, ur, taa, vr, sa, q>:13 features
+P1153: <sas, ta, anc, ucd, ans, vs, vc, ur, taa, vr, sa, b, s>:13 features
+P1154: <sas, ta, anc, ucd, ans, vs, vc, ur, taa, vr, mas, sa, f, s>:14 features
+P1155: <sas, ta, anc, ucd, ans, a, e, vs, vc, ur, taa, mas, sa>:13 features
+P1156: <sas, ta, anc, ucd, ans, vs, vc, ur, taa, mas, sa, b, s>:13 features
+P1157: <sas, ta, anc, ucd, ans, vs, vc, ur, taa, mas, sa, f, s>:13 features
+P1158: <sas, ta, anc, ucd, ans, a, e, vs, vc, ur, taa, vr, mas, sa>:14 features
+P1159: <sas, ta, dc, anc, ucd, ans, e, vs, ur, taa, vr, mas, sa, q>:14 features
+P1160: <sas, ta, dc, ans, a, e, vs, vr, sa>:9 features
+P1161: <sas, ta, dc, ans, e, vs, vr, sa, q>:9 features
+P1162: <sas, ta, dc, ans, vs, vr, sa, b, s>:9 features
+P1163: <sas, ta, dc, ans, vs, vr, sa, f, s>:9 features
+P1164: <sas, ta, dc, ans, vs, ur, vr, sa, f, s>:10 features
+P1165: <sas, ta, dc, ans, a, e, vs, ur>:8 features
+P1166: <sas, ta, dc, ans, a, e, vs, ur, sa>:9 features
+P1167: <sas, ta, dc, ans, e, vs, ur, q>:8 features
+P1168: <sas, ta, dc, ans, e, vs, ur, sa, q>:9 features
+P1169: <sas, ta, dc, ans, vs, ur, b, s>:8 features
+P1170: <sas, ta, dc, ans, vs, ur, sa, b, s>:9 features
+P1171: <sas, ta, dc, ans, vs, ur, f, s>:8 features
+P1172: <sas, ta, dc, ans, vs, ur, sa, f, s>:9 features
+P1173: <sas, ta, dc, ans, vs, ur, vr, sa, b, s>:10 features
+P1174: <sas, ta, dc, ans, a, e, vs, ur, vr, sa>:10 features
+P1175: <sas, ta, dc, ans, e, vs, ur, vr, sa, q>:10 features
+P1176: <sas, ta, dc, ans, vs, ur, vr, mas, sa, b, s>:11 features
+P1177: <sas, ta, dc, ans, a, e, vs, mas, sa>:9 features
+P1178: <sas, ta, dc, ans, e, vs, mas, sa, q>:9 features
+P1179: <sas, ta, dc, ans, vs, mas, sa, b, s>:9 features
+P1180: <sas, ta, dc, ans, vs, mas, sa, f, s>:9 features
+P1181: <sas, ta, dc, ans, vs, vr, mas, sa, f, s>:10 features
+P1182: <sas, ta, dc, ans, a, e, vs, vr, mas, sa>:10 features
+P1183: <sas, ta, dc, ans, e, vs, vr, mas, sa, q>:10 features
+P1184: <sas, ta, dc, ans, vs, vr, mas, sa, b, s>:10 features
+P1185: <sas, ta, dc, ans, vs, ur, vr, mas, sa, f, s>:11 features
+P1186: <sas, ta, dc, ans, a, e, vs, ur, mas, sa>:10 features
+P1187: <sas, ta, dc, ans, e, vs, ur, mas, sa, q>:10 features
+P1188: <sas, ta, dc, ans, vs, ur, mas, sa, b, s>:10 features
+P1189: <sas, ta, dc, ans, vs, ur, mas, sa, f, s>:10 features
+P1190: <sas, ta, dc, ans, a, e, vs, ur, vr, mas, sa>:11 features
+P1191: <sas, ta, dc, ans, e, vs, ur, vr, mas, sa, q>:11 features
+P1192: <sas, ta, dc, ans, e, vs, ur, taa, vr, mas, sa, q>:12 features
+P1193: <sas, ta, dc, ans, a, e, vs, ur, taa>:9 features
+P1194: <sas, ta, dc, ans, a, e, vs, ur, taa, sa>:10 features
+P1195: <sas, ta, dc, ans, e, vs, ur, taa, q>:9 features
+P1196: <sas, ta, dc, ans, e, vs, ur, taa, sa, q>:10 features
+P1197: <sas, ta, dc, ans, vs, ur, taa, b, s>:9 features
+P1198: <sas, ta, dc, ans, vs, ur, taa, sa, b, s>:10 features
+P1199: <sas, ta, dc, ans, vs, ur, taa, f, s>:9 features
+P1200: <sas, ta, dc, ans, vs, ur, taa, sa, f, s>:10 features
+P1201: <sas, ta, dc, ans, vs, ur, taa, vr, sa, f, s>:11 features
+P1202: <sas, ta, dc, ans, a, e, vs, ur, taa, vr, sa>:11 features
+P1203: <sas, ta, dc, ans, e, vs, ur, taa, vr, sa, q>:11 features
+P1204: <sas, ta, dc, ans, vs, ur, taa, vr, sa, b, s>:11 features
+P1205: <sas, ta, dc, ans, vs, ur, taa, vr, mas, sa, f, s>:12 features
+P1206: <sas, ta, dc, ans, a, e, vs, ur, taa, mas, sa>:11 features
+P1207: <sas, ta, dc, ans, e, vs, ur, taa, mas, sa, q>:11 features
+P1208: <sas, ta, dc, ans, vs, ur, taa, mas, sa, b, s>:11 features
+P1209: <sas, ta, dc, ans, vs, ur, taa, mas, sa, f, s>:11 features
+P1210: <sas, ta, dc, ans, vs, ur, taa, vr, mas, sa, b, s>:12 features
+P1211: <sas, ta, dc, ans, a, e, vs, ur, taa, vr, mas, sa>:12 features
+P1212: <sas, ta, dc, ans, vs, vc, ur, taa, vr, mas, sa, b, s>:13 features
+P1213: <sas, ta, dc, ans, a, e, vs, vc, vr, sa>:10 features
+P1214: <sas, ta, dc, ans, e, vs, vc, vr, sa, q>:10 features
+P1215: <sas, ta, dc, ans, vs, vc, vr, sa, b, s>:10 features
+P1216: <sas, ta, dc, ans, vs, vc, vr, sa, f, s>:10 features
+P1217: <sas, ta, dc, ans, vs, vc, ur, vr, sa, f, s>:11 features
+P1218: <sas, ta, dc, ans, a, e, vs, vc, ur>:9 features
+P1219: <sas, ta, dc, ans, a, e, vs, vc, ur, sa>:10 features
+P1220: <sas, ta, dc, ans, e, vs, vc, ur, q>:9 features
+P1221: <sas, ta, dc, ans, e, vs, vc, ur, sa, q>:10 features
+P1222: <sas, ta, dc, ans, vs, vc, ur, b, s>:9 features
+P1223: <sas, ta, dc, ans, vs, vc, ur, sa, b, s>:10 features
+P1224: <sas, ta, dc, ans, vs, vc, ur, f, s>:9 features
+P1225: <sas, ta, dc, ans, vs, vc, ur, sa, f, s>:10 features
+P1226: <sas, ta, dc, ans, vs, vc, ur, vr, sa, b, s>:11 features
+P1227: <sas, ta, dc, ans, a, e, vs, vc, ur, vr, sa>:11 features
+P1228: <sas, ta, dc, ans, e, vs, vc, ur, vr, sa, q>:11 features
+P1229: <sas, ta, dc, ans, vs, vc, ur, vr, mas, sa, b, s>:12 features
+P1230: <sas, ta, dc, ans, a, e, vs, vc, mas, sa>:10 features
+P1231: <sas, ta, dc, ans, e, vs, vc, mas, sa, q>:10 features
+P1232: <sas, ta, dc, ans, vs, vc, mas, sa, b, s>:10 features
+P1233: <sas, ta, dc, ans, vs, vc, mas, sa, f, s>:10 features
+P1234: <sas, ta, dc, ans, vs, vc, vr, mas, sa, f, s>:11 features
+P1235: <sas, ta, dc, ans, a, e, vs, vc, vr, mas, sa>:11 features
+P1236: <sas, ta, dc, ans, e, vs, vc, vr, mas, sa, q>:11 features
+P1237: <sas, ta, dc, ans, vs, vc, vr, mas, sa, b, s>:11 features
+P1238: <sas, ta, dc, ans, vs, vc, ur, vr, mas, sa, f, s>:12 features
+P1239: <sas, ta, dc, ans, a, e, vs, vc, ur, mas, sa>:11 features
+P1240: <sas, ta, dc, ans, e, vs, vc, ur, mas, sa, q>:11 features
+P1241: <sas, ta, dc, ans, vs, vc, ur, mas, sa, b, s>:11 features
+P1242: <sas, ta, dc, ans, vs, vc, ur, mas, sa, f, s>:11 features
+P1243: <sas, ta, dc, ans, a, e, vs, vc, ur, vr, mas, sa>:12 features
+P1244: <sas, ta, dc, ans, e, vs, vc, ur, vr, mas, sa, q>:12 features
+P1245: <sas, ta, dc, ans, e, vs, vc, ur, taa, vr, mas, sa, q>:13 features
+P1246: <sas, ta, dc, ans, a, e, vs, vc, ur, taa>:10 features
+P1247: <sas, ta, dc, ans, a, e, vs, vc, ur, taa, sa>:11 features
+P1248: <sas, ta, dc, ans, e, vs, vc, ur, taa, q>:10 features
+P1249: <sas, ta, dc, ans, e, vs, vc, ur, taa, sa, q>:11 features
+P1250: <sas, ta, dc, ans, vs, vc, ur, taa, b, s>:10 features
+P1251: <sas, ta, dc, ans, vs, vc, ur, taa, sa, b, s>:11 features
+P1252: <sas, ta, dc, ans, vs, vc, ur, taa, f, s>:10 features
+P1253: <sas, ta, dc, ans, vs, vc, ur, taa, sa, f, s>:11 features
+P1254: <sas, ta, dc, ans, vs, vc, ur, taa, vr, sa, f, s>:12 features
+P1255: <sas, ta, dc, ans, a, e, vs, vc, ur, taa, vr, sa>:12 features
+P1256: <sas, ta, dc, ans, e, vs, vc, ur, taa, vr, sa, q>:12 features
+P1257: <sas, ta, dc, ans, vs, vc, ur, taa, vr, sa, b, s>:12 features
+P1258: <sas, ta, dc, ans, vs, vc, ur, taa, vr, mas, sa, f, s>:13 features
+P1259: <sas, ta, dc, ans, a, e, vs, vc, ur, taa, mas, sa>:12 features
+P1260: <sas, ta, dc, ans, e, vs, vc, ur, taa, mas, sa, q>:12 features
+P1261: <sas, ta, dc, ans, vs, vc, ur, taa, mas, sa, b, s>:12 features
+P1262: <sas, ta, dc, ans, vs, vc, ur, taa, mas, sa, f, s>:12 features
+P1263: <sas, ta, dc, ans, a, e, vs, vc, ur, taa, vr, mas, sa>:13 features
+P1264: <sas, ta, dc, anc, ans, e, vs, vc, ur, taa, vr, mas, sa, q>:14 features
+P1265: <sas, ta, dc, anc, ans, a, e, vs, vr, sa>:10 features
+P1266: <sas, ta, dc, anc, ans, e, vs, vr, sa, q>:10 features
+P1267: <sas, ta, dc, anc, ans, vs, vr, sa, b, s>:10 features
+P1268: <sas, ta, dc, anc, ans, vs, vr, sa, f, s>:10 features
+P1269: <sas, ta, dc, anc, ans, vs, ur, vr, sa, f, s>:11 features
+P1270: <sas, ta, dc, anc, ans, a, e, vs, ur>:9 features
+P1271: <sas, ta, dc, anc, ans, a, e, vs, ur, sa>:10 features
+P1272: <sas, ta, dc, anc, ans, e, vs, ur, q>:9 features
+P1273: <sas, ta, dc, anc, ans, e, vs, ur, sa, q>:10 features
+P1274: <sas, ta, dc, anc, ans, vs, ur, b, s>:9 features
+P1275: <sas, ta, dc, anc, ans, vs, ur, sa, b, s>:10 features
+P1276: <sas, ta, dc, anc, ans, vs, ur, f, s>:9 features
+P1277: <sas, ta, dc, anc, ans, vs, ur, sa, f, s>:10 features
+P1278: <sas, ta, dc, anc, ans, vs, ur, vr, sa, b, s>:11 features
+P1279: <sas, ta, dc, anc, ans, a, e, vs, ur, vr, sa>:11 features
+P1280: <sas, ta, dc, anc, ans, e, vs, ur, vr, sa, q>:11 features
+P1281: <sas, ta, dc, anc, ans, vs, ur, vr, mas, sa, b, s>:12 features
+P1282: <sas, ta, dc, anc, ans, a, e, vs, mas, sa>:10 features
+P1283: <sas, ta, dc, anc, ans, e, vs, mas, sa, q>:10 features
+P1284: <sas, ta, dc, anc, ans, vs, mas, sa, b, s>:10 features
+P1285: <sas, ta, dc, anc, ans, vs, mas, sa, f, s>:10 features
+P1286: <sas, ta, dc, anc, ans, vs, vr, mas, sa, f, s>:11 features
+P1287: <sas, ta, dc, anc, ans, a, e, vs, vr, mas, sa>:11 features
+P1288: <sas, ta, dc, anc, ans, e, vs, vr, mas, sa, q>:11 features
+P1289: <sas, ta, dc, anc, ans, vs, vr, mas, sa, b, s>:11 features
+P1290: <sas, ta, dc, anc, ans, vs, ur, vr, mas, sa, f, s>:12 features
+P1291: <sas, ta, dc, anc, ans, a, e, vs, ur, mas, sa>:11 features
+P1292: <sas, ta, dc, anc, ans, e, vs, ur, mas, sa, q>:11 features
+P1293: <sas, ta, dc, anc, ans, vs, ur, mas, sa, b, s>:11 features
+P1294: <sas, ta, dc, anc, ans, vs, ur, mas, sa, f, s>:11 features
+P1295: <sas, ta, dc, anc, ans, a, e, vs, ur, vr, mas, sa>:12 features
+P1296: <sas, ta, dc, anc, ans, e, vs, ur, vr, mas, sa, q>:12 features
+P1297: <sas, ta, dc, anc, ans, e, vs, ur, taa, vr, mas, sa, q>:13 features
+P1298: <sas, ta, dc, anc, ans, a, e, vs, ur, taa>:10 features
+P1299: <sas, ta, dc, anc, ans, a, e, vs, ur, taa, sa>:11 features
+P1300: <sas, ta, dc, anc, ans, e, vs, ur, taa, q>:10 features
+P1301: <sas, ta, dc, anc, ans, e, vs, ur, taa, sa, q>:11 features
+P1302: <sas, ta, dc, anc, ans, vs, ur, taa, b, s>:10 features
+P1303: <sas, ta, dc, anc, ans, vs, ur, taa, sa, b, s>:11 features
+P1304: <sas, ta, dc, anc, ans, vs, ur, taa, f, s>:10 features
+P1305: <sas, ta, dc, anc, ans, vs, ur, taa, sa, f, s>:11 features
+P1306: <sas, ta, dc, anc, ans, vs, ur, taa, vr, sa, f, s>:12 features
+P1307: <sas, ta, dc, anc, ans, a, e, vs, ur, taa, vr, sa>:12 features
+P1308: <sas, ta, dc, anc, ans, e, vs, ur, taa, vr, sa, q>:12 features
+P1309: <sas, ta, dc, anc, ans, vs, ur, taa, vr, sa, b, s>:12 features
+P1310: <sas, ta, dc, anc, ans, vs, ur, taa, vr, mas, sa, f, s>:13 features
+P1311: <sas, ta, dc, anc, ans, a, e, vs, ur, taa, mas, sa>:12 features
+P1312: <sas, ta, dc, anc, ans, e, vs, ur, taa, mas, sa, q>:12 features
+P1313: <sas, ta, dc, anc, ans, vs, ur, taa, mas, sa, b, s>:12 features
+P1314: <sas, ta, dc, anc, ans, vs, ur, taa, mas, sa, f, s>:12 features
+P1315: <sas, ta, dc, anc, ans, vs, ur, taa, vr, mas, sa, b, s>:13 features
+P1316: <sas, ta, dc, anc, ans, a, e, vs, ur, taa, vr, mas, sa>:13 features
+P1317: <sas, ta, dc, anc, ans, vs, vc, ur, taa, vr, mas, sa, b, s>:14 features
+P1318: <sas, ta, dc, anc, ans, a, e, vs, vc, vr, sa>:11 features
+P1319: <sas, ta, dc, anc, ans, e, vs, vc, vr, sa, q>:11 features
+P1320: <sas, ta, dc, anc, ans, vs, vc, vr, sa, b, s>:11 features
+P1321: <sas, ta, dc, anc, ans, vs, vc, vr, sa, f, s>:11 features
+P1322: <sas, ta, dc, anc, ans, vs, vc, ur, vr, sa, f, s>:12 features
+P1323: <sas, ta, dc, anc, ans, a, e, vs, vc, ur>:10 features
+P1324: <sas, ta, dc, anc, ans, a, e, vs, vc, ur, sa>:11 features
+P1325: <sas, ta, dc, anc, ans, e, vs, vc, ur, q>:10 features
+P1326: <sas, ta, dc, anc, ans, e, vs, vc, ur, sa, q>:11 features
+P1327: <sas, ta, dc, anc, ans, vs, vc, ur, b, s>:10 features
+P1328: <sas, ta, dc, anc, ans, vs, vc, ur, sa, b, s>:11 features
+P1329: <sas, ta, dc, anc, ans, vs, vc, ur, f, s>:10 features
+P1330: <sas, ta, dc, anc, ans, vs, vc, ur, sa, f, s>:11 features
+P1331: <sas, ta, dc, anc, ans, vs, vc, ur, vr, sa, b, s>:12 features
+P1332: <sas, ta, dc, anc, ans, a, e, vs, vc, ur, vr, sa>:12 features
+P1333: <sas, ta, dc, anc, ans, e, vs, vc, ur, vr, sa, q>:12 features
+P1334: <sas, ta, dc, anc, ans, vs, vc, ur, vr, mas, sa, b, s>:13 features
+P1335: <sas, ta, dc, anc, ans, a, e, vs, vc, mas, sa>:11 features
+P1336: <sas, ta, dc, anc, ans, e, vs, vc, mas, sa, q>:11 features
+P1337: <sas, ta, dc, anc, ans, vs, vc, mas, sa, b, s>:11 features
+P1338: <sas, ta, dc, anc, ans, vs, vc, mas, sa, f, s>:11 features
+P1339: <sas, ta, dc, anc, ans, vs, vc, vr, mas, sa, f, s>:12 features
+P1340: <sas, ta, dc, anc, ans, a, e, vs, vc, vr, mas, sa>:12 features
+P1341: <sas, ta, dc, anc, ans, e, vs, vc, vr, mas, sa, q>:12 features
+P1342: <sas, ta, dc, anc, ans, vs, vc, vr, mas, sa, b, s>:12 features
+P1343: <sas, ta, dc, anc, ans, vs, vc, ur, vr, mas, sa, f, s>:13 features
+P1344: <sas, ta, dc, anc, ans, a, e, vs, vc, ur, mas, sa>:12 features
+P1345: <sas, ta, dc, anc, ans, e, vs, vc, ur, mas, sa, q>:12 features
+P1346: <sas, ta, dc, anc, ans, vs, vc, ur, mas, sa, b, s>:12 features
+P1347: <sas, ta, dc, anc, ans, vs, vc, ur, mas, sa, f, s>:12 features
+P1348: <sas, ta, dc, anc, ans, a, e, vs, vc, ur, vr, mas, sa>:13 features
+P1349: <sas, ta, dc, anc, ans, e, vs, vc, ur, vr, mas, sa, q>:13 features
+P1350: <sas, ta, dc, anc, ans, e, vs, vc, ur, taa, mas, sa, q>:13 features
+P1351: <sas, ta, dc, anc, ans, a, e, vs, vc, ur, taa>:11 features
+P1352: <sas, ta, dc, anc, ans, a, e, vs, vc, ur, taa, sa>:12 features
+P1353: <sas, ta, dc, anc, ans, e, vs, vc, ur, taa, q>:11 features
+P1354: <sas, ta, dc, anc, ans, e, vs, vc, ur, taa, sa, q>:12 features
+P1355: <sas, ta, dc, anc, ans, vs, vc, ur, taa, b, s>:11 features
+P1356: <sas, ta, dc, anc, ans, vs, vc, ur, taa, sa, b, s>:12 features
+P1357: <sas, ta, dc, anc, ans, vs, vc, ur, taa, f, s>:11 features
+P1358: <sas, ta, dc, anc, ans, vs, vc, ur, taa, sa, f, s>:12 features
+P1359: <sas, ta, dc, anc, ans, vs, vc, ur, taa, vr, sa, f, s>:13 features
+P1360: <sas, ta, dc, anc, ans, a, e, vs, vc, ur, taa, vr, sa>:13 features
+P1361: <sas, ta, dc, anc, ans, e, vs, vc, ur, taa, vr, sa, q>:13 features
+P1362: <sas, ta, dc, anc, ans, vs, vc, ur, taa, vr, sa, b, s>:13 features
+P1363: <sas, ta, dc, anc, ans, vs, vc, ur, taa, vr, mas, sa, f, s>:14 features
+P1364: <sas, ta, dc, anc, ans, a, e, vs, vc, ur, taa, mas, sa>:13 features
+P1365: <sas, ta, dc, anc, ans, vs, vc, ur, taa, mas, sa, b, s>:13 features
+P1366: <sas, ta, dc, anc, ans, vs, vc, ur, taa, mas, sa, f, s>:13 features
+P1367: <sas, ta, dc, anc, ans, a, e, vs, vc, ur, taa, vr, mas, sa>:14 features
+P1368: <sas, ta, dc, anc, ucd, ans, e, vs, vc, ur, taa, mas, sa, q>:14 features
+P1369: <sas, ta, dc, anc, ucd, ans, a, e, vs, vr, sa>:11 features
+P1370: <sas, ta, dc, anc, ucd, ans, e, vs, vr, sa, q>:11 features
+P1371: <sas, ta, dc, anc, ucd, ans, vs, vr, sa, b, s>:11 features
+P1372: <sas, ta, dc, anc, ucd, ans, vs, vr, sa, f, s>:11 features
+P1373: <sas, ta, dc, anc, ucd, ans, vs, ur, vr, sa, f, s>:12 features
+P1374: <sas, ta, dc, anc, ucd, ans, a, e, vs, ur>:10 features
+P1375: <sas, ta, dc, anc, ucd, ans, a, e, vs, ur, sa>:11 features
+P1376: <sas, ta, dc, anc, ucd, ans, e, vs, ur, q>:10 features
+P1377: <sas, ta, dc, anc, ucd, ans, e, vs, ur, sa, q>:11 features
+P1378: <sas, ta, dc, anc, ucd, ans, vs, ur, b, s>:10 features
+P1379: <sas, ta, dc, anc, ucd, ans, vs, ur, sa, b, s>:11 features
+P1380: <sas, ta, dc, anc, ucd, ans, vs, ur, f, s>:10 features
+P1381: <sas, ta, dc, anc, ucd, ans, vs, ur, sa, f, s>:11 features
+P1382: <sas, ta, dc, anc, ucd, ans, vs, ur, vr, sa, b, s>:12 features
+P1383: <sas, ta, dc, anc, ucd, ans, a, e, vs, ur, vr, sa>:12 features
+P1384: <sas, ta, dc, anc, ucd, ans, e, vs, ur, vr, sa, q>:12 features
+P1385: <sas, ta, dc, anc, ucd, ans, vs, ur, vr, mas, sa, b, s>:13 features
+P1386: <sas, ta, dc, anc, ucd, ans, a, e, vs, mas, sa>:11 features
+P1387: <sas, ta, dc, anc, ucd, ans, e, vs, mas, sa, q>:11 features
+P1388: <sas, ta, dc, anc, ucd, ans, vs, mas, sa, b, s>:11 features
+P1389: <sas, ta, dc, anc, ucd, ans, vs, mas, sa, f, s>:11 features
+P1390: <sas, ta, dc, anc, ucd, ans, vs, vr, mas, sa, f, s>:12 features
+P1391: <sas, ta, dc, anc, ucd, ans, a, e, vs, vr, mas, sa>:12 features
+P1392: <sas, ta, dc, anc, ucd, ans, e, vs, vr, mas, sa, q>:12 features
+P1393: <sas, ta, dc, anc, ucd, ans, vs, vr, mas, sa, b, s>:12 features
+P1394: <sas, ta, dc, anc, ucd, ans, vs, ur, vr, mas, sa, f, s>:13 features
+P1395: <sas, ta, dc, anc, ucd, ans, a, e, vs, ur, mas, sa>:12 features
+P1396: <sas, ta, dc, anc, ucd, ans, e, vs, ur, mas, sa, q>:12 features
+P1397: <sas, ta, dc, anc, ucd, ans, vs, ur, mas, sa, b, s>:12 features
+P1398: <sas, ta, dc, anc, ucd, ans, vs, ur, mas, sa, f, s>:12 features
+P1399: <sas, ta, dc, anc, ucd, ans, a, e, vs, ur, vr, mas, sa>:13 features
+P1400: <sas, ta, dc, anc, ucd, ans, e, vs, ur, vr, mas, sa, q>:13 features
+P1401: <sas, ta, dc, anc, ucd, ans, e, vs, ur, taa, mas, sa, q>:13 features
+P1402: <sas, ta, dc, anc, ucd, ans, a, e, vs, ur, taa>:11 features
+P1403: <sas, ta, dc, anc, ucd, ans, a, e, vs, ur, taa, sa>:12 features
+P1404: <sas, ta, dc, anc, ucd, ans, e, vs, ur, taa, q>:11 features
+P1405: <sas, ta, dc, anc, ucd, ans, e, vs, ur, taa, sa, q>:12 features
+P1406: <sas, ta, dc, anc, ucd, ans, vs, ur, taa, b, s>:11 features
+P1407: <sas, ta, dc, anc, ucd, ans, vs, ur, taa, sa, b, s>:12 features
+P1408: <sas, ta, dc, anc, ucd, ans, vs, ur, taa, f, s>:11 features
+P1409: <sas, ta, dc, anc, ucd, ans, vs, ur, taa, sa, f, s>:12 features
+P1410: <sas, ta, dc, anc, ucd, ans, vs, ur, taa, vr, sa, f, s>:13 features
+P1411: <sas, ta, dc, anc, ucd, ans, a, e, vs, ur, taa, vr, sa>:13 features
+P1412: <sas, ta, dc, anc, ucd, ans, e, vs, ur, taa, vr, sa, q>:13 features
+P1413: <sas, ta, dc, anc, ucd, ans, vs, ur, taa, vr, sa, b, s>:13 features
+P1414: <sas, ta, dc, anc, ucd, ans, vs, ur, taa, vr, mas, sa, f, s>:14 features
+P1415: <sas, ta, dc, anc, ucd, ans, a, e, vs, ur, taa, mas, sa>:13 features
+P1416: <sas, ta, dc, anc, ucd, ans, vs, ur, taa, mas, sa, b, s>:13 features
+P1417: <sas, ta, dc, anc, ucd, ans, vs, ur, taa, mas, sa, f, s>:13 features
+P1418: <sas, ta, dc, anc, ucd, ans, vs, ur, taa, vr, mas, sa, b, s>:14 features
+P1419: <sas, ta, dc, anc, ucd, ans, a, e, vs, ur, taa, vr, mas, sa>:14 features
+P1420: <sas, ta, dc, anc, ucd, ans, vs, vc, ur, taa, vr, mas, sa, b, s>:15 features
+P1421: <sas, ta, dc, anc, ucd, ans, a, e, vs, vc, vr, sa>:12 features
+P1422: <sas, ta, dc, anc, ucd, ans, e, vs, vc, vr, sa, q>:12 features
+P1423: <sas, ta, dc, anc, ucd, ans, vs, vc, vr, sa, b, s>:12 features
+P1424: <sas, ta, dc, anc, ucd, ans, vs, vc, vr, sa, f, s>:12 features
+P1425: <sas, ta, dc, anc, ucd, ans, vs, vc, ur, vr, sa, f, s>:13 features
+P1426: <sas, ta, dc, anc, ucd, ans, a, e, vs, vc, ur>:11 features
+P1427: <sas, ta, dc, anc, ucd, ans, a, e, vs, vc, ur, sa>:12 features
+P1428: <sas, ta, dc, anc, ucd, ans, e, vs, vc, ur, q>:11 features
+P1429: <sas, ta, dc, anc, ucd, ans, e, vs, vc, ur, sa, q>:12 features
+P1430: <sas, ta, dc, anc, ucd, ans, vs, vc, ur, b, s>:11 features
+P1431: <sas, ta, dc, anc, ucd, ans, vs, vc, ur, sa, b, s>:12 features
+P1432: <sas, ta, dc, anc, ucd, ans, vs, vc, ur, f, s>:11 features
+P1433: <sas, ta, dc, anc, ucd, ans, vs, vc, ur, sa, f, s>:12 features
+P1434: <sas, ta, dc, anc, ucd, ans, vs, vc, ur, vr, sa, b, s>:13 features
+P1435: <sas, ta, dc, anc, ucd, ans, a, e, vs, vc, ur, vr, sa>:13 features
+P1436: <sas, ta, dc, anc, ucd, ans, e, vs, vc, ur, vr, sa, q>:13 features
+P1437: <sas, ta, dc, anc, ucd, ans, vs, vc, ur, vr, mas, sa, b, s>:14 features
+P1438: <sas, ta, dc, anc, ucd, ans, a, e, vs, vc, mas, sa>:12 features
+P1439: <sas, ta, dc, anc, ucd, ans, e, vs, vc, mas, sa, q>:12 features
+P1440: <sas, ta, dc, anc, ucd, ans, vs, vc, mas, sa, b, s>:12 features
+P1441: <sas, ta, dc, anc, ucd, ans, vs, vc, mas, sa, f, s>:12 features
+P1442: <sas, ta, dc, anc, ucd, ans, vs, vc, vr, mas, sa, f, s>:13 features
+P1443: <sas, ta, dc, anc, ucd, ans, a, e, vs, vc, vr, mas, sa>:13 features
+P1444: <sas, ta, dc, anc, ucd, ans, e, vs, vc, vr, mas, sa, q>:13 features
+P1445: <sas, ta, dc, anc, ucd, ans, vs, vc, vr, mas, sa, b, s>:13 features
+P1446: <sas, ta, dc, anc, ucd, ans, vs, vc, ur, vr, mas, sa, f, s>:14 features
+P1447: <sas, ta, dc, anc, ucd, ans, a, e, vs, vc, ur, mas, sa>:13 features
+P1448: <sas, ta, dc, anc, ucd, ans, e, vs, vc, ur, mas, sa, q>:13 features
+P1449: <sas, ta, dc, anc, ucd, ans, vs, vc, ur, mas, sa, b, s>:13 features
+P1450: <sas, ta, dc, anc, ucd, ans, vs, vc, ur, mas, sa, f, s>:13 features
+P1451: <sas, ta, dc, anc, ucd, ans, a, e, vs, vc, ur, vr, mas, sa>:14 features
+P1452: <sas, ta, dc, anc, ucd, ans, e, vs, vc, ur, vr, mas, sa, q>:14 features
+P1453: <sas, ta, dc, anc, ucd, ans, e, vs, vc, ur, taa, vr, sa, q>:14 features
+P1454: <sas, ta, dc, anc, ucd, ans, a, e, vs, vc, ur, taa>:12 features
+P1455: <sas, ta, dc, anc, ucd, ans, a, e, vs, vc, ur, taa, sa>:13 features
+P1456: <sas, ta, dc, anc, ucd, ans, e, vs, vc, ur, taa, q>:12 features
+P1457: <sas, ta, dc, anc, ucd, ans, e, vs, vc, ur, taa, sa, q>:13 features
+P1458: <sas, ta, dc, anc, ucd, ans, vs, vc, ur, taa, b, s>:12 features
+P1459: <sas, ta, dc, anc, ucd, ans, vs, vc, ur, taa, sa, b, s>:13 features
+P1460: <sas, ta, dc, anc, ucd, ans, vs, vc, ur, taa, f, s>:12 features
+P1461: <sas, ta, dc, anc, ucd, ans, vs, vc, ur, taa, sa, f, s>:13 features
+P1462: <sas, ta, dc, anc, ucd, ans, vs, vc, ur, taa, vr, sa, f, s>:14 features
+P1463: <sas, ta, dc, anc, ucd, ans, a, e, vs, vc, ur, taa, vr, sa>:14 features
+P1464: <sas, ta, dc, anc, ucd, ans, vs, vc, ur, taa, vr, sa, b, s>:14 features
+P1465: <sas, ta, dc, anc, ucd, ans, vs, vc, ur, taa, vr, mas, sa, f, s>:15 features
+P1466: <sas, ta, dc, anc, ucd, ans, a, e, vs, vc, ur, taa, mas, sa>:14 features
+P1467: <sas, ta, dc, anc, ucd, ans, vs, vc, ur, taa, mas, sa, f, s>:14 features
+P1468: <sas, ta, dc, anc, ucd, ans, vs, vc, ur, taa, mas, sa, b, s>:14 features
+P1469: <sas, ta, dc, anc, ucd, ans, es, a, e, vs, vc, ur, taa, vr, mas, sa>:16 features
+P1470: <sas, ta, ans, es, a, e, vc, vr, sa>:9 features
+P1471: <sas, ta, ans, es, e, vc, vr, sa, q>:9 features
+P1472: <sas, ta, ans, es, vc, vr, sa, b, s>:9 features
+P1473: <sas, ta, ans, es, vc, vr, sa, f, s>:9 features
+P1474: <sas, ta, ans, es, vc, ur, vr, sa, f, s>:10 features
+P1475: <sas, ta, ans, es, a, e, vc, ur>:8 features
+P1476: <sas, ta, ans, es, a, e, vc, ur, sa>:9 features
+P1477: <sas, ta, ans, es, e, vc, ur, q>:8 features
+P1478: <sas, ta, ans, es, e, vc, ur, sa, q>:9 features
+P1479: <sas, ta, ans, es, vc, ur, b, s>:8 features
+P1480: <sas, ta, ans, es, vc, ur, sa, b, s>:9 features
+P1481: <sas, ta, ans, es, vc, ur, f, s>:8 features
+P1482: <sas, ta, ans, es, vc, ur, sa, f, s>:9 features
+P1483: <sas, ta, ans, es, vc, ur, vr, sa, b, s>:10 features
+P1484: <sas, ta, ans, es, a, e, vc, ur, vr, sa>:10 features
+P1485: <sas, ta, ans, es, e, vc, ur, vr, sa, q>:10 features
+P1486: <sas, ta, ans, es, vc, ur, vr, mas, sa, b, s>:11 features
+P1487: <sas, ta, ans, es, a, e, vc, mas, sa>:9 features
+P1488: <sas, ta, ans, es, e, vc, mas, sa, q>:9 features
+P1489: <sas, ta, ans, es, vc, mas, sa, b, s>:9 features
+P1490: <sas, ta, ans, es, vc, mas, sa, f, s>:9 features
+P1491: <sas, ta, ans, es, vc, vr, mas, sa, f, s>:10 features
+P1492: <sas, ta, ans, es, a, e, vc, vr, mas, sa>:10 features
+P1493: <sas, ta, ans, es, e, vc, vr, mas, sa, q>:10 features
+P1494: <sas, ta, ans, es, vc, vr, mas, sa, b, s>:10 features
+P1495: <sas, ta, ans, es, vc, ur, vr, mas, sa, f, s>:11 features
+P1496: <sas, ta, ans, es, a, e, vc, ur, mas, sa>:10 features
+P1497: <sas, ta, ans, es, e, vc, ur, mas, sa, q>:10 features
+P1498: <sas, ta, ans, es, vc, ur, mas, sa, b, s>:10 features
+P1499: <sas, ta, ans, es, vc, ur, mas, sa, f, s>:10 features
+P1500: <sas, ta, ans, es, a, e, vc, ur, vr, mas, sa>:11 features
+P1501: <sas, ta, ans, es, e, vc, ur, vr, mas, sa, q>:11 features
+P1502: <sas, ta, ans, es, e, vc, ur, taa, vr, mas, sa, q>:12 features
+P1503: <sas, ta, ans, es, a, e, vc, ur, taa>:9 features
+P1504: <sas, ta, ans, es, a, e, vc, ur, taa, sa>:10 features
+P1505: <sas, ta, ans, es, e, vc, ur, taa, q>:9 features
+P1506: <sas, ta, ans, es, e, vc, ur, taa, sa, q>:10 features
+P1507: <sas, ta, ans, es, vc, ur, taa, b, s>:9 features
+P1508: <sas, ta, ans, es, vc, ur, taa, sa, b, s>:10 features
+P1509: <sas, ta, ans, es, vc, ur, taa, f, s>:9 features
+P1510: <sas, ta, ans, es, vc, ur, taa, sa, f, s>:10 features
+P1511: <sas, ta, ans, es, vc, ur, taa, vr, sa, f, s>:11 features
+P1512: <sas, ta, ans, es, a, e, vc, ur, taa, vr, sa>:11 features
+P1513: <sas, ta, ans, es, e, vc, ur, taa, vr, sa, q>:11 features
+P1514: <sas, ta, ans, es, vc, ur, taa, vr, sa, b, s>:11 features
+P1515: <sas, ta, ans, es, vc, ur, taa, vr, mas, sa, f, s>:12 features
+P1516: <sas, ta, ans, es, a, e, vc, ur, taa, mas, sa>:11 features
+P1517: <sas, ta, ans, es, e, vc, ur, taa, mas, sa, q>:11 features
+P1518: <sas, ta, ans, es, vc, ur, taa, mas, sa, b, s>:11 features
+P1519: <sas, ta, ans, es, vc, ur, taa, mas, sa, f, s>:11 features
+P1520: <sas, ta, ans, es, vc, ur, taa, vr, mas, sa, b, s>:12 features
+P1521: <sas, ta, ans, es, a, e, vc, ur, taa, vr, mas, sa>:12 features
+P1522: <sas, ta, anc, ans, es, vc, ur, taa, vr, mas, sa, b, s>:13 features
+P1523: <sas, ta, anc, ans, es, a, e, vc, vr, sa>:10 features
+P1524: <sas, ta, anc, ans, es, e, vc, vr, sa, q>:10 features
+P1525: <sas, ta, anc, ans, es, vc, vr, sa, b, s>:10 features
+P1526: <sas, ta, anc, ans, es, vc, vr, sa, f, s>:10 features
+P1527: <sas, ta, anc, ans, es, vc, ur, vr, sa, f, s>:11 features
+P1528: <sas, ta, anc, ans, es, a, e, vc, ur>:9 features
+P1529: <sas, ta, anc, ans, es, a, e, vc, ur, sa>:10 features
+P1530: <sas, ta, anc, ans, es, e, vc, ur, q>:9 features
+P1531: <sas, ta, anc, ans, es, e, vc, ur, sa, q>:10 features
+P1532: <sas, ta, anc, ans, es, vc, ur, b, s>:9 features
+P1533: <sas, ta, anc, ans, es, vc, ur, sa, b, s>:10 features
+P1534: <sas, ta, anc, ans, es, vc, ur, f, s>:9 features
+P1535: <sas, ta, anc, ans, es, vc, ur, sa, f, s>:10 features
+P1536: <sas, ta, anc, ans, es, vc, ur, vr, sa, b, s>:11 features
+P1537: <sas, ta, anc, ans, es, a, e, vc, ur, vr, sa>:11 features
+P1538: <sas, ta, anc, ans, es, e, vc, ur, vr, sa, q>:11 features
+P1539: <sas, ta, anc, ans, es, vc, ur, vr, mas, sa, b, s>:12 features
+P1540: <sas, ta, anc, ans, es, a, e, vc, mas, sa>:10 features
+P1541: <sas, ta, anc, ans, es, e, vc, mas, sa, q>:10 features
+P1542: <sas, ta, anc, ans, es, vc, mas, sa, b, s>:10 features
+P1543: <sas, ta, anc, ans, es, vc, mas, sa, f, s>:10 features
+P1544: <sas, ta, anc, ans, es, vc, vr, mas, sa, f, s>:11 features
+P1545: <sas, ta, anc, ans, es, a, e, vc, vr, mas, sa>:11 features
+P1546: <sas, ta, anc, ans, es, e, vc, vr, mas, sa, q>:11 features
+P1547: <sas, ta, anc, ans, es, vc, vr, mas, sa, b, s>:11 features
+P1548: <sas, ta, anc, ans, es, vc, ur, vr, mas, sa, f, s>:12 features
+P1549: <sas, ta, anc, ans, es, a, e, vc, ur, mas, sa>:11 features
+P1550: <sas, ta, anc, ans, es, e, vc, ur, mas, sa, q>:11 features
+P1551: <sas, ta, anc, ans, es, vc, ur, mas, sa, b, s>:11 features
+P1552: <sas, ta, anc, ans, es, vc, ur, mas, sa, f, s>:11 features
+P1553: <sas, ta, anc, ans, es, a, e, vc, ur, vr, mas, sa>:12 features
+P1554: <sas, ta, anc, ans, es, e, vc, ur, vr, mas, sa, q>:12 features
+P1555: <sas, ta, anc, ans, es, e, vc, ur, taa, vr, mas, sa, q>:13 features
+P1556: <sas, ta, anc, ans, es, a, e, vc, ur, taa>:10 features
+P1557: <sas, ta, anc, ans, es, a, e, vc, ur, taa, sa>:11 features
+P1558: <sas, ta, anc, ans, es, e, vc, ur, taa, q>:10 features
+P1559: <sas, ta, anc, ans, es, e, vc, ur, taa, sa, q>:11 features
+P1560: <sas, ta, anc, ans, es, vc, ur, taa, b, s>:10 features
+P1561: <sas, ta, anc, ans, es, vc, ur, taa, sa, b, s>:11 features
+P1562: <sas, ta, anc, ans, es, vc, ur, taa, f, s>:10 features
+P1563: <sas, ta, anc, ans, es, vc, ur, taa, sa, f, s>:11 features
+P1564: <sas, ta, anc, ans, es, vc, ur, taa, vr, sa, f, s>:12 features
+P1565: <sas, ta, anc, ans, es, a, e, vc, ur, taa, vr, sa>:12 features
+P1566: <sas, ta, anc, ans, es, e, vc, ur, taa, vr, sa, q>:12 features
+P1567: <sas, ta, anc, ans, es, vc, ur, taa, vr, sa, b, s>:12 features
+P1568: <sas, ta, anc, ans, es, vc, ur, taa, vr, mas, sa, f, s>:13 features
+P1569: <sas, ta, anc, ans, es, a, e, vc, ur, taa, mas, sa>:12 features
+P1570: <sas, ta, anc, ans, es, e, vc, ur, taa, mas, sa, q>:12 features
+P1571: <sas, ta, anc, ans, es, vc, ur, taa, mas, sa, b, s>:12 features
+P1572: <sas, ta, anc, ans, es, vc, ur, taa, mas, sa, f, s>:12 features
+P1573: <sas, ta, anc, ans, es, a, e, vc, ur, taa, vr, mas, sa>:13 features
+P1574: <sas, ta, anc, ucd, ans, es, e, vc, ur, taa, vr, mas, sa, q>:14 features
+P1575: <sas, ta, anc, ucd, ans, es, a, e, vc, vr, sa>:11 features
+P1576: <sas, ta, anc, ucd, ans, es, e, vc, vr, sa, q>:11 features
+P1577: <sas, ta, anc, ucd, ans, es, vc, vr, sa, b, s>:11 features
+P1578: <sas, ta, anc, ucd, ans, es, vc, vr, sa, f, s>:11 features
+P1579: <sas, ta, anc, ucd, ans, es, vc, ur, vr, sa, f, s>:12 features
+P1580: <sas, ta, anc, ucd, ans, es, a, e, vc, ur>:10 features
+P1581: <sas, ta, anc, ucd, ans, es, a, e, vc, ur, sa>:11 features
+P1582: <sas, ta, anc, ucd, ans, es, e, vc, ur, q>:10 features
+P1583: <sas, ta, anc, ucd, ans, es, e, vc, ur, sa, q>:11 features
+P1584: <sas, ta, anc, ucd, ans, es, vc, ur, b, s>:10 features
+P1585: <sas, ta, anc, ucd, ans, es, vc, ur, sa, b, s>:11 features
+P1586: <sas, ta, anc, ucd, ans, es, vc, ur, f, s>:10 features
+P1587: <sas, ta, anc, ucd, ans, es, vc, ur, sa, f, s>:11 features
+P1588: <sas, ta, anc, ucd, ans, es, vc, ur, vr, sa, b, s>:12 features
+P1589: <sas, ta, anc, ucd, ans, es, a, e, vc, ur, vr, sa>:12 features
+P1590: <sas, ta, anc, ucd, ans, es, e, vc, ur, vr, sa, q>:12 features
+P1591: <sas, ta, anc, ucd, ans, es, vc, ur, vr, mas, sa, b, s>:13 features
+P1592: <sas, ta, anc, ucd, ans, es, a, e, vc, mas, sa>:11 features
+P1593: <sas, ta, anc, ucd, ans, es, e, vc, mas, sa, q>:11 features
+P1594: <sas, ta, anc, ucd, ans, es, vc, mas, sa, b, s>:11 features
+P1595: <sas, ta, anc, ucd, ans, es, vc, mas, sa, f, s>:11 features
+P1596: <sas, ta, anc, ucd, ans, es, vc, vr, mas, sa, f, s>:12 features
+P1597: <sas, ta, anc, ucd, ans, es, a, e, vc, vr, mas, sa>:12 features
+P1598: <sas, ta, anc, ucd, ans, es, e, vc, vr, mas, sa, q>:12 features
+P1599: <sas, ta, anc, ucd, ans, es, vc, vr, mas, sa, b, s>:12 features
+P1600: <sas, ta, anc, ucd, ans, es, vc, ur, vr, mas, sa, f, s>:13 features
+P1601: <sas, ta, anc, ucd, ans, es, a, e, vc, ur, mas, sa>:12 features
+P1602: <sas, ta, anc, ucd, ans, es, e, vc, ur, mas, sa, q>:12 features
+P1603: <sas, ta, anc, ucd, ans, es, vc, ur, mas, sa, b, s>:12 features
+P1604: <sas, ta, anc, ucd, ans, es, vc, ur, mas, sa, f, s>:12 features
+P1605: <sas, ta, anc, ucd, ans, es, a, e, vc, ur, vr, mas, sa>:13 features
+P1606: <sas, ta, anc, ucd, ans, es, e, vc, ur, vr, mas, sa, q>:13 features
+P1607: <sas, ta, anc, ucd, ans, es, e, vc, ur, taa, mas, sa, q>:13 features
+P1608: <sas, ta, anc, ucd, ans, es, a, e, vc, ur, taa>:11 features
+P1609: <sas, ta, anc, ucd, ans, es, a, e, vc, ur, taa, sa>:12 features
+P1610: <sas, ta, anc, ucd, ans, es, e, vc, ur, taa, q>:11 features
+P1611: <sas, ta, anc, ucd, ans, es, e, vc, ur, taa, sa, q>:12 features
+P1612: <sas, ta, anc, ucd, ans, es, vc, ur, taa, b, s>:11 features
+P1613: <sas, ta, anc, ucd, ans, es, vc, ur, taa, sa, b, s>:12 features
+P1614: <sas, ta, anc, ucd, ans, es, vc, ur, taa, f, s>:11 features
+P1615: <sas, ta, anc, ucd, ans, es, vc, ur, taa, sa, f, s>:12 features
+P1616: <sas, ta, anc, ucd, ans, es, vc, ur, taa, vr, sa, f, s>:13 features
+P1617: <sas, ta, anc, ucd, ans, es, a, e, vc, ur, taa, vr, sa>:13 features
+P1618: <sas, ta, anc, ucd, ans, es, e, vc, ur, taa, vr, sa, q>:13 features
+P1619: <sas, ta, anc, ucd, ans, es, vc, ur, taa, vr, sa, b, s>:13 features
+P1620: <sas, ta, anc, ucd, ans, es, vc, ur, taa, vr, mas, sa, f, s>:14 features
+P1621: <sas, ta, anc, ucd, ans, es, a, e, vc, ur, taa, mas, sa>:13 features
+P1622: <sas, ta, anc, ucd, ans, es, vc, ur, taa, mas, sa, b, s>:13 features
+P1623: <sas, ta, anc, ucd, ans, es, vc, ur, taa, mas, sa, f, s>:13 features
+P1624: <sas, ta, anc, ucd, ans, es, vc, ur, taa, vr, mas, sa, b, s>:14 features
+P1625: <sas, ta, anc, ucd, ans, es, a, e, vc, ur, taa, vr, mas, sa>:14 features
+P1626: <sas, ta, dc, anc, ucd, ans, es, vc, ur, taa, vr, mas, sa, b, s>:15 features
+P1627: <sas, ta, dc, ans, es, a, e, vc, vr, sa>:10 features
+P1628: <sas, ta, dc, ans, es, e, vc, vr, sa, q>:10 features
+P1629: <sas, ta, dc, ans, es, vc, vr, sa, b, s>:10 features
+P1630: <sas, ta, dc, ans, es, vc, vr, sa, f, s>:10 features
+P1631: <sas, ta, dc, ans, es, vc, ur, vr, sa, f, s>:11 features
+P1632: <sas, ta, dc, ans, es, a, e, vc, ur>:9 features
+P1633: <sas, ta, dc, ans, es, a, e, vc, ur, sa>:10 features
+P1634: <sas, ta, dc, ans, es, e, vc, ur, q>:9 features
+P1635: <sas, ta, dc, ans, es, e, vc, ur, sa, q>:10 features
+P1636: <sas, ta, dc, ans, es, vc, ur, b, s>:9 features
+P1637: <sas, ta, dc, ans, es, vc, ur, sa, b, s>:10 features
+P1638: <sas, ta, dc, ans, es, vc, ur, f, s>:9 features
+P1639: <sas, ta, dc, ans, es, vc, ur, sa, f, s>:10 features
+P1640: <sas, ta, dc, ans, es, vc, ur, vr, sa, b, s>:11 features
+P1641: <sas, ta, dc, ans, es, a, e, vc, ur, vr, sa>:11 features
+P1642: <sas, ta, dc, ans, es, e, vc, ur, vr, sa, q>:11 features
+P1643: <sas, ta, dc, ans, es, vc, ur, vr, mas, sa, b, s>:12 features
+P1644: <sas, ta, dc, ans, es, a, e, vc, mas, sa>:10 features
+P1645: <sas, ta, dc, ans, es, e, vc, mas, sa, q>:10 features
+P1646: <sas, ta, dc, ans, es, vc, mas, sa, b, s>:10 features
+P1647: <sas, ta, dc, ans, es, vc, mas, sa, f, s>:10 features
+P1648: <sas, ta, dc, ans, es, vc, vr, mas, sa, f, s>:11 features
+P1649: <sas, ta, dc, ans, es, a, e, vc, vr, mas, sa>:11 features
+P1650: <sas, ta, dc, ans, es, e, vc, vr, mas, sa, q>:11 features
+P1651: <sas, ta, dc, ans, es, vc, vr, mas, sa, b, s>:11 features
+P1652: <sas, ta, dc, ans, es, vc, ur, vr, mas, sa, f, s>:12 features
+P1653: <sas, ta, dc, ans, es, a, e, vc, ur, mas, sa>:11 features
+P1654: <sas, ta, dc, ans, es, e, vc, ur, mas, sa, q>:11 features
+P1655: <sas, ta, dc, ans, es, vc, ur, mas, sa, b, s>:11 features
+P1656: <sas, ta, dc, ans, es, vc, ur, mas, sa, f, s>:11 features
+P1657: <sas, ta, dc, ans, es, a, e, vc, ur, vr, mas, sa>:12 features
+P1658: <sas, ta, dc, ans, es, e, vc, ur, vr, mas, sa, q>:12 features
+P1659: <sas, ta, dc, ans, es, e, vc, ur, taa, vr, mas, sa, q>:13 features
+P1660: <sas, ta, dc, ans, es, a, e, vc, ur, taa>:10 features
+P1661: <sas, ta, dc, ans, es, a, e, vc, ur, taa, sa>:11 features
+P1662: <sas, ta, dc, ans, es, e, vc, ur, taa, q>:10 features
+P1663: <sas, ta, dc, ans, es, e, vc, ur, taa, sa, q>:11 features
+P1664: <sas, ta, dc, ans, es, vc, ur, taa, b, s>:10 features
+P1665: <sas, ta, dc, ans, es, vc, ur, taa, sa, b, s>:11 features
+P1666: <sas, ta, dc, ans, es, vc, ur, taa, f, s>:10 features
+P1667: <sas, ta, dc, ans, es, vc, ur, taa, sa, f, s>:11 features
+P1668: <sas, ta, dc, ans, es, vc, ur, taa, vr, sa, f, s>:12 features
+P1669: <sas, ta, dc, ans, es, a, e, vc, ur, taa, vr, sa>:12 features
+P1670: <sas, ta, dc, ans, es, e, vc, ur, taa, vr, sa, q>:12 features
+P1671: <sas, ta, dc, ans, es, vc, ur, taa, vr, sa, b, s>:12 features
+P1672: <sas, ta, dc, ans, es, vc, ur, taa, vr, mas, sa, f, s>:13 features
+P1673: <sas, ta, dc, ans, es, a, e, vc, ur, taa, mas, sa>:12 features
+P1674: <sas, ta, dc, ans, es, e, vc, ur, taa, mas, sa, q>:12 features
+P1675: <sas, ta, dc, ans, es, vc, ur, taa, mas, sa, b, s>:12 features
+P1676: <sas, ta, dc, ans, es, vc, ur, taa, mas, sa, f, s>:12 features
+P1677: <sas, ta, dc, ans, es, vc, ur, taa, vr, mas, sa, b, s>:13 features
+P1678: <sas, ta, dc, ans, es, a, e, vc, ur, taa, vr, mas, sa>:13 features
+P1679: <sas, ta, dc, anc, ans, es, vc, ur, taa, vr, mas, sa, b, s>:14 features
+P1680: <sas, ta, dc, anc, ans, es, a, e, vc, vr, sa>:11 features
+P1681: <sas, ta, dc, anc, ans, es, e, vc, vr, sa, q>:11 features
+P1682: <sas, ta, dc, anc, ans, es, vc, vr, sa, b, s>:11 features
+P1683: <sas, ta, dc, anc, ans, es, vc, vr, sa, f, s>:11 features
+P1684: <sas, ta, dc, anc, ans, es, vc, ur, vr, sa, f, s>:12 features
+P1685: <sas, ta, dc, anc, ans, es, a, e, vc, ur>:10 features
+P1686: <sas, ta, dc, anc, ans, es, a, e, vc, ur, sa>:11 features
+P1687: <sas, ta, dc, anc, ans, es, e, vc, ur, q>:10 features
+P1688: <sas, ta, dc, anc, ans, es, e, vc, ur, sa, q>:11 features
+P1689: <sas, ta, dc, anc, ans, es, vc, ur, b, s>:10 features
+P1690: <sas, ta, dc, anc, ans, es, vc, ur, sa, b, s>:11 features
+P1691: <sas, ta, dc, anc, ans, es, vc, ur, f, s>:10 features
+P1692: <sas, ta, dc, anc, ans, es, vc, ur, sa, f, s>:11 features
+P1693: <sas, ta, dc, anc, ans, es, vc, ur, vr, sa, b, s>:12 features
+P1694: <sas, ta, dc, anc, ans, es, a, e, vc, ur, vr, sa>:12 features
+P1695: <sas, ta, dc, anc, ans, es, e, vc, ur, vr, sa, q>:12 features
+P1696: <sas, ta, dc, anc, ans, es, vc, ur, vr, mas, sa, b, s>:13 features
+P1697: <sas, ta, dc, anc, ans, es, a, e, vc, mas, sa>:11 features
+P1698: <sas, ta, dc, anc, ans, es, e, vc, mas, sa, q>:11 features
+P1699: <sas, ta, dc, anc, ans, es, vc, mas, sa, b, s>:11 features
+P1700: <sas, ta, dc, anc, ans, es, vc, mas, sa, f, s>:11 features
+P1701: <sas, ta, dc, anc, ans, es, vc, vr, mas, sa, f, s>:12 features
+P1702: <sas, ta, dc, anc, ans, es, a, e, vc, vr, mas, sa>:12 features
+P1703: <sas, ta, dc, anc, ans, es, e, vc, vr, mas, sa, q>:12 features
+P1704: <sas, ta, dc, anc, ans, es, vc, vr, mas, sa, b, s>:12 features
+P1705: <sas, ta, dc, anc, ans, es, vc, ur, vr, mas, sa, f, s>:13 features
+P1706: <sas, ta, dc, anc, ans, es, a, e, vc, ur, mas, sa>:12 features
+P1707: <sas, ta, dc, anc, ans, es, e, vc, ur, mas, sa, q>:12 features
+P1708: <sas, ta, dc, anc, ans, es, vc, ur, mas, sa, b, s>:12 features
+P1709: <sas, ta, dc, anc, ans, es, vc, ur, mas, sa, f, s>:12 features
+P1710: <sas, ta, dc, anc, ans, es, a, e, vc, ur, vr, mas, sa>:13 features
+P1711: <sas, ta, dc, anc, ans, es, e, vc, ur, vr, mas, sa, q>:13 features
+P1712: <sas, ta, dc, anc, ans, es, e, vc, ur, taa, vr, mas, sa, q>:14 features
+P1713: <sas, ta, dc, anc, ans, es, a, e, vc, ur, taa>:11 features
+P1714: <sas, ta, dc, anc, ans, es, a, e, vc, ur, taa, sa>:12 features
+P1715: <sas, ta, dc, anc, ans, es, e, vc, ur, taa, q>:11 features
+P1716: <sas, ta, dc, anc, ans, es, e, vc, ur, taa, sa, q>:12 features
+P1717: <sas, ta, dc, anc, ans, es, vc, ur, taa, b, s>:11 features
+P1718: <sas, ta, dc, anc, ans, es, vc, ur, taa, sa, b, s>:12 features
+P1719: <sas, ta, dc, anc, ans, es, vc, ur, taa, f, s>:11 features
+P1720: <sas, ta, dc, anc, ans, es, vc, ur, taa, sa, f, s>:12 features
+P1721: <sas, ta, dc, anc, ans, es, vc, ur, taa, vr, sa, f, s>:13 features
+P1722: <sas, ta, dc, anc, ans, es, a, e, vc, ur, taa, vr, sa>:13 features
+P1723: <sas, ta, dc, anc, ans, es, e, vc, ur, taa, vr, sa, q>:13 features
+P1724: <sas, ta, dc, anc, ans, es, vc, ur, taa, vr, sa, b, s>:13 features
+P1725: <sas, ta, dc, anc, ans, es, vc, ur, taa, vr, mas, sa, f, s>:14 features
+P1726: <sas, ta, dc, anc, ans, es, a, e, vc, ur, taa, mas, sa>:13 features
+P1727: <sas, ta, dc, anc, ans, es, e, vc, ur, taa, mas, sa, q>:13 features
+P1728: <sas, ta, dc, anc, ans, es, vc, ur, taa, mas, sa, b, s>:13 features
+P1729: <sas, ta, dc, anc, ans, es, vc, ur, taa, mas, sa, f, s>:13 features
+P1730: <sas, ta, dc, anc, ans, es, a, e, vc, ur, taa, vr, mas, sa>:14 features
+P1731: <sas, ta, dc, anc, ucd, ans, es, e, vc, ur, taa, vr, mas, sa, q>:15 features
+P1732: <sas, ta, dc, anc, ucd, ans, es, a, e, vc, vr, sa>:12 features
+P1733: <sas, ta, dc, anc, ucd, ans, es, e, vc, vr, sa, q>:12 features
+P1734: <sas, ta, dc, anc, ucd, ans, es, vc, vr, sa, b, s>:12 features
+P1735: <sas, ta, dc, anc, ucd, ans, es, vc, vr, sa, f, s>:12 features
+P1736: <sas, ta, dc, anc, ucd, ans, es, vc, ur, vr, sa, f, s>:13 features
+P1737: <sas, ta, dc, anc, ucd, ans, es, a, e, vc, ur>:11 features
+P1738: <sas, ta, dc, anc, ucd, ans, es, a, e, vc, ur, sa>:12 features
+P1739: <sas, ta, dc, anc, ucd, ans, es, e, vc, ur, q>:11 features
+P1740: <sas, ta, dc, anc, ucd, ans, es, e, vc, ur, sa, q>:12 features
+P1741: <sas, ta, dc, anc, ucd, ans, es, vc, ur, b, s>:11 features
+P1742: <sas, ta, dc, anc, ucd, ans, es, vc, ur, sa, b, s>:12 features
+P1743: <sas, ta, dc, anc, ucd, ans, es, vc, ur, f, s>:11 features
+P1744: <sas, ta, dc, anc, ucd, ans, es, vc, ur, sa, f, s>:12 features
+P1745: <sas, ta, dc, anc, ucd, ans, es, vc, ur, vr, sa, b, s>:13 features
+P1746: <sas, ta, dc, anc, ucd, ans, es, a, e, vc, ur, vr, sa>:13 features
+P1747: <sas, ta, dc, anc, ucd, ans, es, e, vc, ur, vr, sa, q>:13 features
+P1748: <sas, ta, dc, anc, ucd, ans, es, vc, ur, vr, mas, sa, b, s>:14 features
+P1749: <sas, ta, dc, anc, ucd, ans, es, a, e, vc, mas, sa>:12 features
+P1750: <sas, ta, dc, anc, ucd, ans, es, e, vc, mas, sa, q>:12 features
+P1751: <sas, ta, dc, anc, ucd, ans, es, vc, mas, sa, b, s>:12 features
+P1752: <sas, ta, dc, anc, ucd, ans, es, vc, mas, sa, f, s>:12 features
+P1753: <sas, ta, dc, anc, ucd, ans, es, vc, vr, mas, sa, f, s>:13 features
+P1754: <sas, ta, dc, anc, ucd, ans, es, a, e, vc, vr, mas, sa>:13 features
+P1755: <sas, ta, dc, anc, ucd, ans, es, e, vc, vr, mas, sa, q>:13 features
+P1756: <sas, ta, dc, anc, ucd, ans, es, vc, vr, mas, sa, b, s>:13 features
+P1757: <sas, ta, dc, anc, ucd, ans, es, vc, ur, vr, mas, sa, f, s>:14 features
+P1758: <sas, ta, dc, anc, ucd, ans, es, a, e, vc, ur, mas, sa>:13 features
+P1759: <sas, ta, dc, anc, ucd, ans, es, e, vc, ur, mas, sa, q>:13 features
+P1760: <sas, ta, dc, anc, ucd, ans, es, vc, ur, mas, sa, b, s>:13 features
+P1761: <sas, ta, dc, anc, ucd, ans, es, vc, ur, mas, sa, f, s>:13 features
+P1762: <sas, ta, dc, anc, ucd, ans, es, a, e, vc, ur, vr, mas, sa>:14 features
+P1763: <sas, ta, dc, anc, ucd, ans, es, e, vc, ur, vr, mas, sa, q>:14 features
+P1764: <sas, ta, dc, anc, ucd, ans, es, e, vc, ur, taa, mas, sa, q>:14 features
+P1765: <sas, ta, dc, anc, ucd, ans, es, a, e, vc, ur, taa>:12 features
+P1766: <sas, ta, dc, anc, ucd, ans, es, a, e, vc, ur, taa, sa>:13 features
+P1767: <sas, ta, dc, anc, ucd, ans, es, e, vc, ur, taa, q>:12 features
+P1768: <sas, ta, dc, anc, ucd, ans, es, e, vc, ur, taa, sa, q>:13 features
+P1769: <sas, ta, dc, anc, ucd, ans, es, vc, ur, taa, b, s>:12 features
+P1770: <sas, ta, dc, anc, ucd, ans, es, vc, ur, taa, sa, b, s>:13 features
+P1771: <sas, ta, dc, anc, ucd, ans, es, vc, ur, taa, f, s>:12 features
+P1772: <sas, ta, dc, anc, ucd, ans, es, vc, ur, taa, sa, f, s>:13 features
+P1773: <sas, ta, dc, anc, ucd, ans, es, vc, ur, taa, vr, sa, f, s>:14 features
+P1774: <sas, ta, dc, anc, ucd, ans, es, a, e, vc, ur, taa, vr, sa>:14 features
+P1775: <sas, ta, dc, anc, ucd, ans, es, e, vc, ur, taa, vr, sa, q>:14 features
+P1776: <sas, ta, dc, anc, ucd, ans, es, vc, ur, taa, vr, sa, b, s>:14 features
+P1777: <sas, ta, dc, anc, ucd, ans, es, vc, ur, taa, vr, mas, sa, f, s>:15 features
+P1778: <sas, ta, dc, anc, ucd, ans, es, a, e, vc, ur, taa, mas, sa>:14 features
+P1779: <sas, ta, dc, anc, ucd, ans, es, vc, ur, taa, mas, sa, b, s>:14 features
+P1780: <sas, ta, dc, anc, ucd, ans, es, vc, ur, taa, mas, sa, f, s>:14 features
+P1781: <sas, ta, dc, anc, ucd, ans, es, a, e, vc, ur, taa, vr, mas, sa>:15 features
+P1782: <sas, ta, dc, anc, ucd, ans, es, e, vs, vc, ur, taa, vr, mas, sa, q>:16 features
+P1783: <sas, ta, ans, es, a, e, vs, vc, vr, sa>:10 features
+P1784: <sas, ta, ans, es, e, vs, vc, vr, sa, q>:10 features
+P1785: <sas, ta, ans, es, vs, vc, vr, sa, b, s>:10 features
+P1786: <sas, ta, ans, es, vs, vc, vr, sa, f, s>:10 features
+P1787: <sas, ta, ans, es, vs, vc, ur, vr, sa, f, s>:11 features
+P1788: <sas, ta, ans, es, a, e, vs, vc, ur>:9 features
+P1789: <sas, ta, ans, es, a, e, vs, vc, ur, sa>:10 features
+P1790: <sas, ta, ans, es, e, vs, vc, ur, q>:9 features
+P1791: <sas, ta, ans, es, e, vs, vc, ur, sa, q>:10 features
+P1792: <sas, ta, ans, es, vs, vc, ur, b, s>:9 features
+P1793: <sas, ta, ans, es, vs, vc, ur, sa, b, s>:10 features
+P1794: <sas, ta, ans, es, vs, vc, ur, f, s>:9 features
+P1795: <sas, ta, ans, es, vs, vc, ur, sa, f, s>:10 features
+P1796: <sas, ta, ans, es, vs, vc, ur, vr, sa, b, s>:11 features
+P1797: <sas, ta, ans, es, a, e, vs, vc, ur, vr, sa>:11 features
+P1798: <sas, ta, ans, es, e, vs, vc, ur, vr, sa, q>:11 features
+P1799: <sas, ta, ans, es, vs, vc, ur, vr, mas, sa, b, s>:12 features
+P1800: <sas, ta, ans, es, a, e, vs, vc, mas, sa>:10 features
+P1801: <sas, ta, ans, es, e, vs, vc, mas, sa, q>:10 features
+P1802: <sas, ta, ans, es, vs, vc, mas, sa, b, s>:10 features
+P1803: <sas, ta, ans, es, vs, vc, mas, sa, f, s>:10 features
+P1804: <sas, ta, ans, es, vs, vc, vr, mas, sa, f, s>:11 features
+P1805: <sas, ta, ans, es, a, e, vs, vc, vr, mas, sa>:11 features
+P1806: <sas, ta, ans, es, e, vs, vc, vr, mas, sa, q>:11 features
+P1807: <sas, ta, ans, es, vs, vc, vr, mas, sa, b, s>:11 features
+P1808: <sas, ta, ans, es, vs, vc, ur, vr, mas, sa, f, s>:12 features
+P1809: <sas, ta, ans, es, a, e, vs, vc, ur, mas, sa>:11 features
+P1810: <sas, ta, ans, es, e, vs, vc, ur, mas, sa, q>:11 features
+P1811: <sas, ta, ans, es, vs, vc, ur, mas, sa, b, s>:11 features
+P1812: <sas, ta, ans, es, vs, vc, ur, mas, sa, f, s>:11 features
+P1813: <sas, ta, ans, es, a, e, vs, vc, ur, vr, mas, sa>:12 features
+P1814: <sas, ta, ans, es, e, vs, vc, ur, vr, mas, sa, q>:12 features
+P1815: <sas, ta, ans, es, e, vs, vc, ur, taa, vr, mas, sa, q>:13 features
+P1816: <sas, ta, ans, es, a, e, vs, vc, ur, taa>:10 features
+P1817: <sas, ta, ans, es, a, e, vs, vc, ur, taa, sa>:11 features
+P1818: <sas, ta, ans, es, e, vs, vc, ur, taa, q>:10 features
+P1819: <sas, ta, ans, es, e, vs, vc, ur, taa, sa, q>:11 features
+P1820: <sas, ta, ans, es, vs, vc, ur, taa, b, s>:10 features
+P1821: <sas, ta, ans, es, vs, vc, ur, taa, sa, b, s>:11 features
+P1822: <sas, ta, ans, es, vs, vc, ur, taa, f, s>:10 features
+P1823: <sas, ta, ans, es, vs, vc, ur, taa, sa, f, s>:11 features
+P1824: <sas, ta, ans, es, vs, vc, ur, taa, vr, sa, f, s>:12 features
+P1825: <sas, ta, ans, es, a, e, vs, vc, ur, taa, vr, sa>:12 features
+P1826: <sas, ta, ans, es, e, vs, vc, ur, taa, vr, sa, q>:12 features
+P1827: <sas, ta, ans, es, vs, vc, ur, taa, vr, sa, b, s>:12 features
+P1828: <sas, ta, ans, es, vs, vc, ur, taa, vr, mas, sa, f, s>:13 features
+P1829: <sas, ta, ans, es, a, e, vs, vc, ur, taa, mas, sa>:12 features
+P1830: <sas, ta, ans, es, e, vs, vc, ur, taa, mas, sa, q>:12 features
+P1831: <sas, ta, ans, es, vs, vc, ur, taa, mas, sa, b, s>:12 features
+P1832: <sas, ta, ans, es, vs, vc, ur, taa, mas, sa, f, s>:12 features
+P1833: <sas, ta, ans, es, vs, vc, ur, taa, vr, mas, sa, b, s>:13 features
+P1834: <sas, ta, ans, es, a, e, vs, vc, ur, taa, vr, mas, sa>:13 features
+P1835: <sas, ta, anc, ans, es, vs, vc, ur, taa, vr, mas, sa, b, s>:14 features
+P1836: <sas, ta, anc, ans, es, a, e, vs, vr, sa>:10 features
+P1837: <sas, ta, anc, ans, es, e, vs, vr, sa, q>:10 features
+P1838: <sas, ta, anc, ans, es, vs, vr, sa, b, s>:10 features
+P1839: <sas, ta, anc, ans, es, vs, vr, sa, f, s>:10 features
+P1840: <sas, ta, anc, ans, es, vs, ur, vr, sa, f, s>:11 features
+P1841: <sas, ta, anc, ans, es, a, e, vs, ur>:9 features
+P1842: <sas, ta, anc, ans, es, a, e, vs, ur, sa>:10 features
+P1843: <sas, ta, anc, ans, es, e, vs, ur, q>:9 features
+P1844: <sas, ta, anc, ans, es, e, vs, ur, sa, q>:10 features
+P1845: <sas, ta, anc, ans, es, vs, ur, b, s>:9 features
+P1846: <sas, ta, anc, ans, es, vs, ur, sa, b, s>:10 features
+P1847: <sas, ta, anc, ans, es, vs, ur, f, s>:9 features
+P1848: <sas, ta, anc, ans, es, vs, ur, sa, f, s>:10 features
+P1849: <sas, ta, anc, ans, es, vs, ur, vr, sa, b, s>:11 features
+P1850: <sas, ta, anc, ans, es, a, e, vs, ur, vr, sa>:11 features
+P1851: <sas, ta, anc, ans, es, e, vs, ur, vr, sa, q>:11 features
+P1852: <sas, ta, anc, ans, es, vs, ur, vr, mas, sa, b, s>:12 features
+P1853: <sas, ta, anc, ans, es, a, e, vs, mas, sa>:10 features
+P1854: <sas, ta, anc, ans, es, e, vs, mas, sa, q>:10 features
+P1855: <sas, ta, anc, ans, es, vs, mas, sa, b, s>:10 features
+P1856: <sas, ta, anc, ans, es, vs, mas, sa, f, s>:10 features
+P1857: <sas, ta, anc, ans, es, vs, vr, mas, sa, f, s>:11 features
+P1858: <sas, ta, anc, ans, es, a, e, vs, vr, mas, sa>:11 features
+P1859: <sas, ta, anc, ans, es, e, vs, vr, mas, sa, q>:11 features
+P1860: <sas, ta, anc, ans, es, vs, vr, mas, sa, b, s>:11 features
+P1861: <sas, ta, anc, ans, es, vs, ur, vr, mas, sa, f, s>:12 features
+P1862: <sas, ta, anc, ans, es, a, e, vs, ur, mas, sa>:11 features
+P1863: <sas, ta, anc, ans, es, e, vs, ur, mas, sa, q>:11 features
+P1864: <sas, ta, anc, ans, es, vs, ur, mas, sa, b, s>:11 features
+P1865: <sas, ta, anc, ans, es, vs, ur, mas, sa, f, s>:11 features
+P1866: <sas, ta, anc, ans, es, a, e, vs, ur, vr, mas, sa>:12 features
+P1867: <sas, ta, anc, ans, es, e, vs, ur, vr, mas, sa, q>:12 features
+P1868: <sas, ta, anc, ans, es, e, vs, ur, taa, vr, mas, sa, q>:13 features
+P1869: <sas, ta, anc, ans, es, a, e, vs, ur, taa>:10 features
+P1870: <sas, ta, anc, ans, es, a, e, vs, ur, taa, sa>:11 features
+P1871: <sas, ta, anc, ans, es, e, vs, ur, taa, q>:10 features
+P1872: <sas, ta, anc, ans, es, e, vs, ur, taa, sa, q>:11 features
+P1873: <sas, ta, anc, ans, es, vs, ur, taa, b, s>:10 features
+P1874: <sas, ta, anc, ans, es, vs, ur, taa, sa, b, s>:11 features
+P1875: <sas, ta, anc, ans, es, vs, ur, taa, f, s>:10 features
+P1876: <sas, ta, anc, ans, es, vs, ur, taa, sa, f, s>:11 features
+P1877: <sas, ta, anc, ans, es, vs, ur, taa, vr, sa, f, s>:12 features
+P1878: <sas, ta, anc, ans, es, a, e, vs, ur, taa, vr, sa>:12 features
+P1879: <sas, ta, anc, ans, es, e, vs, ur, taa, vr, sa, q>:12 features
+P1880: <sas, ta, anc, ans, es, vs, ur, taa, vr, sa, b, s>:12 features
+P1881: <sas, ta, anc, ans, es, vs, ur, taa, vr, mas, sa, f, s>:13 features
+P1882: <sas, ta, anc, ans, es, a, e, vs, ur, taa, mas, sa>:12 features
+P1883: <sas, ta, anc, ans, es, e, vs, ur, taa, mas, sa, q>:12 features
+P1884: <sas, ta, anc, ans, es, vs, ur, taa, mas, sa, b, s>:12 features
+P1885: <sas, ta, anc, ans, es, vs, ur, taa, mas, sa, f, s>:12 features
+P1886: <sas, ta, anc, ans, es, vs, ur, taa, vr, mas, sa, b, s>:13 features
+P1887: <sas, ta, anc, ans, es, a, e, vs, ur, taa, vr, mas, sa>:13 features
+P1888: <sas, ta, anc, ans, es, vs, vc, ur, taa, mas, sa, b, s>:13 features
+P1889: <sas, ta, anc, ans, es, a, e, vs, vc, vr, sa>:11 features
+P1890: <sas, ta, anc, ans, es, e, vs, vc, vr, sa, q>:11 features
+P1891: <sas, ta, anc, ans, es, vs, vc, vr, sa, b, s>:11 features
+P1892: <sas, ta, anc, ans, es, vs, vc, vr, sa, f, s>:11 features
+P1893: <sas, ta, anc, ans, es, vs, vc, ur, vr, sa, f, s>:12 features
+P1894: <sas, ta, anc, ans, es, a, e, vs, vc, ur>:10 features
+P1895: <sas, ta, anc, ans, es, a, e, vs, vc, ur, sa>:11 features
+P1896: <sas, ta, anc, ans, es, e, vs, vc, ur, q>:10 features
+P1897: <sas, ta, anc, ans, es, e, vs, vc, ur, sa, q>:11 features
+P1898: <sas, ta, anc, ans, es, vs, vc, ur, b, s>:10 features
+P1899: <sas, ta, anc, ans, es, vs, vc, ur, sa, b, s>:11 features
+P1900: <sas, ta, anc, ans, es, vs, vc, ur, f, s>:10 features
+P1901: <sas, ta, anc, ans, es, vs, vc, ur, sa, f, s>:11 features
+P1902: <sas, ta, anc, ans, es, vs, vc, ur, vr, sa, b, s>:12 features
+P1903: <sas, ta, anc, ans, es, a, e, vs, vc, ur, vr, sa>:12 features
+P1904: <sas, ta, anc, ans, es, e, vs, vc, ur, vr, sa, q>:12 features
+P1905: <sas, ta, anc, ans, es, vs, vc, ur, vr, mas, sa, b, s>:13 features
+P1906: <sas, ta, anc, ans, es, a, e, vs, vc, mas, sa>:11 features
+P1907: <sas, ta, anc, ans, es, e, vs, vc, mas, sa, q>:11 features
+P1908: <sas, ta, anc, ans, es, vs, vc, mas, sa, b, s>:11 features
+P1909: <sas, ta, anc, ans, es, vs, vc, mas, sa, f, s>:11 features
+P1910: <sas, ta, anc, ans, es, vs, vc, vr, mas, sa, f, s>:12 features
+P1911: <sas, ta, anc, ans, es, a, e, vs, vc, vr, mas, sa>:12 features
+P1912: <sas, ta, anc, ans, es, e, vs, vc, vr, mas, sa, q>:12 features
+P1913: <sas, ta, anc, ans, es, vs, vc, vr, mas, sa, b, s>:12 features
+P1914: <sas, ta, anc, ans, es, vs, vc, ur, vr, mas, sa, f, s>:13 features
+P1915: <sas, ta, anc, ans, es, a, e, vs, vc, ur, mas, sa>:12 features
+P1916: <sas, ta, anc, ans, es, e, vs, vc, ur, mas, sa, q>:12 features
+P1917: <sas, ta, anc, ans, es, vs, vc, ur, mas, sa, b, s>:12 features
+P1918: <sas, ta, anc, ans, es, vs, vc, ur, mas, sa, f, s>:12 features
+P1919: <sas, ta, anc, ans, es, a, e, vs, vc, ur, vr, mas, sa>:13 features
+P1920: <sas, ta, anc, ans, es, e, vs, vc, ur, vr, mas, sa, q>:13 features
+P1921: <sas, ta, anc, ans, es, e, vs, vc, ur, taa, vr, mas, sa, q>:14 features
+P1922: <sas, ta, anc, ans, es, a, e, vs, vc, ur, taa>:11 features
+P1923: <sas, ta, anc, ans, es, a, e, vs, vc, ur, taa, sa>:12 features
+P1924: <sas, ta, anc, ans, es, e, vs, vc, ur, taa, q>:11 features
+P1925: <sas, ta, anc, ans, es, e, vs, vc, ur, taa, sa, q>:12 features
+P1926: <sas, ta, anc, ans, es, vs, vc, ur, taa, b, s>:11 features
+P1927: <sas, ta, anc, ans, es, vs, vc, ur, taa, sa, b, s>:12 features
+P1928: <sas, ta, anc, ans, es, vs, vc, ur, taa, f, s>:11 features
+P1929: <sas, ta, anc, ans, es, vs, vc, ur, taa, sa, f, s>:12 features
+P1930: <sas, ta, anc, ans, es, vs, vc, ur, taa, vr, sa, f, s>:13 features
+P1931: <sas, ta, anc, ans, es, a, e, vs, vc, ur, taa, vr, sa>:13 features
+P1932: <sas, ta, anc, ans, es, e, vs, vc, ur, taa, vr, sa, q>:13 features
+P1933: <sas, ta, anc, ans, es, vs, vc, ur, taa, vr, sa, b, s>:13 features
+P1934: <sas, ta, anc, ans, es, vs, vc, ur, taa, vr, mas, sa, f, s>:14 features
+P1935: <sas, ta, anc, ans, es, a, e, vs, vc, ur, taa, mas, sa>:13 features
+P1936: <sas, ta, anc, ans, es, e, vs, vc, ur, taa, mas, sa, q>:13 features
+P1937: <sas, ta, anc, ans, es, vs, vc, ur, taa, mas, sa, f, s>:13 features
+P1938: <sas, ta, anc, ans, es, a, e, vs, vc, ur, taa, vr, mas, sa>:14 features
+P1939: <sas, ta, anc, ucd, ans, es, e, vs, vc, ur, taa, vr, mas, sa, q>:15 features
+P1940: <sas, ta, anc, ucd, ans, es, a, e, vs, vr, sa>:11 features
+P1941: <sas, ta, anc, ucd, ans, es, e, vs, vr, sa, q>:11 features
+P1942: <sas, ta, anc, ucd, ans, es, vs, vr, sa, b, s>:11 features
+P1943: <sas, ta, anc, ucd, ans, es, vs, vr, sa, f, s>:11 features
+P1944: <sas, ta, anc, ucd, ans, es, vs, ur, vr, sa, f, s>:12 features
+P1945: <sas, ta, anc, ucd, ans, es, a, e, vs, ur>:10 features
+P1946: <sas, ta, anc, ucd, ans, es, a, e, vs, ur, sa>:11 features
+P1947: <sas, ta, anc, ucd, ans, es, e, vs, ur, q>:10 features
+P1948: <sas, ta, anc, ucd, ans, es, e, vs, ur, sa, q>:11 features
+P1949: <sas, ta, anc, ucd, ans, es, vs, ur, b, s>:10 features
+P1950: <sas, ta, anc, ucd, ans, es, vs, ur, sa, b, s>:11 features
+P1951: <sas, ta, anc, ucd, ans, es, vs, ur, f, s>:10 features
+P1952: <sas, ta, anc, ucd, ans, es, vs, ur, sa, f, s>:11 features
+P1953: <sas, ta, anc, ucd, ans, es, vs, ur, vr, sa, b, s>:12 features
+P1954: <sas, ta, anc, ucd, ans, es, a, e, vs, ur, vr, sa>:12 features
+P1955: <sas, ta, anc, ucd, ans, es, e, vs, ur, vr, sa, q>:12 features
+P1956: <sas, ta, anc, ucd, ans, es, vs, ur, vr, mas, sa, b, s>:13 features
+P1957: <sas, ta, anc, ucd, ans, es, a, e, vs, mas, sa>:11 features
+P1958: <sas, ta, anc, ucd, ans, es, e, vs, mas, sa, q>:11 features
+P1959: <sas, ta, anc, ucd, ans, es, vs, mas, sa, b, s>:11 features
+P1960: <sas, ta, anc, ucd, ans, es, vs, mas, sa, f, s>:11 features
+P1961: <sas, ta, anc, ucd, ans, es, vs, vr, mas, sa, f, s>:12 features
+P1962: <sas, ta, anc, ucd, ans, es, a, e, vs, vr, mas, sa>:12 features
+P1963: <sas, ta, anc, ucd, ans, es, e, vs, vr, mas, sa, q>:12 features
+P1964: <sas, ta, anc, ucd, ans, es, vs, vr, mas, sa, b, s>:12 features
+P1965: <sas, ta, anc, ucd, ans, es, vs, ur, vr, mas, sa, f, s>:13 features
+P1966: <sas, ta, anc, ucd, ans, es, a, e, vs, ur, mas, sa>:12 features
+P1967: <sas, ta, anc, ucd, ans, es, e, vs, ur, mas, sa, q>:12 features
+P1968: <sas, ta, anc, ucd, ans, es, vs, ur, mas, sa, b, s>:12 features
+P1969: <sas, ta, anc, ucd, ans, es, vs, ur, mas, sa, f, s>:12 features
+P1970: <sas, ta, anc, ucd, ans, es, a, e, vs, ur, vr, mas, sa>:13 features
+P1971: <sas, ta, anc, ucd, ans, es, e, vs, ur, vr, mas, sa, q>:13 features
+P1972: <sas, ta, anc, ucd, ans, es, e, vs, ur, taa, vr, mas, sa, q>:14 features
+P1973: <sas, ta, anc, ucd, ans, es, a, e, vs, ur, taa>:11 features
+P1974: <sas, ta, anc, ucd, ans, es, a, e, vs, ur, taa, sa>:12 features
+P1975: <sas, ta, anc, ucd, ans, es, e, vs, ur, taa, q>:11 features
+P1976: <sas, ta, anc, ucd, ans, es, e, vs, ur, taa, sa, q>:12 features
+P1977: <sas, ta, anc, ucd, ans, es, vs, ur, taa, b, s>:11 features
+P1978: <sas, ta, anc, ucd, ans, es, vs, ur, taa, sa, b, s>:12 features
+P1979: <sas, ta, anc, ucd, ans, es, vs, ur, taa, f, s>:11 features
+P1980: <sas, ta, anc, ucd, ans, es, vs, ur, taa, sa, f, s>:12 features
+P1981: <sas, ta, anc, ucd, ans, es, vs, ur, taa, vr, sa, f, s>:13 features
+P1982: <sas, ta, anc, ucd, ans, es, a, e, vs, ur, taa, vr, sa>:13 features
+P1983: <sas, ta, anc, ucd, ans, es, e, vs, ur, taa, vr, sa, q>:13 features
+P1984: <sas, ta, anc, ucd, ans, es, vs, ur, taa, vr, sa, b, s>:13 features
+P1985: <sas, ta, anc, ucd, ans, es, vs, ur, taa, vr, mas, sa, f, s>:14 features
+P1986: <sas, ta, anc, ucd, ans, es, a, e, vs, ur, taa, mas, sa>:13 features
+P1987: <sas, ta, anc, ucd, ans, es, e, vs, ur, taa, mas, sa, q>:13 features
+P1988: <sas, ta, anc, ucd, ans, es, vs, ur, taa, mas, sa, b, s>:13 features
+P1989: <sas, ta, anc, ucd, ans, es, vs, ur, taa, mas, sa, f, s>:13 features
+P1990: <sas, ta, anc, ucd, ans, es, vs, ur, taa, vr, mas, sa, b, s>:14 features
+P1991: <sas, ta, anc, ucd, ans, es, a, e, vs, ur, taa, vr, mas, sa>:14 features
+P1992: <sas, ta, anc, ucd, ans, es, vs, vc, ur, taa, vr, mas, sa, b, s>:15 features
+P1993: <sas, ta, anc, ucd, ans, es, a, e, vs, vc, vr, sa>:12 features
+P1994: <sas, ta, anc, ucd, ans, es, e, vs, vc, vr, sa, q>:12 features
+P1995: <sas, ta, anc, ucd, ans, es, vs, vc, vr, sa, b, s>:12 features
+P1996: <sas, ta, anc, ucd, ans, es, vs, vc, vr, sa, f, s>:12 features
+P1997: <sas, ta, anc, ucd, ans, es, vs, vc, ur, vr, sa, f, s>:13 features
+P1998: <sas, ta, anc, ucd, ans, es, a, e, vs, vc, ur>:11 features
+P1999: <sas, ta, anc, ucd, ans, es, a, e, vs, vc, ur, sa>:12 features
+P2000: <sas, ta, anc, ucd, ans, es, e, vs, vc, ur, q>:11 features
+P2001: <sas, ta, anc, ucd, ans, es, e, vs, vc, ur, sa, q>:12 features
+P2002: <sas, ta, anc, ucd, ans, es, vs, vc, ur, b, s>:11 features
+P2003: <sas, ta, anc, ucd, ans, es, vs, vc, ur, sa, b, s>:12 features
+P2004: <sas, ta, anc, ucd, ans, es, vs, vc, ur, f, s>:11 features
+P2005: <sas, ta, anc, ucd, ans, es, vs, vc, ur, sa, f, s>:12 features
+P2006: <sas, ta, anc, ucd, ans, es, vs, vc, ur, vr, sa, b, s>:13 features
+P2007: <sas, ta, anc, ucd, ans, es, a, e, vs, vc, ur, vr, sa>:13 features
+P2008: <sas, ta, anc, ucd, ans, es, e, vs, vc, ur, vr, sa, q>:13 features
+P2009: <sas, ta, anc, ucd, ans, es, vs, vc, ur, vr, mas, sa, b, s>:14 features
+P2010: <sas, ta, anc, ucd, ans, es, a, e, vs, vc, mas, sa>:12 features
+P2011: <sas, ta, anc, ucd, ans, es, e, vs, vc, mas, sa, q>:12 features
+P2012: <sas, ta, anc, ucd, ans, es, vs, vc, mas, sa, b, s>:12 features
+P2013: <sas, ta, anc, ucd, ans, es, vs, vc, mas, sa, f, s>:12 features
+P2014: <sas, ta, anc, ucd, ans, es, vs, vc, vr, mas, sa, f, s>:13 features
+P2015: <sas, ta, anc, ucd, ans, es, a, e, vs, vc, vr, mas, sa>:13 features
+P2016: <sas, ta, anc, ucd, ans, es, e, vs, vc, vr, mas, sa, q>:13 features
+P2017: <sas, ta, anc, ucd, ans, es, vs, vc, vr, mas, sa, b, s>:13 features
+P2018: <sas, ta, anc, ucd, ans, es, vs, vc, ur, vr, mas, sa, f, s>:14 features
+P2019: <sas, ta, anc, ucd, ans, es, a, e, vs, vc, ur, mas, sa>:13 features
+P2020: <sas, ta, anc, ucd, ans, es, e, vs, vc, ur, mas, sa, q>:13 features
+P2021: <sas, ta, anc, ucd, ans, es, vs, vc, ur, mas, sa, b, s>:13 features
+P2022: <sas, ta, anc, ucd, ans, es, vs, vc, ur, mas, sa, f, s>:13 features
+P2023: <sas, ta, anc, ucd, ans, es, a, e, vs, vc, ur, vr, mas, sa>:14 features
+P2024: <sas, ta, anc, ucd, ans, es, e, vs, vc, ur, vr, mas, sa, q>:14 features
+P2025: <sas, ta, anc, ucd, ans, es, e, vs, vc, ur, taa, mas, sa, q>:14 features
+P2026: <sas, ta, anc, ucd, ans, es, a, e, vs, vc, ur, taa>:12 features
+P2027: <sas, ta, anc, ucd, ans, es, a, e, vs, vc, ur, taa, sa>:13 features
+P2028: <sas, ta, anc, ucd, ans, es, e, vs, vc, ur, taa, q>:12 features
+P2029: <sas, ta, anc, ucd, ans, es, e, vs, vc, ur, taa, sa, q>:13 features
+P2030: <sas, ta, anc, ucd, ans, es, vs, vc, ur, taa, b, s>:12 features
+P2031: <sas, ta, anc, ucd, ans, es, vs, vc, ur, taa, sa, b, s>:13 features
+P2032: <sas, ta, anc, ucd, ans, es, vs, vc, ur, taa, f, s>:12 features
+P2033: <sas, ta, anc, ucd, ans, es, vs, vc, ur, taa, sa, f, s>:13 features
+P2034: <sas, ta, anc, ucd, ans, es, vs, vc, ur, taa, vr, sa, f, s>:14 features
+P2035: <sas, ta, anc, ucd, ans, es, a, e, vs, vc, ur, taa, vr, sa>:14 features
+P2036: <sas, ta, anc, ucd, ans, es, e, vs, vc, ur, taa, vr, sa, q>:14 features
+P2037: <sas, ta, anc, ucd, ans, es, vs, vc, ur, taa, vr, sa, b, s>:14 features
+P2038: <sas, ta, anc, ucd, ans, es, vs, vc, ur, taa, vr, mas, sa, f, s>:15 features
+P2039: <sas, ta, anc, ucd, ans, es, a, e, vs, vc, ur, taa, mas, sa>:14 features
+P2040: <sas, ta, anc, ucd, ans, es, vs, vc, ur, taa, mas, sa, b, s>:14 features
+P2041: <sas, ta, anc, ucd, ans, es, vs, vc, ur, taa, mas, sa, f, s>:14 features
+P2042: <sas, ta, anc, ucd, ans, es, a, e, vs, vc, ur, taa, vr, mas, sa>:15 features
+P2043: <sas, ta, dc, anc, ucd, ans, es, e, vs, ur, taa, vr, mas, sa, q>:15 features
+P2044: <sas, ta, dc, ans, es, a, e, vs, vr, sa>:10 features
+P2045: <sas, ta, dc, ans, es, e, vs, vr, sa, q>:10 features
+P2046: <sas, ta, dc, ans, es, vs, vr, sa, b, s>:10 features
+P2047: <sas, ta, dc, ans, es, vs, vr, sa, f, s>:10 features
+P2048: <sas, ta, dc, ans, es, vs, ur, vr, sa, f, s>:11 features
+P2049: <sas, ta, dc, ans, es, a, e, vs, ur>:9 features
+P2050: <sas, ta, dc, ans, es, a, e, vs, ur, sa>:10 features
+P2051: <sas, ta, dc, ans, es, e, vs, ur, q>:9 features
+P2052: <sas, ta, dc, ans, es, e, vs, ur, sa, q>:10 features
+P2053: <sas, ta, dc, ans, es, vs, ur, b, s>:9 features
+P2054: <sas, ta, dc, ans, es, vs, ur, sa, b, s>:10 features
+P2055: <sas, ta, dc, ans, es, vs, ur, f, s>:9 features
+P2056: <sas, ta, dc, ans, es, vs, ur, sa, f, s>:10 features
+P2057: <sas, ta, dc, ans, es, vs, ur, vr, sa, b, s>:11 features
+P2058: <sas, ta, dc, ans, es, a, e, vs, ur, vr, sa>:11 features
+P2059: <sas, ta, dc, ans, es, e, vs, ur, vr, sa, q>:11 features
+P2060: <sas, ta, dc, ans, es, vs, ur, vr, mas, sa, b, s>:12 features
+P2061: <sas, ta, dc, ans, es, a, e, vs, mas, sa>:10 features
+P2062: <sas, ta, dc, ans, es, e, vs, mas, sa, q>:10 features
+P2063: <sas, ta, dc, ans, es, vs, mas, sa, b, s>:10 features
+P2064: <sas, ta, dc, ans, es, vs, mas, sa, f, s>:10 features
+P2065: <sas, ta, dc, ans, es, vs, vr, mas, sa, f, s>:11 features
+P2066: <sas, ta, dc, ans, es, a, e, vs, vr, mas, sa>:11 features
+P2067: <sas, ta, dc, ans, es, e, vs, vr, mas, sa, q>:11 features
+P2068: <sas, ta, dc, ans, es, vs, vr, mas, sa, b, s>:11 features
+P2069: <sas, ta, dc, ans, es, vs, ur, vr, mas, sa, f, s>:12 features
+P2070: <sas, ta, dc, ans, es, a, e, vs, ur, mas, sa>:11 features
+P2071: <sas, ta, dc, ans, es, e, vs, ur, mas, sa, q>:11 features
+P2072: <sas, ta, dc, ans, es, vs, ur, mas, sa, b, s>:11 features
+P2073: <sas, ta, dc, ans, es, vs, ur, mas, sa, f, s>:11 features
+P2074: <sas, ta, dc, ans, es, a, e, vs, ur, vr, mas, sa>:12 features
+P2075: <sas, ta, dc, ans, es, e, vs, ur, vr, mas, sa, q>:12 features
+P2076: <sas, ta, dc, ans, es, e, vs, ur, taa, vr, mas, sa, q>:13 features
+P2077: <sas, ta, dc, ans, es, a, e, vs, ur, taa>:10 features
+P2078: <sas, ta, dc, ans, es, a, e, vs, ur, taa, sa>:11 features
+P2079: <sas, ta, dc, ans, es, e, vs, ur, taa, q>:10 features
+P2080: <sas, ta, dc, ans, es, e, vs, ur, taa, sa, q>:11 features
+P2081: <sas, ta, dc, ans, es, vs, ur, taa, b, s>:10 features
+P2082: <sas, ta, dc, ans, es, vs, ur, taa, sa, b, s>:11 features
+P2083: <sas, ta, dc, ans, es, vs, ur, taa, f, s>:10 features
+P2084: <sas, ta, dc, ans, es, vs, ur, taa, sa, f, s>:11 features
+P2085: <sas, ta, dc, ans, es, vs, ur, taa, vr, sa, f, s>:12 features
+P2086: <sas, ta, dc, ans, es, a, e, vs, ur, taa, vr, sa>:12 features
+P2087: <sas, ta, dc, ans, es, e, vs, ur, taa, vr, sa, q>:12 features
+P2088: <sas, ta, dc, ans, es, vs, ur, taa, vr, sa, b, s>:12 features
+P2089: <sas, ta, dc, ans, es, vs, ur, taa, vr, mas, sa, f, s>:13 features
+P2090: <sas, ta, dc, ans, es, a, e, vs, ur, taa, mas, sa>:12 features
+P2091: <sas, ta, dc, ans, es, e, vs, ur, taa, mas, sa, q>:12 features
+P2092: <sas, ta, dc, ans, es, vs, ur, taa, mas, sa, b, s>:12 features
+P2093: <sas, ta, dc, ans, es, vs, ur, taa, mas, sa, f, s>:12 features
+P2094: <sas, ta, dc, ans, es, vs, ur, taa, vr, mas, sa, b, s>:13 features
+P2095: <sas, ta, dc, ans, es, a, e, vs, ur, taa, vr, mas, sa>:13 features
+P2096: <sas, ta, dc, ans, es, vs, vc, ur, taa, vr, mas, sa, b, s>:14 features
+P2097: <sas, ta, dc, ans, es, a, e, vs, vc, vr, sa>:11 features
+P2098: <sas, ta, dc, ans, es, e, vs, vc, vr, sa, q>:11 features
+P2099: <sas, ta, dc, ans, es, vs, vc, vr, sa, b, s>:11 features
+P2100: <sas, ta, dc, ans, es, vs, vc, vr, sa, f, s>:11 features
+P2101: <sas, ta, dc, ans, es, vs, vc, ur, vr, sa, f, s>:12 features
+P2102: <sas, ta, dc, ans, es, a, e, vs, vc, ur>:10 features
+P2103: <sas, ta, dc, ans, es, a, e, vs, vc, ur, sa>:11 features
+P2104: <sas, ta, dc, ans, es, e, vs, vc, ur, q>:10 features
+P2105: <sas, ta, dc, ans, es, e, vs, vc, ur, sa, q>:11 features
+P2106: <sas, ta, dc, ans, es, vs, vc, ur, b, s>:10 features
+P2107: <sas, ta, dc, ans, es, vs, vc, ur, sa, b, s>:11 features
+P2108: <sas, ta, dc, ans, es, vs, vc, ur, f, s>:10 features
+P2109: <sas, ta, dc, ans, es, vs, vc, ur, sa, f, s>:11 features
+P2110: <sas, ta, dc, ans, es, vs, vc, ur, vr, sa, b, s>:12 features
+P2111: <sas, ta, dc, ans, es, a, e, vs, vc, ur, vr, sa>:12 features
+P2112: <sas, ta, dc, ans, es, e, vs, vc, ur, vr, sa, q>:12 features
+P2113: <sas, ta, dc, ans, es, vs, vc, ur, vr, mas, sa, b, s>:13 features
+P2114: <sas, ta, dc, ans, es, a, e, vs, vc, mas, sa>:11 features
+P2115: <sas, ta, dc, ans, es, e, vs, vc, mas, sa, q>:11 features
+P2116: <sas, ta, dc, ans, es, vs, vc, mas, sa, b, s>:11 features
+P2117: <sas, ta, dc, ans, es, vs, vc, mas, sa, f, s>:11 features
+P2118: <sas, ta, dc, ans, es, vs, vc, vr, mas, sa, f, s>:12 features
+P2119: <sas, ta, dc, ans, es, a, e, vs, vc, vr, mas, sa>:12 features
+P2120: <sas, ta, dc, ans, es, e, vs, vc, vr, mas, sa, q>:12 features
+P2121: <sas, ta, dc, ans, es, vs, vc, vr, mas, sa, b, s>:12 features
+P2122: <sas, ta, dc, ans, es, vs, vc, ur, vr, mas, sa, f, s>:13 features
+P2123: <sas, ta, dc, ans, es, a, e, vs, vc, ur, mas, sa>:12 features
+P2124: <sas, ta, dc, ans, es, e, vs, vc, ur, mas, sa, q>:12 features
+P2125: <sas, ta, dc, ans, es, vs, vc, ur, mas, sa, b, s>:12 features
+P2126: <sas, ta, dc, ans, es, vs, vc, ur, mas, sa, f, s>:12 features
+P2127: <sas, ta, dc, ans, es, a, e, vs, vc, ur, vr, mas, sa>:13 features
+P2128: <sas, ta, dc, ans, es, e, vs, vc, ur, vr, mas, sa, q>:13 features
+P2129: <sas, ta, dc, ans, es, e, vs, vc, ur, taa, vr, mas, sa, q>:14 features
+P2130: <sas, ta, dc, ans, es, a, e, vs, vc, ur, taa>:11 features
+P2131: <sas, ta, dc, ans, es, a, e, vs, vc, ur, taa, sa>:12 features
+P2132: <sas, ta, dc, ans, es, e, vs, vc, ur, taa, q>:11 features
+P2133: <sas, ta, dc, ans, es, e, vs, vc, ur, taa, sa, q>:12 features
+P2134: <sas, ta, dc, ans, es, vs, vc, ur, taa, b, s>:11 features
+P2135: <sas, ta, dc, ans, es, vs, vc, ur, taa, sa, b, s>:12 features
+P2136: <sas, ta, dc, ans, es, vs, vc, ur, taa, f, s>:11 features
+P2137: <sas, ta, dc, ans, es, vs, vc, ur, taa, sa, f, s>:12 features
+P2138: <sas, ta, dc, ans, es, vs, vc, ur, taa, vr, sa, f, s>:13 features
+P2139: <sas, ta, dc, ans, es, a, e, vs, vc, ur, taa, vr, sa>:13 features
+P2140: <sas, ta, dc, ans, es, e, vs, vc, ur, taa, vr, sa, q>:13 features
+P2141: <sas, ta, dc, ans, es, vs, vc, ur, taa, vr, sa, b, s>:13 features
+P2142: <sas, ta, dc, ans, es, vs, vc, ur, taa, vr, mas, sa, f, s>:14 features
+P2143: <sas, ta, dc, ans, es, a, e, vs, vc, ur, taa, mas, sa>:13 features
+P2144: <sas, ta, dc, ans, es, e, vs, vc, ur, taa, mas, sa, q>:13 features
+P2145: <sas, ta, dc, ans, es, vs, vc, ur, taa, mas, sa, b, s>:13 features
+P2146: <sas, ta, dc, ans, es, vs, vc, ur, taa, mas, sa, f, s>:13 features
+P2147: <sas, ta, dc, ans, es, a, e, vs, vc, ur, taa, vr, mas, sa>:14 features
+P2148: <sas, ta, dc, anc, ans, es, e, vs, vc, ur, taa, vr, mas, sa, q>:15 features
+P2149: <sas, ta, dc, anc, ans, es, a, e, vs, vr, sa>:11 features
+P2150: <sas, ta, dc, anc, ans, es, e, vs, vr, sa, q>:11 features
+P2151: <sas, ta, dc, anc, ans, es, vs, vr, sa, b, s>:11 features
+P2152: <sas, ta, dc, anc, ans, es, vs, vr, sa, f, s>:11 features
+P2153: <sas, ta, dc, anc, ans, es, vs, ur, vr, sa, f, s>:12 features
+P2154: <sas, ta, dc, anc, ans, es, a, e, vs, ur>:10 features
+P2155: <sas, ta, dc, anc, ans, es, a, e, vs, ur, sa>:11 features
+P2156: <sas, ta, dc, anc, ans, es, e, vs, ur, q>:10 features
+P2157: <sas, ta, dc, anc, ans, es, e, vs, ur, sa, q>:11 features
+P2158: <sas, ta, dc, anc, ans, es, vs, ur, b, s>:10 features
+P2159: <sas, ta, dc, anc, ans, es, vs, ur, sa, b, s>:11 features
+P2160: <sas, ta, dc, anc, ans, es, vs, ur, f, s>:10 features
+P2161: <sas, ta, dc, anc, ans, es, vs, ur, sa, f, s>:11 features
+P2162: <sas, ta, dc, anc, ans, es, vs, ur, vr, sa, b, s>:12 features
+P2163: <sas, ta, dc, anc, ans, es, a, e, vs, ur, vr, sa>:12 features
+P2164: <sas, ta, dc, anc, ans, es, e, vs, ur, vr, sa, q>:12 features
+P2165: <sas, ta, dc, anc, ans, es, vs, ur, vr, mas, sa, b, s>:13 features
+P2166: <sas, ta, dc, anc, ans, es, a, e, vs, mas, sa>:11 features
+P2167: <sas, ta, dc, anc, ans, es, e, vs, mas, sa, q>:11 features
+P2168: <sas, ta, dc, anc, ans, es, vs, mas, sa, b, s>:11 features
+P2169: <sas, ta, dc, anc, ans, es, vs, mas, sa, f, s>:11 features
+P2170: <sas, ta, dc, anc, ans, es, vs, vr, mas, sa, f, s>:12 features
+P2171: <sas, ta, dc, anc, ans, es, a, e, vs, vr, mas, sa>:12 features
+P2172: <sas, ta, dc, anc, ans, es, e, vs, vr, mas, sa, q>:12 features
+P2173: <sas, ta, dc, anc, ans, es, vs, vr, mas, sa, b, s>:12 features
+P2174: <sas, ta, dc, anc, ans, es, vs, ur, vr, mas, sa, f, s>:13 features
+P2175: <sas, ta, dc, anc, ans, es, a, e, vs, ur, mas, sa>:12 features
+P2176: <sas, ta, dc, anc, ans, es, e, vs, ur, mas, sa, q>:12 features
+P2177: <sas, ta, dc, anc, ans, es, vs, ur, mas, sa, b, s>:12 features
+P2178: <sas, ta, dc, anc, ans, es, vs, ur, mas, sa, f, s>:12 features
+P2179: <sas, ta, dc, anc, ans, es, a, e, vs, ur, vr, mas, sa>:13 features
+P2180: <sas, ta, dc, anc, ans, es, e, vs, ur, vr, mas, sa, q>:13 features
+P2181: <sas, ta, dc, anc, ans, es, e, vs, ur, taa, vr, mas, sa, q>:14 features
+P2182: <sas, ta, dc, anc, ans, es, a, e, vs, ur, taa>:11 features
+P2183: <sas, ta, dc, anc, ans, es, a, e, vs, ur, taa, sa>:12 features
+P2184: <sas, ta, dc, anc, ans, es, e, vs, ur, taa, q>:11 features
+P2185: <sas, ta, dc, anc, ans, es, e, vs, ur, taa, sa, q>:12 features
+P2186: <sas, ta, dc, anc, ans, es, vs, ur, taa, b, s>:11 features
+P2187: <sas, ta, dc, anc, ans, es, vs, ur, taa, sa, b, s>:12 features
+P2188: <sas, ta, dc, anc, ans, es, vs, ur, taa, f, s>:11 features
+P2189: <sas, ta, dc, anc, ans, es, vs, ur, taa, sa, f, s>:12 features
+P2190: <sas, ta, dc, anc, ans, es, vs, ur, taa, vr, sa, f, s>:13 features
+P2191: <sas, ta, dc, anc, ans, es, a, e, vs, ur, taa, vr, sa>:13 features
+P2192: <sas, ta, dc, anc, ans, es, e, vs, ur, taa, vr, sa, q>:13 features
+P2193: <sas, ta, dc, anc, ans, es, vs, ur, taa, vr, sa, b, s>:13 features
+P2194: <sas, ta, dc, anc, ans, es, vs, ur, taa, vr, mas, sa, f, s>:14 features
+P2195: <sas, ta, dc, anc, ans, es, a, e, vs, ur, taa, mas, sa>:13 features
+P2196: <sas, ta, dc, anc, ans, es, e, vs, ur, taa, mas, sa, q>:13 features
+P2197: <sas, ta, dc, anc, ans, es, vs, ur, taa, mas, sa, b, s>:13 features
+P2198: <sas, ta, dc, anc, ans, es, vs, ur, taa, mas, sa, f, s>:13 features
+P2199: <sas, ta, dc, anc, ans, es, vs, ur, taa, vr, mas, sa, b, s>:14 features
+P2200: <sas, ta, dc, anc, ans, es, a, e, vs, ur, taa, vr, mas, sa>:14 features
+P2201: <sas, ta, dc, anc, ans, es, vs, vc, ur, taa, vr, mas, sa, b, s>:15 features
+P2202: <sas, ta, dc, anc, ans, es, a, e, vs, vc, vr, sa>:12 features
+P2203: <sas, ta, dc, anc, ans, es, e, vs, vc, vr, sa, q>:12 features
+P2204: <sas, ta, dc, anc, ans, es, vs, vc, vr, sa, b, s>:12 features
+P2205: <sas, ta, dc, anc, ans, es, vs, vc, vr, sa, f, s>:12 features
+P2206: <sas, ta, dc, anc, ans, es, vs, vc, ur, vr, sa, f, s>:13 features
+P2207: <sas, ta, dc, anc, ans, es, a, e, vs, vc, ur>:11 features
+P2208: <sas, ta, dc, anc, ans, es, a, e, vs, vc, ur, sa>:12 features
+P2209: <sas, ta, dc, anc, ans, es, e, vs, vc, ur, q>:11 features
+P2210: <sas, ta, dc, anc, ans, es, e, vs, vc, ur, sa, q>:12 features
+P2211: <sas, ta, dc, anc, ans, es, vs, vc, ur, b, s>:11 features
+P2212: <sas, ta, dc, anc, ans, es, vs, vc, ur, sa, b, s>:12 features
+P2213: <sas, ta, dc, anc, ans, es, vs, vc, ur, f, s>:11 features
+P2214: <sas, ta, dc, anc, ans, es, vs, vc, ur, sa, f, s>:12 features
+P2215: <sas, ta, dc, anc, ans, es, vs, vc, ur, vr, sa, b, s>:13 features
+P2216: <sas, ta, dc, anc, ans, es, a, e, vs, vc, ur, vr, sa>:13 features
+P2217: <sas, ta, dc, anc, ans, es, e, vs, vc, ur, vr, sa, q>:13 features
+P2218: <sas, ta, dc, anc, ans, es, vs, vc, ur, vr, mas, sa, b, s>:14 features
+P2219: <sas, ta, dc, anc, ans, es, a, e, vs, vc, mas, sa>:12 features
+P2220: <sas, ta, dc, anc, ans, es, e, vs, vc, mas, sa, q>:12 features
+P2221: <sas, ta, dc, anc, ans, es, vs, vc, mas, sa, b, s>:12 features
+P2222: <sas, ta, dc, anc, ans, es, vs, vc, mas, sa, f, s>:12 features
+P2223: <sas, ta, dc, anc, ans, es, vs, vc, vr, mas, sa, f, s>:13 features
+P2224: <sas, ta, dc, anc, ans, es, a, e, vs, vc, vr, mas, sa>:13 features
+P2225: <sas, ta, dc, anc, ans, es, e, vs, vc, vr, mas, sa, q>:13 features
+P2226: <sas, ta, dc, anc, ans, es, vs, vc, vr, mas, sa, b, s>:13 features
+P2227: <sas, ta, dc, anc, ans, es, vs, vc, ur, vr, mas, sa, f, s>:14 features
+P2228: <sas, ta, dc, anc, ans, es, a, e, vs, vc, ur, mas, sa>:13 features
+P2229: <sas, ta, dc, anc, ans, es, e, vs, vc, ur, mas, sa, q>:13 features
+P2230: <sas, ta, dc, anc, ans, es, vs, vc, ur, mas, sa, b, s>:13 features
+P2231: <sas, ta, dc, anc, ans, es, vs, vc, ur, mas, sa, f, s>:13 features
+P2232: <sas, ta, dc, anc, ans, es, a, e, vs, vc, ur, vr, mas, sa>:14 features
+P2233: <sas, ta, dc, anc, ans, es, e, vs, vc, ur, vr, mas, sa, q>:14 features
+P2234: <sas, ta, dc, anc, ans, es, e, vs, vc, ur, taa, mas, sa, q>:14 features
+P2235: <sas, ta, dc, anc, ans, es, a, e, vs, vc, ur, taa>:12 features
+P2236: <sas, ta, dc, anc, ans, es, a, e, vs, vc, ur, taa, sa>:13 features
+P2237: <sas, ta, dc, anc, ans, es, e, vs, vc, ur, taa, q>:12 features
+P2238: <sas, ta, dc, anc, ans, es, e, vs, vc, ur, taa, sa, q>:13 features
+P2239: <sas, ta, dc, anc, ans, es, vs, vc, ur, taa, b, s>:12 features
+P2240: <sas, ta, dc, anc, ans, es, vs, vc, ur, taa, sa, b, s>:13 features
+P2241: <sas, ta, dc, anc, ans, es, vs, vc, ur, taa, f, s>:12 features
+P2242: <sas, ta, dc, anc, ans, es, vs, vc, ur, taa, sa, f, s>:13 features
+P2243: <sas, ta, dc, anc, ans, es, vs, vc, ur, taa, vr, sa, f, s>:14 features
+P2244: <sas, ta, dc, anc, ans, es, a, e, vs, vc, ur, taa, vr, sa>:14 features
+P2245: <sas, ta, dc, anc, ans, es, e, vs, vc, ur, taa, vr, sa, q>:14 features
+P2246: <sas, ta, dc, anc, ans, es, vs, vc, ur, taa, vr, sa, b, s>:14 features
+P2247: <sas, ta, dc, anc, ans, es, vs, vc, ur, taa, vr, mas, sa, f, s>:15 features
+P2248: <sas, ta, dc, anc, ans, es, a, e, vs, vc, ur, taa, mas, sa>:14 features
+P2249: <sas, ta, dc, anc, ans, es, vs, vc, ur, taa, mas, sa, b, s>:14 features
+P2250: <sas, ta, dc, anc, ans, es, vs, vc, ur, taa, mas, sa, f, s>:14 features
+P2251: <sas, ta, dc, anc, ans, es, a, e, vs, vc, ur, taa, vr, mas, sa>:15 features
+P2252: <sas, ta, dc, anc, ucd, ans, es, e, vs, vc, ur, taa, mas, sa, q>:15 features
+P2253: <sas, ta, dc, anc, ucd, ans, es, a, e, vs, vr, sa>:12 features
+P2254: <sas, ta, dc, anc, ucd, ans, es, e, vs, vr, sa, q>:12 features
+P2255: <sas, ta, dc, anc, ucd, ans, es, vs, vr, sa, b, s>:12 features
+P2256: <sas, ta, dc, anc, ucd, ans, es, vs, vr, sa, f, s>:12 features
+P2257: <sas, ta, dc, anc, ucd, ans, es, vs, ur, vr, sa, f, s>:13 features
+P2258: <sas, ta, dc, anc, ucd, ans, es, a, e, vs, ur>:11 features
+P2259: <sas, ta, dc, anc, ucd, ans, es, a, e, vs, ur, sa>:12 features
+P2260: <sas, ta, dc, anc, ucd, ans, es, e, vs, ur, q>:11 features
+P2261: <sas, ta, dc, anc, ucd, ans, es, e, vs, ur, sa, q>:12 features
+P2262: <sas, ta, dc, anc, ucd, ans, es, vs, ur, b, s>:11 features
+P2263: <sas, ta, dc, anc, ucd, ans, es, vs, ur, sa, b, s>:12 features
+P2264: <sas, ta, dc, anc, ucd, ans, es, vs, ur, f, s>:11 features
+P2265: <sas, ta, dc, anc, ucd, ans, es, vs, ur, sa, f, s>:12 features
+P2266: <sas, ta, dc, anc, ucd, ans, es, vs, ur, vr, sa, b, s>:13 features
+P2267: <sas, ta, dc, anc, ucd, ans, es, a, e, vs, ur, vr, sa>:13 features
+P2268: <sas, ta, dc, anc, ucd, ans, es, e, vs, ur, vr, sa, q>:13 features
+P2269: <sas, ta, dc, anc, ucd, ans, es, vs, ur, vr, mas, sa, b, s>:14 features
+P2270: <sas, ta, dc, anc, ucd, ans, es, a, e, vs, mas, sa>:12 features
+P2271: <sas, ta, dc, anc, ucd, ans, es, e, vs, mas, sa, q>:12 features
+P2272: <sas, ta, dc, anc, ucd, ans, es, vs, mas, sa, b, s>:12 features
+P2273: <sas, ta, dc, anc, ucd, ans, es, vs, mas, sa, f, s>:12 features
+P2274: <sas, ta, dc, anc, ucd, ans, es, vs, vr, mas, sa, f, s>:13 features
+P2275: <sas, ta, dc, anc, ucd, ans, es, a, e, vs, vr, mas, sa>:13 features
+P2276: <sas, ta, dc, anc, ucd, ans, es, e, vs, vr, mas, sa, q>:13 features
+P2277: <sas, ta, dc, anc, ucd, ans, es, vs, vr, mas, sa, b, s>:13 features
+P2278: <sas, ta, dc, anc, ucd, ans, es, vs, ur, vr, mas, sa, f, s>:14 features
+P2279: <sas, ta, dc, anc, ucd, ans, es, a, e, vs, ur, mas, sa>:13 features
+P2280: <sas, ta, dc, anc, ucd, ans, es, e, vs, ur, mas, sa, q>:13 features
+P2281: <sas, ta, dc, anc, ucd, ans, es, vs, ur, mas, sa, b, s>:13 features
+P2282: <sas, ta, dc, anc, ucd, ans, es, vs, ur, mas, sa, f, s>:13 features
+P2283: <sas, ta, dc, anc, ucd, ans, es, a, e, vs, ur, vr, mas, sa>:14 features
+P2284: <sas, ta, dc, anc, ucd, ans, es, e, vs, ur, vr, mas, sa, q>:14 features
+P2285: <sas, ta, dc, anc, ucd, ans, es, e, vs, ur, taa, mas, sa, q>:14 features
+P2286: <sas, ta, dc, anc, ucd, ans, es, a, e, vs, ur, taa>:12 features
+P2287: <sas, ta, dc, anc, ucd, ans, es, a, e, vs, ur, taa, sa>:13 features
+P2288: <sas, ta, dc, anc, ucd, ans, es, e, vs, ur, taa, q>:12 features
+P2289: <sas, ta, dc, anc, ucd, ans, es, e, vs, ur, taa, sa, q>:13 features
+P2290: <sas, ta, dc, anc, ucd, ans, es, vs, ur, taa, b, s>:12 features
+P2291: <sas, ta, dc, anc, ucd, ans, es, vs, ur, taa, sa, b, s>:13 features
+P2292: <sas, ta, dc, anc, ucd, ans, es, vs, ur, taa, f, s>:12 features
+P2293: <sas, ta, dc, anc, ucd, ans, es, vs, ur, taa, sa, f, s>:13 features
+P2294: <sas, ta, dc, anc, ucd, ans, es, vs, ur, taa, vr, sa, f, s>:14 features
+P2295: <sas, ta, dc, anc, ucd, ans, es, a, e, vs, ur, taa, vr, sa>:14 features
+P2296: <sas, ta, dc, anc, ucd, ans, es, e, vs, ur, taa, vr, sa, q>:14 features
+P2297: <sas, ta, dc, anc, ucd, ans, es, vs, ur, taa, vr, sa, b, s>:14 features
+P2298: <sas, ta, dc, anc, ucd, ans, es, vs, ur, taa, vr, mas, sa, f, s>:15 features
+P2299: <sas, ta, dc, anc, ucd, ans, es, a, e, vs, ur, taa, mas, sa>:14 features
+P2300: <sas, ta, dc, anc, ucd, ans, es, vs, ur, taa, mas, sa, b, s>:14 features
+P2301: <sas, ta, dc, anc, ucd, ans, es, vs, ur, taa, mas, sa, f, s>:14 features
+P2302: <sas, ta, dc, anc, ucd, ans, es, vs, ur, taa, vr, mas, sa, b, s>:15 features
+P2303: <sas, ta, dc, anc, ucd, ans, es, a, e, vs, ur, taa, vr, mas, sa>:15 features
+P2304: <sas, ta, dc, anc, ucd, ans, es, vs, vc, ur, taa, vr, mas, sa, b, s>:16 features
+P2305: <sas, ta, dc, anc, ucd, ans, es, a, e, vs, vc, vr, sa>:13 features
+P2306: <sas, ta, dc, anc, ucd, ans, es, e, vs, vc, vr, sa, q>:13 features
+P2307: <sas, ta, dc, anc, ucd, ans, es, vs, vc, vr, sa, b, s>:13 features
+P2308: <sas, ta, dc, anc, ucd, ans, es, vs, vc, vr, sa, f, s>:13 features
+P2309: <sas, ta, dc, anc, ucd, ans, es, vs, vc, ur, vr, sa, f, s>:14 features
+P2310: <sas, ta, dc, anc, ucd, ans, es, a, e, vs, vc, ur>:12 features
+P2311: <sas, ta, dc, anc, ucd, ans, es, a, e, vs, vc, ur, sa>:13 features
+P2312: <sas, ta, dc, anc, ucd, ans, es, e, vs, vc, ur, q>:12 features
+P2313: <sas, ta, dc, anc, ucd, ans, es, e, vs, vc, ur, sa, q>:13 features
+P2314: <sas, ta, dc, anc, ucd, ans, es, vs, vc, ur, b, s>:12 features
+P2315: <sas, ta, dc, anc, ucd, ans, es, vs, vc, ur, sa, b, s>:13 features
+P2316: <sas, ta, dc, anc, ucd, ans, es, vs, vc, ur, f, s>:12 features
+P2317: <sas, ta, dc, anc, ucd, ans, es, vs, vc, ur, sa, f, s>:13 features
+P2318: <sas, ta, dc, anc, ucd, ans, es, vs, vc, ur, vr, sa, b, s>:14 features
+P2319: <sas, ta, dc, anc, ucd, ans, es, a, e, vs, vc, ur, vr, sa>:14 features
+P2320: <sas, ta, dc, anc, ucd, ans, es, e, vs, vc, ur, vr, sa, q>:14 features
+P2321: <sas, ta, dc, anc, ucd, ans, es, vs, vc, ur, vr, mas, sa, b, s>:15 features
+P2322: <sas, ta, dc, anc, ucd, ans, es, a, e, vs, vc, mas, sa>:13 features
+P2323: <sas, ta, dc, anc, ucd, ans, es, e, vs, vc, mas, sa, q>:13 features
+P2324: <sas, ta, dc, anc, ucd, ans, es, vs, vc, mas, sa, b, s>:13 features
+P2325: <sas, ta, dc, anc, ucd, ans, es, vs, vc, mas, sa, f, s>:13 features
+P2326: <sas, ta, dc, anc, ucd, ans, es, vs, vc, vr, mas, sa, f, s>:14 features
+P2327: <sas, ta, dc, anc, ucd, ans, es, a, e, vs, vc, vr, mas, sa>:14 features
+P2328: <sas, ta, dc, anc, ucd, ans, es, e, vs, vc, vr, mas, sa, q>:14 features
+P2329: <sas, ta, dc, anc, ucd, ans, es, vs, vc, vr, mas, sa, b, s>:14 features
+P2330: <sas, ta, dc, anc, ucd, ans, es, vs, vc, ur, vr, mas, sa, f, s>:15 features
+P2331: <sas, ta, dc, anc, ucd, ans, es, a, e, vs, vc, ur, mas, sa>:14 features
+P2332: <sas, ta, dc, anc, ucd, ans, es, e, vs, vc, ur, mas, sa, q>:14 features
+P2333: <sas, ta, dc, anc, ucd, ans, es, vs, vc, ur, mas, sa, b, s>:14 features
+P2334: <sas, ta, dc, anc, ucd, ans, es, vs, vc, ur, mas, sa, f, s>:14 features
+P2335: <sas, ta, dc, anc, ucd, ans, es, a, e, vs, vc, ur, vr, mas, sa>:15 features
+P2336: <sas, ta, dc, anc, ucd, ans, es, e, vs, vc, ur, vr, mas, sa, q>:15 features
+P2337: <sas, ta, dc, anc, ucd, ans, es, e, vs, vc, ur, taa, vr, sa, q>:15 features
+P2338: <sas, ta, dc, anc, ucd, ans, es, a, e, vs, vc, ur, taa>:13 features
+P2339: <sas, ta, dc, anc, ucd, ans, es, a, e, vs, vc, ur, taa, sa>:14 features
+P2340: <sas, ta, dc, anc, ucd, ans, es, e, vs, vc, ur, taa, q>:13 features
+P2341: <sas, ta, dc, anc, ucd, ans, es, e, vs, vc, ur, taa, sa, q>:14 features
+P2342: <sas, ta, dc, anc, ucd, ans, es, vs, vc, ur, taa, b, s>:13 features
+P2343: <sas, ta, dc, anc, ucd, ans, es, vs, vc, ur, taa, sa, b, s>:14 features
+P2344: <sas, ta, dc, anc, ucd, ans, es, vs, vc, ur, taa, f, s>:13 features
+P2345: <sas, ta, dc, anc, ucd, ans, es, vs, vc, ur, taa, sa, f, s>:14 features
+P2346: <sas, ta, dc, anc, ucd, ans, es, vs, vc, ur, taa, vr, sa, f, s>:15 features
+P2347: <sas, ta, dc, anc, ucd, ans, es, a, e, vs, vc, ur, taa, vr, sa>:15 features
+P2348: <sas, ta, dc, anc, ucd, ans, es, vs, vc, ur, taa, vr, sa, b, s>:15 features
+P2349: <sas, ta, dc, anc, ucd, ans, es, vs, vc, ur, taa, vr, mas, sa, f, s>:16 features
+P2350: <sas, ta, dc, anc, ucd, ans, es, a, e, vs, vc, ur, taa, mas, sa>:15 features
+P2351: <sas, ta, dc, anc, ucd, ans, es, vs, vc, ur, taa, mas, sa, f, s>:15 features
+P2352: <sas, ta, dc, anc, ucd, ans, es, vs, vc, ur, taa, mas, sa, b, s>:15 features
+P2353: <sas, ta, dc, anc, ucd, ass, ans, es, a, e, vs, vc, ur, taa, vr, mas, sa>:17 features
+P2354: <sas, ta, anc, ucd, ass, ans, es, a, e, vc, vr, sa>:12 features
+P2355: <sas, ta, anc, ucd, ass, ans, es, e, vc, vr, sa, q>:12 features
+P2356: <sas, ta, anc, ucd, ass, ans, es, vc, vr, sa, b, s>:12 features
+P2357: <sas, ta, anc, ucd, ass, ans, es, vc, vr, sa, f, s>:12 features
+P2358: <sas, ta, anc, ucd, ass, ans, es, vc, ur, vr, sa, f, s>:13 features
+P2359: <sas, ta, anc, ucd, ass, ans, es, a, e, vc, ur>:11 features
+P2360: <sas, ta, anc, ucd, ass, ans, es, a, e, vc, ur, sa>:12 features
+P2361: <sas, ta, anc, ucd, ass, ans, es, e, vc, ur, q>:11 features
+P2362: <sas, ta, anc, ucd, ass, ans, es, e, vc, ur, sa, q>:12 features
+P2363: <sas, ta, anc, ucd, ass, ans, es, vc, ur, b, s>:11 features
+P2364: <sas, ta, anc, ucd, ass, ans, es, vc, ur, sa, b, s>:12 features
+P2365: <sas, ta, anc, ucd, ass, ans, es, vc, ur, f, s>:11 features
+P2366: <sas, ta, anc, ucd, ass, ans, es, vc, ur, sa, f, s>:12 features
+P2367: <sas, ta, anc, ucd, ass, ans, es, vc, ur, vr, sa, b, s>:13 features
+P2368: <sas, ta, anc, ucd, ass, ans, es, a, e, vc, ur, vr, sa>:13 features
+P2369: <sas, ta, anc, ucd, ass, ans, es, e, vc, ur, vr, sa, q>:13 features
+P2370: <sas, ta, anc, ucd, ass, ans, es, vc, ur, vr, mas, sa, b, s>:14 features
+P2371: <sas, ta, anc, ucd, ass, ans, es, a, e, vc, mas, sa>:12 features
+P2372: <sas, ta, anc, ucd, ass, ans, es, e, vc, mas, sa, q>:12 features
+P2373: <sas, ta, anc, ucd, ass, ans, es, vc, mas, sa, b, s>:12 features
+P2374: <sas, ta, anc, ucd, ass, ans, es, vc, mas, sa, f, s>:12 features
+P2375: <sas, ta, anc, ucd, ass, ans, es, vc, vr, mas, sa, f, s>:13 features
+P2376: <sas, ta, anc, ucd, ass, ans, es, a, e, vc, vr, mas, sa>:13 features
+P2377: <sas, ta, anc, ucd, ass, ans, es, e, vc, vr, mas, sa, q>:13 features
+P2378: <sas, ta, anc, ucd, ass, ans, es, vc, vr, mas, sa, b, s>:13 features
+P2379: <sas, ta, anc, ucd, ass, ans, es, vc, ur, vr, mas, sa, f, s>:14 features
+P2380: <sas, ta, anc, ucd, ass, ans, es, a, e, vc, ur, mas, sa>:13 features
+P2381: <sas, ta, anc, ucd, ass, ans, es, e, vc, ur, mas, sa, q>:13 features
+P2382: <sas, ta, anc, ucd, ass, ans, es, vc, ur, mas, sa, b, s>:13 features
+P2383: <sas, ta, anc, ucd, ass, ans, es, vc, ur, mas, sa, f, s>:13 features
+P2384: <sas, ta, anc, ucd, ass, ans, es, a, e, vc, ur, vr, mas, sa>:14 features
+P2385: <sas, ta, anc, ucd, ass, ans, es, e, vc, ur, vr, mas, sa, q>:14 features
+P2386: <sas, ta, anc, ucd, ass, ans, es, e, vc, ur, taa, vr, mas, sa, q>:15 features
+P2387: <sas, ta, anc, ucd, ass, ans, es, a, e, vc, ur, taa>:12 features
+P2388: <sas, ta, anc, ucd, ass, ans, es, a, e, vc, ur, taa, sa>:13 features
+P2389: <sas, ta, anc, ucd, ass, ans, es, e, vc, ur, taa, q>:12 features
+P2390: <sas, ta, anc, ucd, ass, ans, es, e, vc, ur, taa, sa, q>:13 features
+P2391: <sas, ta, anc, ucd, ass, ans, es, vc, ur, taa, b, s>:12 features
+P2392: <sas, ta, anc, ucd, ass, ans, es, vc, ur, taa, sa, b, s>:13 features
+P2393: <sas, ta, anc, ucd, ass, ans, es, vc, ur, taa, f, s>:12 features
+P2394: <sas, ta, anc, ucd, ass, ans, es, vc, ur, taa, sa, f, s>:13 features
+P2395: <sas, ta, anc, ucd, ass, ans, es, vc, ur, taa, vr, sa, f, s>:14 features
+P2396: <sas, ta, anc, ucd, ass, ans, es, a, e, vc, ur, taa, vr, sa>:14 features
+P2397: <sas, ta, anc, ucd, ass, ans, es, e, vc, ur, taa, vr, sa, q>:14 features
+P2398: <sas, ta, anc, ucd, ass, ans, es, vc, ur, taa, vr, sa, b, s>:14 features
+P2399: <sas, ta, anc, ucd, ass, ans, es, vc, ur, taa, vr, mas, sa, f, s>:15 features
+P2400: <sas, ta, anc, ucd, ass, ans, es, a, e, vc, ur, taa, mas, sa>:14 features
+P2401: <sas, ta, anc, ucd, ass, ans, es, e, vc, ur, taa, mas, sa, q>:14 features
+P2402: <sas, ta, anc, ucd, ass, ans, es, vc, ur, taa, mas, sa, b, s>:14 features
+P2403: <sas, ta, anc, ucd, ass, ans, es, vc, ur, taa, mas, sa, f, s>:14 features
+P2404: <sas, ta, anc, ucd, ass, ans, es, vc, ur, taa, vr, mas, sa, b, s>:15 features
+P2405: <sas, ta, anc, ucd, ass, ans, es, a, e, vc, ur, taa, vr, mas, sa>:15 features
+P2406: <sas, ta, dc, anc, ucd, ass, ans, es, vc, ur, taa, vr, mas, sa, b, s>:16 features
+P2407: <sas, ta, dc, anc, ucd, ass, ans, es, a, e, vc, vr, sa>:13 features
+P2408: <sas, ta, dc, anc, ucd, ass, ans, es, e, vc, vr, sa, q>:13 features
+P2409: <sas, ta, dc, anc, ucd, ass, ans, es, vc, vr, sa, b, s>:13 features
+P2410: <sas, ta, dc, anc, ucd, ass, ans, es, vc, vr, sa, f, s>:13 features
+P2411: <sas, ta, dc, anc, ucd, ass, ans, es, vc, ur, vr, sa, f, s>:14 features
+P2412: <sas, ta, dc, anc, ucd, ass, ans, es, a, e, vc, ur>:12 features
+P2413: <sas, ta, dc, anc, ucd, ass, ans, es, a, e, vc, ur, sa>:13 features
+P2414: <sas, ta, dc, anc, ucd, ass, ans, es, e, vc, ur, q>:12 features
+P2415: <sas, ta, dc, anc, ucd, ass, ans, es, e, vc, ur, sa, q>:13 features
+P2416: <sas, ta, dc, anc, ucd, ass, ans, es, vc, ur, b, s>:12 features
+P2417: <sas, ta, dc, anc, ucd, ass, ans, es, vc, ur, sa, b, s>:13 features
+P2418: <sas, ta, dc, anc, ucd, ass, ans, es, vc, ur, f, s>:12 features
+P2419: <sas, ta, dc, anc, ucd, ass, ans, es, vc, ur, sa, f, s>:13 features
+P2420: <sas, ta, dc, anc, ucd, ass, ans, es, vc, ur, vr, sa, b, s>:14 features
+P2421: <sas, ta, dc, anc, ucd, ass, ans, es, a, e, vc, ur, vr, sa>:14 features
+P2422: <sas, ta, dc, anc, ucd, ass, ans, es, e, vc, ur, vr, sa, q>:14 features
+P2423: <sas, ta, dc, anc, ucd, ass, ans, es, vc, ur, vr, mas, sa, b, s>:15 features
+P2424: <sas, ta, dc, anc, ucd, ass, ans, es, a, e, vc, mas, sa>:13 features
+P2425: <sas, ta, dc, anc, ucd, ass, ans, es, e, vc, mas, sa, q>:13 features
+P2426: <sas, ta, dc, anc, ucd, ass, ans, es, vc, mas, sa, b, s>:13 features
+P2427: <sas, ta, dc, anc, ucd, ass, ans, es, vc, mas, sa, f, s>:13 features
+P2428: <sas, ta, dc, anc, ucd, ass, ans, es, vc, vr, mas, sa, f, s>:14 features
+P2429: <sas, ta, dc, anc, ucd, ass, ans, es, a, e, vc, vr, mas, sa>:14 features
+P2430: <sas, ta, dc, anc, ucd, ass, ans, es, e, vc, vr, mas, sa, q>:14 features
+P2431: <sas, ta, dc, anc, ucd, ass, ans, es, vc, vr, mas, sa, b, s>:14 features
+P2432: <sas, ta, dc, anc, ucd, ass, ans, es, vc, ur, vr, mas, sa, f, s>:15 features
+P2433: <sas, ta, dc, anc, ucd, ass, ans, es, a, e, vc, ur, mas, sa>:14 features
+P2434: <sas, ta, dc, anc, ucd, ass, ans, es, e, vc, ur, mas, sa, q>:14 features
+P2435: <sas, ta, dc, anc, ucd, ass, ans, es, vc, ur, mas, sa, b, s>:14 features
+P2436: <sas, ta, dc, anc, ucd, ass, ans, es, vc, ur, mas, sa, f, s>:14 features
+P2437: <sas, ta, dc, anc, ucd, ass, ans, es, a, e, vc, ur, vr, mas, sa>:15 features
+P2438: <sas, ta, dc, anc, ucd, ass, ans, es, e, vc, ur, vr, mas, sa, q>:15 features
+P2439: <sas, ta, dc, anc, ucd, ass, ans, es, e, vc, ur, taa, vr, mas, sa, q>:16 features
+P2440: <sas, ta, dc, anc, ucd, ass, ans, es, a, e, vc, ur, taa>:13 features
+P2441: <sas, ta, dc, anc, ucd, ass, ans, es, a, e, vc, ur, taa, sa>:14 features
+P2442: <sas, ta, dc, anc, ucd, ass, ans, es, e, vc, ur, taa, q>:13 features
+P2443: <sas, ta, dc, anc, ucd, ass, ans, es, e, vc, ur, taa, sa, q>:14 features
+P2444: <sas, ta, dc, anc, ucd, ass, ans, es, vc, ur, taa, b, s>:13 features
+P2445: <sas, ta, dc, anc, ucd, ass, ans, es, vc, ur, taa, sa, b, s>:14 features
+P2446: <sas, ta, dc, anc, ucd, ass, ans, es, vc, ur, taa, f, s>:13 features
+P2447: <sas, ta, dc, anc, ucd, ass, ans, es, vc, ur, taa, sa, f, s>:14 features
+P2448: <sas, ta, dc, anc, ucd, ass, ans, es, vc, ur, taa, vr, sa, f, s>:15 features
+P2449: <sas, ta, dc, anc, ucd, ass, ans, es, a, e, vc, ur, taa, vr, sa>:15 features
+P2450: <sas, ta, dc, anc, ucd, ass, ans, es, e, vc, ur, taa, vr, sa, q>:15 features
+P2451: <sas, ta, dc, anc, ucd, ass, ans, es, vc, ur, taa, vr, sa, b, s>:15 features
+P2452: <sas, ta, dc, anc, ucd, ass, ans, es, vc, ur, taa, vr, mas, sa, f, s>:16 features
+P2453: <sas, ta, dc, anc, ucd, ass, ans, es, a, e, vc, ur, taa, mas, sa>:15 features
+P2454: <sas, ta, dc, anc, ucd, ass, ans, es, e, vc, ur, taa, mas, sa, q>:15 features
+P2455: <sas, ta, dc, anc, ucd, ass, ans, es, vc, ur, taa, mas, sa, b, s>:15 features
+P2456: <sas, ta, dc, anc, ucd, ass, ans, es, vc, ur, taa, mas, sa, f, s>:15 features
+P2457: <sas, ta, dc, anc, ucd, ass, ans, es, a, e, vc, ur, taa, vr, mas, sa>:16 features
+P2458: <sas, ta, dc, anc, ucd, ass, ans, es, e, vs, vc, ur, taa, vr, mas, sa, q>:17 features
+P2459: <sas, ta, anc, ucd, ass, ans, es, a, e, vs, vr, sa>:12 features
+P2460: <sas, ta, anc, ucd, ass, ans, es, e, vs, vr, sa, q>:12 features
+P2461: <sas, ta, anc, ucd, ass, ans, es, vs, vr, sa, b, s>:12 features
+P2462: <sas, ta, anc, ucd, ass, ans, es, vs, vr, sa, f, s>:12 features
+P2463: <sas, ta, anc, ucd, ass, ans, es, vs, ur, vr, sa, f, s>:13 features
+P2464: <sas, ta, anc, ucd, ass, ans, es, a, e, vs, ur>:11 features
+P2465: <sas, ta, anc, ucd, ass, ans, es, a, e, vs, ur, sa>:12 features
+P2466: <sas, ta, anc, ucd, ass, ans, es, e, vs, ur, q>:11 features
+P2467: <sas, ta, anc, ucd, ass, ans, es, e, vs, ur, sa, q>:12 features
+P2468: <sas, ta, anc, ucd, ass, ans, es, vs, ur, b, s>:11 features
+P2469: <sas, ta, anc, ucd, ass, ans, es, vs, ur, sa, b, s>:12 features
+P2470: <sas, ta, anc, ucd, ass, ans, es, vs, ur, f, s>:11 features
+P2471: <sas, ta, anc, ucd, ass, ans, es, vs, ur, sa, f, s>:12 features
+P2472: <sas, ta, anc, ucd, ass, ans, es, vs, ur, vr, sa, b, s>:13 features
+P2473: <sas, ta, anc, ucd, ass, ans, es, a, e, vs, ur, vr, sa>:13 features
+P2474: <sas, ta, anc, ucd, ass, ans, es, e, vs, ur, vr, sa, q>:13 features
+P2475: <sas, ta, anc, ucd, ass, ans, es, vs, ur, vr, mas, sa, b, s>:14 features
+P2476: <sas, ta, anc, ucd, ass, ans, es, a, e, vs, mas, sa>:12 features
+P2477: <sas, ta, anc, ucd, ass, ans, es, e, vs, mas, sa, q>:12 features
+P2478: <sas, ta, anc, ucd, ass, ans, es, vs, mas, sa, b, s>:12 features
+P2479: <sas, ta, anc, ucd, ass, ans, es, vs, mas, sa, f, s>:12 features
+P2480: <sas, ta, anc, ucd, ass, ans, es, vs, vr, mas, sa, f, s>:13 features
+P2481: <sas, ta, anc, ucd, ass, ans, es, a, e, vs, vr, mas, sa>:13 features
+P2482: <sas, ta, anc, ucd, ass, ans, es, e, vs, vr, mas, sa, q>:13 features
+P2483: <sas, ta, anc, ucd, ass, ans, es, vs, vr, mas, sa, b, s>:13 features
+P2484: <sas, ta, anc, ucd, ass, ans, es, vs, ur, vr, mas, sa, f, s>:14 features
+P2485: <sas, ta, anc, ucd, ass, ans, es, a, e, vs, ur, mas, sa>:13 features
+P2486: <sas, ta, anc, ucd, ass, ans, es, e, vs, ur, mas, sa, q>:13 features
+P2487: <sas, ta, anc, ucd, ass, ans, es, vs, ur, mas, sa, b, s>:13 features
+P2488: <sas, ta, anc, ucd, ass, ans, es, vs, ur, mas, sa, f, s>:13 features
+P2489: <sas, ta, anc, ucd, ass, ans, es, a, e, vs, ur, vr, mas, sa>:14 features
+P2490: <sas, ta, anc, ucd, ass, ans, es, e, vs, ur, vr, mas, sa, q>:14 features
+P2491: <sas, ta, anc, ucd, ass, ans, es, e, vs, ur, taa, vr, mas, sa, q>:15 features
+P2492: <sas, ta, anc, ucd, ass, ans, es, a, e, vs, ur, taa>:12 features
+P2493: <sas, ta, anc, ucd, ass, ans, es, a, e, vs, ur, taa, sa>:13 features
+P2494: <sas, ta, anc, ucd, ass, ans, es, e, vs, ur, taa, q>:12 features
+P2495: <sas, ta, anc, ucd, ass, ans, es, e, vs, ur, taa, sa, q>:13 features
+P2496: <sas, ta, anc, ucd, ass, ans, es, vs, ur, taa, b, s>:12 features
+P2497: <sas, ta, anc, ucd, ass, ans, es, vs, ur, taa, sa, b, s>:13 features
+P2498: <sas, ta, anc, ucd, ass, ans, es, vs, ur, taa, f, s>:12 features
+P2499: <sas, ta, anc, ucd, ass, ans, es, vs, ur, taa, sa, f, s>:13 features
+P2500: <sas, ta, anc, ucd, ass, ans, es, vs, ur, taa, vr, sa, f, s>:14 features
+P2501: <sas, ta, anc, ucd, ass, ans, es, a, e, vs, ur, taa, vr, sa>:14 features
+P2502: <sas, ta, anc, ucd, ass, ans, es, e, vs, ur, taa, vr, sa, q>:14 features
+P2503: <sas, ta, anc, ucd, ass, ans, es, vs, ur, taa, vr, sa, b, s>:14 features
+P2504: <sas, ta, anc, ucd, ass, ans, es, vs, ur, taa, vr, mas, sa, f, s>:15 features
+P2505: <sas, ta, anc, ucd, ass, ans, es, a, e, vs, ur, taa, mas, sa>:14 features
+P2506: <sas, ta, anc, ucd, ass, ans, es, e, vs, ur, taa, mas, sa, q>:14 features
+P2507: <sas, ta, anc, ucd, ass, ans, es, vs, ur, taa, mas, sa, b, s>:14 features
+P2508: <sas, ta, anc, ucd, ass, ans, es, vs, ur, taa, mas, sa, f, s>:14 features
+P2509: <sas, ta, anc, ucd, ass, ans, es, vs, ur, taa, vr, mas, sa, b, s>:15 features
+P2510: <sas, ta, anc, ucd, ass, ans, es, a, e, vs, ur, taa, vr, mas, sa>:15 features
+P2511: <sas, ta, anc, ucd, ass, ans, es, vs, vc, ur, taa, vr, mas, sa, b, s>:16 features
+P2512: <sas, ta, anc, ucd, ass, ans, es, a, e, vs, vc, vr, sa>:13 features
+P2513: <sas, ta, anc, ucd, ass, ans, es, e, vs, vc, vr, sa, q>:13 features
+P2514: <sas, ta, anc, ucd, ass, ans, es, vs, vc, vr, sa, b, s>:13 features
+P2515: <sas, ta, anc, ucd, ass, ans, es, vs, vc, vr, sa, f, s>:13 features
+P2516: <sas, ta, anc, ucd, ass, ans, es, vs, vc, ur, vr, sa, f, s>:14 features
+P2517: <sas, ta, anc, ucd, ass, ans, es, a, e, vs, vc, ur>:12 features
+P2518: <sas, ta, anc, ucd, ass, ans, es, a, e, vs, vc, ur, sa>:13 features
+P2519: <sas, ta, anc, ucd, ass, ans, es, e, vs, vc, ur, q>:12 features
+P2520: <sas, ta, anc, ucd, ass, ans, es, e, vs, vc, ur, sa, q>:13 features
+P2521: <sas, ta, anc, ucd, ass, ans, es, vs, vc, ur, b, s>:12 features
+P2522: <sas, ta, anc, ucd, ass, ans, es, vs, vc, ur, sa, b, s>:13 features
+P2523: <sas, ta, anc, ucd, ass, ans, es, vs, vc, ur, f, s>:12 features
+P2524: <sas, ta, anc, ucd, ass, ans, es, vs, vc, ur, sa, f, s>:13 features
+P2525: <sas, ta, anc, ucd, ass, ans, es, vs, vc, ur, vr, sa, b, s>:14 features
+P2526: <sas, ta, anc, ucd, ass, ans, es, a, e, vs, vc, ur, vr, sa>:14 features
+P2527: <sas, ta, anc, ucd, ass, ans, es, e, vs, vc, ur, vr, sa, q>:14 features
+P2528: <sas, ta, anc, ucd, ass, ans, es, vs, vc, ur, vr, mas, sa, b, s>:15 features
+P2529: <sas, ta, anc, ucd, ass, ans, es, a, e, vs, vc, mas, sa>:13 features
+P2530: <sas, ta, anc, ucd, ass, ans, es, e, vs, vc, mas, sa, q>:13 features
+P2531: <sas, ta, anc, ucd, ass, ans, es, vs, vc, mas, sa, b, s>:13 features
+P2532: <sas, ta, anc, ucd, ass, ans, es, vs, vc, mas, sa, f, s>:13 features
+P2533: <sas, ta, anc, ucd, ass, ans, es, vs, vc, vr, mas, sa, f, s>:14 features
+P2534: <sas, ta, anc, ucd, ass, ans, es, a, e, vs, vc, vr, mas, sa>:14 features
+P2535: <sas, ta, anc, ucd, ass, ans, es, e, vs, vc, vr, mas, sa, q>:14 features
+P2536: <sas, ta, anc, ucd, ass, ans, es, vs, vc, vr, mas, sa, b, s>:14 features
+P2537: <sas, ta, anc, ucd, ass, ans, es, vs, vc, ur, vr, mas, sa, f, s>:15 features
+P2538: <sas, ta, anc, ucd, ass, ans, es, a, e, vs, vc, ur, mas, sa>:14 features
+P2539: <sas, ta, anc, ucd, ass, ans, es, e, vs, vc, ur, mas, sa, q>:14 features
+P2540: <sas, ta, anc, ucd, ass, ans, es, vs, vc, ur, mas, sa, b, s>:14 features
+P2541: <sas, ta, anc, ucd, ass, ans, es, vs, vc, ur, mas, sa, f, s>:14 features
+P2542: <sas, ta, anc, ucd, ass, ans, es, a, e, vs, vc, ur, vr, mas, sa>:15 features
+P2543: <sas, ta, anc, ucd, ass, ans, es, e, vs, vc, ur, vr, mas, sa, q>:15 features
+P2544: <sas, ta, anc, ucd, ass, ans, es, e, vs, vc, ur, taa, vr, mas, sa, q>:16 features
+P2545: <sas, ta, anc, ucd, ass, ans, es, a, e, vs, vc, ur, taa>:13 features
+P2546: <sas, ta, anc, ucd, ass, ans, es, a, e, vs, vc, ur, taa, sa>:14 features
+P2547: <sas, ta, anc, ucd, ass, ans, es, e, vs, vc, ur, taa, q>:13 features
+P2548: <sas, ta, anc, ucd, ass, ans, es, e, vs, vc, ur, taa, sa, q>:14 features
+P2549: <sas, ta, anc, ucd, ass, ans, es, vs, vc, ur, taa, b, s>:13 features
+P2550: <sas, ta, anc, ucd, ass, ans, es, vs, vc, ur, taa, sa, b, s>:14 features
+P2551: <sas, ta, anc, ucd, ass, ans, es, vs, vc, ur, taa, f, s>:13 features
+P2552: <sas, ta, anc, ucd, ass, ans, es, vs, vc, ur, taa, sa, f, s>:14 features
+P2553: <sas, ta, anc, ucd, ass, ans, es, vs, vc, ur, taa, vr, sa, f, s>:15 features
+P2554: <sas, ta, anc, ucd, ass, ans, es, a, e, vs, vc, ur, taa, vr, sa>:15 features
+P2555: <sas, ta, anc, ucd, ass, ans, es, e, vs, vc, ur, taa, vr, sa, q>:15 features
+P2556: <sas, ta, anc, ucd, ass, ans, es, vs, vc, ur, taa, vr, sa, b, s>:15 features
+P2557: <sas, ta, anc, ucd, ass, ans, es, vs, vc, ur, taa, vr, mas, sa, f, s>:16 features
+P2558: <sas, ta, anc, ucd, ass, ans, es, a, e, vs, vc, ur, taa, mas, sa>:15 features
+P2559: <sas, ta, anc, ucd, ass, ans, es, e, vs, vc, ur, taa, mas, sa, q>:15 features
+P2560: <sas, ta, anc, ucd, ass, ans, es, vs, vc, ur, taa, mas, sa, b, s>:15 features
+P2561: <sas, ta, anc, ucd, ass, ans, es, vs, vc, ur, taa, mas, sa, f, s>:15 features
+P2562: <sas, ta, anc, ucd, ass, ans, es, a, e, vs, vc, ur, taa, vr, mas, sa>:16 features
+P2563: <sas, ta, dc, anc, ucd, ass, ans, es, e, vs, ur, taa, vr, mas, sa, q>:16 features
+P2564: <sas, ta, dc, anc, ucd, ass, ans, es, a, e, vs, vr, sa>:13 features
+P2565: <sas, ta, dc, anc, ucd, ass, ans, es, e, vs, vr, sa, q>:13 features
+P2566: <sas, ta, dc, anc, ucd, ass, ans, es, vs, vr, sa, b, s>:13 features
+P2567: <sas, ta, dc, anc, ucd, ass, ans, es, vs, vr, sa, f, s>:13 features
+P2568: <sas, ta, dc, anc, ucd, ass, ans, es, vs, ur, vr, sa, f, s>:14 features
+P2569: <sas, ta, dc, anc, ucd, ass, ans, es, a, e, vs, ur>:12 features
+P2570: <sas, ta, dc, anc, ucd, ass, ans, es, a, e, vs, ur, sa>:13 features
+P2571: <sas, ta, dc, anc, ucd, ass, ans, es, e, vs, ur, q>:12 features
+P2572: <sas, ta, dc, anc, ucd, ass, ans, es, e, vs, ur, sa, q>:13 features
+P2573: <sas, ta, dc, anc, ucd, ass, ans, es, vs, ur, b, s>:12 features
+P2574: <sas, ta, dc, anc, ucd, ass, ans, es, vs, ur, sa, b, s>:13 features
+P2575: <sas, ta, dc, anc, ucd, ass, ans, es, vs, ur, f, s>:12 features
+P2576: <sas, ta, dc, anc, ucd, ass, ans, es, vs, ur, sa, f, s>:13 features
+P2577: <sas, ta, dc, anc, ucd, ass, ans, es, vs, ur, vr, sa, b, s>:14 features
+P2578: <sas, ta, dc, anc, ucd, ass, ans, es, a, e, vs, ur, vr, sa>:14 features
+P2579: <sas, ta, dc, anc, ucd, ass, ans, es, e, vs, ur, vr, sa, q>:14 features
+P2580: <sas, ta, dc, anc, ucd, ass, ans, es, vs, ur, vr, mas, sa, b, s>:15 features
+P2581: <sas, ta, dc, anc, ucd, ass, ans, es, a, e, vs, mas, sa>:13 features
+P2582: <sas, ta, dc, anc, ucd, ass, ans, es, e, vs, mas, sa, q>:13 features
+P2583: <sas, ta, dc, anc, ucd, ass, ans, es, vs, mas, sa, b, s>:13 features
+P2584: <sas, ta, dc, anc, ucd, ass, ans, es, vs, mas, sa, f, s>:13 features
+P2585: <sas, ta, dc, anc, ucd, ass, ans, es, vs, vr, mas, sa, f, s>:14 features
+P2586: <sas, ta, dc, anc, ucd, ass, ans, es, a, e, vs, vr, mas, sa>:14 features
+P2587: <sas, ta, dc, anc, ucd, ass, ans, es, e, vs, vr, mas, sa, q>:14 features
+P2588: <sas, ta, dc, anc, ucd, ass, ans, es, vs, vr, mas, sa, b, s>:14 features
+P2589: <sas, ta, dc, anc, ucd, ass, ans, es, vs, ur, vr, mas, sa, f, s>:15 features
+P2590: <sas, ta, dc, anc, ucd, ass, ans, es, a, e, vs, ur, mas, sa>:14 features
+P2591: <sas, ta, dc, anc, ucd, ass, ans, es, e, vs, ur, mas, sa, q>:14 features
+P2592: <sas, ta, dc, anc, ucd, ass, ans, es, vs, ur, mas, sa, b, s>:14 features
+P2593: <sas, ta, dc, anc, ucd, ass, ans, es, vs, ur, mas, sa, f, s>:14 features
+P2594: <sas, ta, dc, anc, ucd, ass, ans, es, a, e, vs, ur, vr, mas, sa>:15 features
+P2595: <sas, ta, dc, anc, ucd, ass, ans, es, e, vs, ur, vr, mas, sa, q>:15 features
+P2596: <sas, ta, dc, anc, ucd, ass, ans, es, e, vs, ur, taa, mas, sa, q>:15 features
+P2597: <sas, ta, dc, anc, ucd, ass, ans, es, a, e, vs, ur, taa>:13 features
+P2598: <sas, ta, dc, anc, ucd, ass, ans, es, a, e, vs, ur, taa, sa>:14 features
+P2599: <sas, ta, dc, anc, ucd, ass, ans, es, e, vs, ur, taa, q>:13 features
+P2600: <sas, ta, dc, anc, ucd, ass, ans, es, e, vs, ur, taa, sa, q>:14 features
+P2601: <sas, ta, dc, anc, ucd, ass, ans, es, vs, ur, taa, b, s>:13 features
+P2602: <sas, ta, dc, anc, ucd, ass, ans, es, vs, ur, taa, sa, b, s>:14 features
+P2603: <sas, ta, dc, anc, ucd, ass, ans, es, vs, ur, taa, f, s>:13 features
+P2604: <sas, ta, dc, anc, ucd, ass, ans, es, vs, ur, taa, sa, f, s>:14 features
+P2605: <sas, ta, dc, anc, ucd, ass, ans, es, vs, ur, taa, vr, sa, f, s>:15 features
+P2606: <sas, ta, dc, anc, ucd, ass, ans, es, a, e, vs, ur, taa, vr, sa>:15 features
+P2607: <sas, ta, dc, anc, ucd, ass, ans, es, e, vs, ur, taa, vr, sa, q>:15 features
+P2608: <sas, ta, dc, anc, ucd, ass, ans, es, vs, ur, taa, vr, sa, b, s>:15 features
+P2609: <sas, ta, dc, anc, ucd, ass, ans, es, vs, ur, taa, vr, mas, sa, f, s>:16 features
+P2610: <sas, ta, dc, anc, ucd, ass, ans, es, a, e, vs, ur, taa, mas, sa>:15 features
+P2611: <sas, ta, dc, anc, ucd, ass, ans, es, vs, ur, taa, mas, sa, b, s>:15 features
+P2612: <sas, ta, dc, anc, ucd, ass, ans, es, vs, ur, taa, mas, sa, f, s>:15 features
+P2613: <sas, ta, dc, anc, ucd, ass, ans, es, vs, ur, taa, vr, mas, sa, b, s>:16 features
+P2614: <sas, ta, dc, anc, ucd, ass, ans, es, a, e, vs, ur, taa, vr, mas, sa>:16 features
+P2615: <sas, ta, dc, anc, ucd, ass, ans, es, vs, vc, ur, taa, vr, mas, sa, b, s>:17 features
+P2616: <sas, ta, dc, anc, ucd, ass, ans, es, a, e, vs, vc, vr, sa>:14 features
+P2617: <sas, ta, dc, anc, ucd, ass, ans, es, e, vs, vc, vr, sa, q>:14 features
+P2618: <sas, ta, dc, anc, ucd, ass, ans, es, vs, vc, vr, sa, b, s>:14 features
+P2619: <sas, ta, dc, anc, ucd, ass, ans, es, vs, vc, vr, sa, f, s>:14 features
+P2620: <sas, ta, dc, anc, ucd, ass, ans, es, vs, vc, ur, vr, sa, f, s>:15 features
+P2621: <sas, ta, dc, anc, ucd, ass, ans, es, a, e, vs, vc, ur>:13 features
+P2622: <sas, ta, dc, anc, ucd, ass, ans, es, a, e, vs, vc, ur, sa>:14 features
+P2623: <sas, ta, dc, anc, ucd, ass, ans, es, e, vs, vc, ur, q>:13 features
+P2624: <sas, ta, dc, anc, ucd, ass, ans, es, e, vs, vc, ur, sa, q>:14 features
+P2625: <sas, ta, dc, anc, ucd, ass, ans, es, vs, vc, ur, b, s>:13 features
+P2626: <sas, ta, dc, anc, ucd, ass, ans, es, vs, vc, ur, sa, b, s>:14 features
+P2627: <sas, ta, dc, anc, ucd, ass, ans, es, vs, vc, ur, f, s>:13 features
+P2628: <sas, ta, dc, anc, ucd, ass, ans, es, vs, vc, ur, sa, f, s>:14 features
+P2629: <sas, ta, dc, anc, ucd, ass, ans, es, vs, vc, ur, vr, sa, b, s>:15 features
+P2630: <sas, ta, dc, anc, ucd, ass, ans, es, a, e, vs, vc, ur, vr, sa>:15 features
+P2631: <sas, ta, dc, anc, ucd, ass, ans, es, e, vs, vc, ur, vr, sa, q>:15 features
+P2632: <sas, ta, dc, anc, ucd, ass, ans, es, vs, vc, ur, vr, mas, sa, b, s>:16 features
+P2633: <sas, ta, dc, anc, ucd, ass, ans, es, a, e, vs, vc, mas, sa>:14 features
+P2634: <sas, ta, dc, anc, ucd, ass, ans, es, e, vs, vc, mas, sa, q>:14 features
+P2635: <sas, ta, dc, anc, ucd, ass, ans, es, vs, vc, mas, sa, b, s>:14 features
+P2636: <sas, ta, dc, anc, ucd, ass, ans, es, vs, vc, mas, sa, f, s>:14 features
+P2637: <sas, ta, dc, anc, ucd, ass, ans, es, vs, vc, vr, mas, sa, f, s>:15 features
+P2638: <sas, ta, dc, anc, ucd, ass, ans, es, a, e, vs, vc, vr, mas, sa>:15 features
+P2639: <sas, ta, dc, anc, ucd, ass, ans, es, e, vs, vc, vr, mas, sa, q>:15 features
+P2640: <sas, ta, dc, anc, ucd, ass, ans, es, vs, vc, vr, mas, sa, b, s>:15 features
+P2641: <sas, ta, dc, anc, ucd, ass, ans, es, vs, vc, ur, vr, mas, sa, f, s>:16 features
+P2642: <sas, ta, dc, anc, ucd, ass, ans, es, a, e, vs, vc, ur, mas, sa>:15 features
+P2643: <sas, ta, dc, anc, ucd, ass, ans, es, e, vs, vc, ur, mas, sa, q>:15 features
+P2644: <sas, ta, dc, anc, ucd, ass, ans, es, vs, vc, ur, mas, sa, b, s>:15 features
+P2645: <sas, ta, dc, anc, ucd, ass, ans, es, vs, vc, ur, mas, sa, f, s>:15 features
+P2646: <sas, ta, dc, anc, ucd, ass, ans, es, a, e, vs, vc, ur, vr, mas, sa>:16 features
+P2647: <sas, ta, dc, anc, ucd, ass, ans, es, e, vs, vc, ur, vr, mas, sa, q>:16 features
+P2648: <sas, ta, dc, anc, ucd, ass, ans, es, e, vs, vc, ur, taa, mas, sa, q>:16 features
+P2649: <sas, ta, dc, anc, ucd, ass, ans, es, a, e, vs, vc, ur, taa>:14 features
+P2650: <sas, ta, dc, anc, ucd, ass, ans, es, a, e, vs, vc, ur, taa, sa>:15 features
+P2651: <sas, ta, dc, anc, ucd, ass, ans, es, e, vs, vc, ur, taa, q>:14 features
+P2652: <sas, ta, dc, anc, ucd, ass, ans, es, e, vs, vc, ur, taa, sa, q>:15 features
+P2653: <sas, ta, dc, anc, ucd, ass, ans, es, vs, vc, ur, taa, b, s>:14 features
+P2654: <sas, ta, dc, anc, ucd, ass, ans, es, vs, vc, ur, taa, sa, b, s>:15 features
+P2655: <sas, ta, dc, anc, ucd, ass, ans, es, vs, vc, ur, taa, f, s>:14 features
+P2656: <sas, ta, dc, anc, ucd, ass, ans, es, vs, vc, ur, taa, sa, f, s>:15 features
+P2657: <sas, ta, dc, anc, ucd, ass, ans, es, vs, vc, ur, taa, vr, sa, f, s>:16 features
+P2658: <sas, ta, dc, anc, ucd, ass, ans, es, a, e, vs, vc, ur, taa, vr, sa>:16 features
+P2659: <sas, ta, dc, anc, ucd, ass, ans, es, e, vs, vc, ur, taa, vr, sa, q>:16 features
+P2660: <sas, ta, dc, anc, ucd, ass, ans, es, vs, vc, ur, taa, vr, sa, b, s>:16 features
+P2661: <sas, ta, dc, anc, ucd, ass, ans, es, vs, vc, ur, taa, vr, mas, sa, f, s>:17 features
+P2662: <sas, ta, dc, anc, ucd, ass, ans, es, a, e, vs, vc, ur, taa, mas, sa>:16 features
+P2663: <sas, ta, dc, anc, ucd, ass, ans, es, vs, vc, ur, taa, mas, sa, b, s>:16 features
+P2664: <sas, ta, dc, anc, ucd, ass, ans, es, vs, vc, ur, taa, mas, sa, f, s>:16 features
+Total Valid Products in SPL: 2664
+Total Sampled Products: 2664
+--------------------------------------------------

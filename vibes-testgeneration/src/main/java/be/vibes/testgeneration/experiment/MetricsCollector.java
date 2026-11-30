@@ -314,7 +314,7 @@ public final class MetricsCollector {
      * ends — the difference between the two snapshots is the peak HEAP
      * occupancy attributable to the phase.
      *
-     * <p>This is the same pattern used by the user's ESG-Fx-side
+     * <p>This is the same pattern used by the ESG-Fx-side
      * {@code AbstractTestPipeline.resetPeakMemoryCounters} (see
      * {@code esg-with-feature-expressions}). The MXBean peak counter
      * survives GC events that {@code Runtime.totalMemory − freeMemory}

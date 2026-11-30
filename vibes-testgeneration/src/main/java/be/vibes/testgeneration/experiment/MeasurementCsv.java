@@ -13,7 +13,7 @@ import java.util.Locale;
  * (efficiency). One CSV per concern; each writer appends a single row per
  * call and writes the header on first call against an empty file.
  *
- * <p>The on-disk format mirrors the user's ESG-Fx-side
+ * <p>The on-disk format mirrors the ESG-Fx-side
  * {@code TestPipelineMeasurementWriter_*} writers exactly so the existing
  * Python aggregation pipeline can consume both bodies of work:
  * <ul>
@@ -228,7 +228,7 @@ public final class MeasurementCsv {
      * {@code TestExecution.executeSuite(suite, repaired)
      *        .getTotalRealTransitions()} — the strict reset-per-TestCase
      * executor's tally of non-synthetic transitions advanced before
-     * either suite end or a step-level refusal. This is the user-original
+     * either suite end or a step-level refusal. This is the original
      * RQ3 definition: "transitions actually executed" reflects the real
      * cost a tester pays running the suite, including the operational
      * loss on suites whose TCs refuse mid-walk (e.g. SCC-disconnect

@@ -1,0 +1,222 @@
+P0001: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, fip, pat, clop, CT>:30 features
+P0002: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, fip, pat, clop, CT>:30 features
+P0003: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, fip, pat, clop, CT>:31 features
+P0004: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MGR, wst, layg, layt, vi, sp, as, iar, tr, tl, bl, br, fnav, pat, clop, CT>:29 features
+P0005: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, CTR, wst, layg, layt, vi, sp, as, iar, tr, tl, bl, br, fnav, pat, clop, CT>:29 features
+P0006: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, CTR, wst, layg, layt, vi, sp, as, iar, tr, tl, bl, br, fnav, pat, clop, CT>:29 features
+P0007: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, CTR, wst, layg, layt, vi, sp, as, iar, tr, tl, bl, br, fnav, pat, clop, CT>:30 features
+P0008: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MRR, wst, layg, layt, vi, sp, as, iar, tr, tl, bl, br, fnav, pat, clop, CT>:29 features
+P0009: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MRR, wst, layg, layt, vi, sp, as, iar, tr, tl, bl, br, fnav, pat, clop, CT>:29 features
+P0010: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MRR, wst, layg, layt, vi, sp, as, iar, tr, tl, bl, br, fnav, pat, clop, CT>:30 features
+P0011: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, wst, layg, layt, vi, sp, as, iar, tr, tl, bl, br, fnav, pat, clop, MIR, CT>:29 features
+P0012: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, wst, layg, layt, vi, sp, as, iar, tr, tl, bl, br, fnav, pat, clop, MIR, CT>:29 features
+P0013: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, wst, layg, layt, vi, sp, as, iar, tr, tl, bl, br, fnav, pat, clop, MIR, CT>:30 features
+P0014: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MGR, wst, layg, layt, vi, sp, as, iar, tr, tl, bl, br, fnav, pat, clop, CT>:30 features
+P0015: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MGR, wst, layg, layt, vi, sp, as, iar, tr, tl, bl, br, fnav, pat, clop, CT>:29 features
+P0016: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, CRR, wst, layg, layt, vi, sp, as, iar, tr, tl, bl, br, fnav, pat, clop, CT>:29 features
+P0017: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, CRR, wst, layg, layt, vi, sp, as, iar, tr, tl, bl, br, fnav, pat, clop, CT>:29 features
+P0018: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, CRR, wst, layg, layt, vi, sp, as, iar, tr, tl, bl, br, fnav, pat, clop, CT>:30 features
+P0019: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, PETR, wst, layg, layt, vi, sp, as, iar, tr, tl, bl, br, fnav, pat, clop, CT>:29 features
+P0020: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, PETR, wst, layg, layt, vi, sp, as, iar, tr, tl, bl, br, fnav, pat, clop, CT>:29 features
+P0021: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, PETR, wst, layg, layt, vi, sp, as, iar, tr, tl, bl, br, fnav, pat, clop, CT>:30 features
+P0022: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, SPECTR, wst, layg, layt, vi, sp, as, iar, tr, tl, bl, br, fnav, pat, clop, CT>:29 features
+P0023: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, SPECTR, wst, layg, layt, vi, sp, as, iar, tr, tl, bl, br, fnav, pat, clop, CT>:29 features
+P0024: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, SPECTR, wst, layg, layt, vi, sp, as, iar, tr, tl, bl, br, fnav, pat, clop, CT>:30 features
+P0025: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, RFXAR, wst, layg, layt, vi, sp, as, iar, tr, tl, bl, br, fnav, pat, clop, CT>:29 features
+P0026: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, RFXAR, wst, layg, layt, vi, sp, as, iar, tr, tl, bl, br, fnav, pat, clop, CT>:29 features
+P0027: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, RFXAR, wst, layg, layt, vi, sp, as, iar, tr, tl, bl, br, fnav, pat, clop, CT>:30 features
+P0028: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, USR, wst, layg, layt, vi, sp, as, iar, tr, tl, bl, br, fnav, pat, clop, CT>:29 features
+P0029: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, USR, wst, layg, layt, vi, sp, as, iar, tr, tl, bl, br, fnav, pat, clop, CT>:29 features
+P0030: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, USR, wst, layg, layt, vi, sp, as, iar, tr, tl, bl, br, fnav, pat, clop, CT>:30 features
+P0031: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, fip, pat, clop, CT>:31 features
+P0032: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, fip, pat, clop, CT>:31 features
+P0033: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, fip, pat, clop, CT>:32 features
+P0034: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, fip, pat, clop, CT>:32 features
+P0035: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, fip, pat, clop, CT>:31 features
+P0036: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, fip, pat, clop, CT>:31 features
+P0037: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, fip, pat, clop, CT>:32 features
+P0038: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, fip, pat, clop, CT>:33 features
+P0039: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, fip, pat, clop, CT>:32 features
+P0040: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, ct, fip, pat, clop, CT>:33 features
+P0041: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, ct, fip, pat, clop, CT>:31 features
+P0042: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, ct, fip, pat, clop, CT>:31 features
+P0043: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, ct, fip, pat, clop, CT>:32 features
+P0044: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, ct, fip, pat, clop, CT>:32 features
+P0045: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, ct, fip, pat, clop, CT>:32 features
+P0046: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, ct, fip, pat, clop, CT>:33 features
+P0047: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, ct, fip, pat, clop, CT>:34 features
+P0048: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, ct, fip, pat, clop, CT>:32 features
+P0049: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, ct, fip, pat, clop, CT>:32 features
+P0050: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, ct, fip, pat, clop, CT>:33 features
+P0051: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, ct, fip, pat, clop, CT>:33 features
+P0052: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, ct, le, fip, pat, clop, CT>:34 features
+P0053: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, le, fip, pat, clop, CT>:31 features
+P0054: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, le, fip, pat, clop, CT>:31 features
+P0055: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, le, fip, pat, clop, CT>:32 features
+P0056: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, le, fip, pat, clop, CT>:32 features
+P0057: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, le, fip, pat, clop, CT>:32 features
+P0058: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, le, fip, pat, clop, CT>:33 features
+P0059: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, le, fip, pat, clop, CT>:33 features
+P0060: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, le, fip, pat, clop, CT>:32 features
+P0061: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, le, fip, pat, clop, CT>:32 features
+P0062: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, le, fip, pat, clop, CT>:33 features
+P0063: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, le, fip, pat, clop, CT>:34 features
+P0064: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, le, fip, pat, clop, CT>:33 features
+P0065: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, ct, le, fip, pat, clop, CT>:34 features
+P0066: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, ct, le, fip, pat, clop, CT>:32 features
+P0067: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, ct, le, fip, pat, clop, CT>:32 features
+P0068: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, ct, le, fip, pat, clop, CT>:33 features
+P0069: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, ct, le, fip, pat, clop, CT>:33 features
+P0070: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, ct, le, fip, pat, clop, CT>:33 features
+P0071: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, ct, le, fip, pat, clop, CT>:34 features
+P0072: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, ct, le, fip, pat, clop, CT>:35 features
+P0073: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, ct, le, fip, pat, clop, CT>:33 features
+P0074: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, ct, le, fip, pat, clop, CT>:33 features
+P0075: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, ct, le, fip, pat, clop, CT>:34 features
+P0076: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, ct, mrca, le, fip, pat, clop, CT, MR>:36 features
+P0077: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, mrca, fip, pat, clop, MR>:31 features
+P0078: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, mrca, fip, pat, clop, MR>:31 features
+P0079: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, mrca, fip, pat, clop, MR>:32 features
+P0080: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, mrca, fip, pat, clop, MR>:32 features
+P0081: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, mrca, fip, pat, clop, MR>:32 features
+P0082: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, mrca, fip, pat, clop, MR>:33 features
+P0083: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, mrca, mrco, fip, pat, clop, MR>:33 features
+P0084: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, mrco, fip, pat, clop, MR>:31 features
+P0085: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, mrco, fip, pat, clop, MR>:31 features
+P0086: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, mrco, fip, pat, clop, MR>:32 features
+P0087: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, mrco, fip, pat, clop, MR>:32 features
+P0088: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, mrco, fip, pat, clop, MR>:32 features
+P0089: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, mrco, fip, pat, clop, MR>:33 features
+P0090: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, mrca, mrco, fip, pat, clop, MR>:34 features
+P0091: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, mrca, mrco, fip, pat, clop, MR>:32 features
+P0092: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, mrca, mrco, fip, pat, clop, MR>:32 features
+P0093: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, mrca, mrco, fip, pat, clop, MR>:33 features
+P0094: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, mrca, mrco, fip, pat, clop, MR>:33 features
+P0095: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, mrca, le, mrco, fip, pat, clop, CT, MR>:35 features
+P0096: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, mrca, fip, pat, clop, CT, MR>:33 features
+P0097: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, mrca, fip, pat, clop, CT, MR>:33 features
+P0098: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, mrca, fip, pat, clop, CT, MR>:34 features
+P0099: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, mrca, fip, pat, clop, CT, MR>:34 features
+P0100: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, mrca, fip, pat, clop, CT, MR>:34 features
+P0101: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, mrca, fip, pat, clop, CT, MR>:35 features
+P0102: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, ct, mrca, fip, pat, clop, CT, MR>:35 features
+P0103: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, ct, mrca, fip, pat, clop, CT, MR>:33 features
+P0104: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, ct, mrca, fip, pat, clop, CT, MR>:33 features
+P0105: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, ct, mrca, fip, pat, clop, CT, MR>:34 features
+P0106: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, ct, mrca, fip, pat, clop, CT, MR>:34 features
+P0107: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, ct, mrca, fip, pat, clop, CT, MR>:34 features
+P0108: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, ct, mrca, fip, pat, clop, CT, MR>:35 features
+P0109: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, ct, mrca, fip, pat, clop, CT, MR>:36 features
+P0110: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, ct, mrca, fip, pat, clop, CT, MR>:34 features
+P0111: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, ct, mrca, fip, pat, clop, CT, MR>:34 features
+P0112: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, ct, mrca, fip, pat, clop, CT, MR>:35 features
+P0113: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, ct, mrca, fip, pat, clop, CT, MR>:35 features
+P0114: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, ct, mrca, mrco, fip, pat, clop, CT, MR>:36 features
+P0115: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, mrco, fip, pat, clop, CT, MR>:33 features
+P0116: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, mrco, fip, pat, clop, CT, MR>:33 features
+P0117: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, mrco, fip, pat, clop, CT, MR>:34 features
+P0118: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, mrco, fip, pat, clop, CT, MR>:34 features
+P0119: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, mrco, fip, pat, clop, CT, MR>:34 features
+P0120: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, mrco, fip, pat, clop, CT, MR>:35 features
+P0121: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, ct, mrco, fip, pat, clop, CT, MR>:35 features
+P0122: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, ct, mrco, fip, pat, clop, CT, MR>:33 features
+P0123: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, ct, mrco, fip, pat, clop, CT, MR>:33 features
+P0124: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, ct, mrco, fip, pat, clop, CT, MR>:34 features
+P0125: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, ct, mrco, fip, pat, clop, CT, MR>:34 features
+P0126: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, ct, mrco, fip, pat, clop, CT, MR>:34 features
+P0127: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, ct, mrco, fip, pat, clop, CT, MR>:35 features
+P0128: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, ct, mrco, fip, pat, clop, CT, MR>:36 features
+P0129: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, ct, mrco, fip, pat, clop, CT, MR>:34 features
+P0130: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, ct, mrco, fip, pat, clop, CT, MR>:34 features
+P0131: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, ct, mrco, fip, pat, clop, CT, MR>:35 features
+P0132: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, ct, mrco, fip, pat, clop, CT, MR>:35 features
+P0133: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, mrca, mrco, fip, pat, clop, CT, MR>:35 features
+P0134: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, mrca, mrco, fip, pat, clop, CT, MR>:34 features
+P0135: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, mrca, mrco, fip, pat, clop, CT, MR>:34 features
+P0136: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, mrca, mrco, fip, pat, clop, CT, MR>:35 features
+P0137: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, mrca, mrco, fip, pat, clop, CT, MR>:35 features
+P0138: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, mrca, mrco, fip, pat, clop, CT, MR>:36 features
+P0139: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, ct, mrca, mrco, fip, pat, clop, CT, MR>:36 features
+P0140: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, ct, mrca, mrco, fip, pat, clop, CT, MR>:34 features
+P0141: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, ct, mrca, mrco, fip, pat, clop, CT, MR>:34 features
+P0142: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, ct, mrca, mrco, fip, pat, clop, CT, MR>:35 features
+P0143: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, ct, mrca, mrco, fip, pat, clop, CT, MR>:35 features
+P0144: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, ct, mrca, mrco, fip, pat, clop, CT, MR>:35 features
+P0145: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, ct, mrca, mrco, fip, pat, clop, CT, MR>:36 features
+P0146: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, ct, mrca, mrco, fip, pat, clop, CT, MR>:37 features
+P0147: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, ct, mrca, mrco, fip, pat, clop, CT, MR>:35 features
+P0148: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, ct, mrca, mrco, fip, pat, clop, CT, MR>:35 features
+P0149: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, ct, mrca, mrco, fip, pat, clop, CT, MR>:36 features
+P0150: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, ct, mrca, le, mrco, fip, pat, clop, CT, MR>:37 features
+P0151: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, mrca, le, fip, pat, clop, CT, MR>:33 features
+P0152: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, mrca, le, fip, pat, clop, CT, MR>:33 features
+P0153: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, mrca, le, fip, pat, clop, CT, MR>:34 features
+P0154: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, mrca, le, fip, pat, clop, CT, MR>:34 features
+P0155: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, mrca, le, fip, pat, clop, CT, MR>:34 features
+P0156: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, mrca, le, fip, pat, clop, CT, MR>:35 features
+P0157: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, mrca, le, fip, pat, clop, CT, MR>:35 features
+P0158: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, mrca, le, fip, pat, clop, CT, MR>:34 features
+P0159: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, mrca, le, fip, pat, clop, CT, MR>:34 features
+P0160: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, mrca, le, fip, pat, clop, CT, MR>:35 features
+P0161: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, mrca, le, fip, pat, clop, CT, MR>:36 features
+P0162: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, mrca, le, fip, pat, clop, CT, MR>:35 features
+P0163: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, ct, mrca, le, fip, pat, clop, CT, MR>:36 features
+P0164: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, ct, mrca, le, fip, pat, clop, CT, MR>:34 features
+P0165: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, ct, mrca, le, fip, pat, clop, CT, MR>:34 features
+P0166: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, ct, mrca, le, fip, pat, clop, CT, MR>:35 features
+P0167: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, ct, mrca, le, fip, pat, clop, CT, MR>:35 features
+P0168: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, ct, mrca, le, fip, pat, clop, CT, MR>:35 features
+P0169: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, ct, mrca, le, fip, pat, clop, CT, MR>:36 features
+P0170: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, ct, mrca, le, fip, pat, clop, CT, MR>:37 features
+P0171: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, ct, mrca, le, fip, pat, clop, CT, MR>:35 features
+P0172: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, ct, mrca, le, fip, pat, clop, CT, MR>:35 features
+P0173: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, ct, mrca, le, fip, pat, clop, CT, MR>:36 features
+P0174: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, ct, le, mrco, fip, pat, clop, CT, MR>:36 features
+P0175: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, le, mrco, fip, pat, clop, CT, MR>:33 features
+P0176: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, le, mrco, fip, pat, clop, CT, MR>:33 features
+P0177: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, le, mrco, fip, pat, clop, CT, MR>:34 features
+P0178: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, le, mrco, fip, pat, clop, CT, MR>:34 features
+P0179: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, le, mrco, fip, pat, clop, CT, MR>:34 features
+P0180: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, le, mrco, fip, pat, clop, CT, MR>:35 features
+P0181: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, le, mrco, fip, pat, clop, CT, MR>:35 features
+P0182: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, le, mrco, fip, pat, clop, CT, MR>:34 features
+P0183: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, le, mrco, fip, pat, clop, CT, MR>:34 features
+P0184: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, le, mrco, fip, pat, clop, CT, MR>:35 features
+P0185: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, le, mrco, fip, pat, clop, CT, MR>:36 features
+P0186: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, le, mrco, fip, pat, clop, CT, MR>:35 features
+P0187: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, ct, le, mrco, fip, pat, clop, CT, MR>:36 features
+P0188: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, ct, le, mrco, fip, pat, clop, CT, MR>:34 features
+P0189: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, ct, le, mrco, fip, pat, clop, CT, MR>:34 features
+P0190: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, ct, le, mrco, fip, pat, clop, CT, MR>:35 features
+P0191: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, ct, le, mrco, fip, pat, clop, CT, MR>:35 features
+P0192: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, ct, le, mrco, fip, pat, clop, CT, MR>:35 features
+P0193: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, ct, le, mrco, fip, pat, clop, CT, MR>:36 features
+P0194: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, ct, le, mrco, fip, pat, clop, CT, MR>:37 features
+P0195: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, ct, le, mrco, fip, pat, clop, CT, MR>:35 features
+P0196: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, ct, le, mrco, fip, pat, clop, CT, MR>:35 features
+P0197: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, ct, le, mrco, fip, pat, clop, CT, MR>:36 features
+P0198: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, ct, mrca, le, mrco, fip, pat, clop, CT, MR>:36 features
+P0199: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, mrca, le, mrco, fip, pat, clop, CT, MR>:34 features
+P0200: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, mrca, le, mrco, fip, pat, clop, CT, MR>:34 features
+P0201: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, mrca, le, mrco, fip, pat, clop, CT, MR>:35 features
+P0202: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, mrca, le, mrco, fip, pat, clop, CT, MR>:35 features
+P0203: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, mrca, le, mrco, fip, pat, clop, CT, MR>:36 features
+P0204: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, mrca, le, mrco, fip, pat, clop, CT, MR>:36 features
+P0205: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, mrca, le, mrco, fip, pat, clop, CT, MR>:35 features
+P0206: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, mrca, le, mrco, fip, pat, clop, CT, MR>:35 features
+P0207: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, mrca, le, mrco, fip, pat, clop, CT, MR>:36 features
+P0208: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, mrca, le, mrco, fip, pat, clop, CT, MR>:37 features
+P0209: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, mrca, le, mrco, fip, pat, clop, CT, MR>:36 features
+P0210: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, ct, mrca, le, mrco, fip, pat, clop, CT, MR>:37 features
+P0211: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, ct, mrca, le, mrco, fip, pat, clop, CT, MR>:35 features
+P0212: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, ct, mrca, le, mrco, fip, pat, clop, CT, MR>:35 features
+P0213: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, ct, mrca, le, mrco, fip, pat, clop, CT, MR>:36 features
+P0214: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, ct, mrca, le, mrco, fip, pat, clop, CT, MR>:36 features
+P0215: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, ct, mrca, le, mrco, fip, pat, clop, CT, MR>:37 features
+P0216: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, dv, hi, ct, mrca, le, mrco, fip, pat, clop, CT, MR>:38 features
+P0217: <sso, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, ct, mrca, le, mrco, fip, pat, clop, CT, MR>:36 features
+P0218: <cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, ct, mrca, le, mrco, fip, pat, clop, CT, MR>:36 features
+P0219: <sso, cli, ser, ab, sa, rel, mfa, wlb, swl, srl, inl, tob, wfl, pb, MMR, vip, layg, vi, sp, as, ftp, tog, iar, tr, tl, bl, br, hi, ct, mrca, le, mrco, fip, pat, clop, CT, MR>:37 features
+Total Valid Products in SPL: 219
+Total Sampled Products: 219
+--------------------------------------------------

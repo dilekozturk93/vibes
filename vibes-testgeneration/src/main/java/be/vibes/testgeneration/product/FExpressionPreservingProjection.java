@@ -31,7 +31,7 @@ import static com.google.common.base.Preconditions.checkNotNull;
  * <p>Rationale (see the approved plan, "Preserving feature expressions in
  * projection"):
  * <ul>
- *   <li>Thesis-level coherence with the user's ESG-Fx work, which adopts
+ *   <li>Thesis-level coherence with the ESG-Fx work, which adopts
  *       the same convention.</li>
  *   <li>A uniform graph representation (annotated FTS) at both abstraction
  *       levels, so a single algorithm pipeline runs on both.</li>

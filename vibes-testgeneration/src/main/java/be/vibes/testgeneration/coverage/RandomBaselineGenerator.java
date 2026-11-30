@@ -26,7 +26,7 @@ import static com.google.common.base.Preconditions.checkNotNull;
  * no coverage goal); the suite stops when its cumulative real-action
  * count meets the supplied action budget.
  *
- * <p>Key design points — agreed with the user, do NOT alter in-place:
+ * <p>Key design points — fixed for this study:
  *
  * <ul>
  *   <li><strong>Cut-and-include semantics.</strong> When an in-flight
@@ -57,7 +57,7 @@ import static com.google.common.base.Preconditions.checkNotNull;
  *
  *   <li><strong>Aborted-walk counter.</strong> The result records how
  *       many walks were truncated at the step ceiling (analogous to the
- *       user's ESG-Fx-side "Safety Limit Hit Count" telemetry).</li>
+ *       ESG-Fx-side "Safety Limit Hit Count" telemetry).</li>
  * </ul>
  *
  * <p>The supplied seed is forwarded directly to a fresh {@link Random}
@@ -173,6 +173,20 @@ public final class RandomBaselineGenerator {
      */
     public static Result generate(TransitionSystem ts, String idPrefix,
                                   int actionBudget, int maxStepsPerCase, long seed) {
+        return generate(ts, idPrefix, actionBudget, maxStepsPerCase, seed, false);
+    }
+
+    /**
+     * As {@link #generate(TransitionSystem, String, int, int, long)}; with
+     * {@code budgetInRealSteps} the budget is counted in the steps a test framework takes,
+     * that is, without the synthetic {@code __end__} transitions back to the initial state.
+     * The budgets are the step counts of the product-level suites, which do not count these
+     * transitions either; counting them here gives the random suite fewer steps than its
+     * budget on the models that have them.
+     */
+    public static Result generate(TransitionSystem ts, String idPrefix,
+                                  int actionBudget, int maxStepsPerCase, long seed,
+                                  boolean budgetInRealSteps) {
         checkNotNull(ts, "TransitionSystem may not be null");
         checkNotNull(idPrefix, "ID prefix may not be null");
         checkArgument(actionBudget > 0, "actionBudget must be > 0; got %s", actionBudget);
@@ -210,7 +224,7 @@ public final class RandomBaselineGenerator {
                 abortedWalks++;
             }
             suite.add(walk.testCase);
-            totalRealActions += walk.stepCount;
+            totalRealActions += budgetInRealSteps ? realSteps(walk.testCase) : walk.stepCount;
         }
         LOG.info("RandomBaselineGenerator[{}|seed={}]: budget={}, maxStepsPerCase={}, "
                         + "produced {} test case(s) ({} aborted, {} dropouts), {} total actions",
@@ -270,6 +284,16 @@ public final class RandomBaselineGenerator {
             return new WalkResult(null, 0, false);
         }
         return new WalkResult(tc, steps, aborted);
+    }
+
+    private static int realSteps(TestCase testCase) {
+        int n = 0;
+        for (Transition t : testCase) {
+            if (!t.getAction().getName().startsWith("__end__")) {
+                n++;
+            }
+        }
+        return n;
     }
 
     /** Snapshot of outgoing transitions from {@code state} as a list. */

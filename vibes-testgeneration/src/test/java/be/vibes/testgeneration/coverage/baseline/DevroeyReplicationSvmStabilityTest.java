@@ -19,7 +19,7 @@ import java.util.List;
 import java.util.Map;
 
 /**
- * Step 2 of the user's Devroey-replication audit: run AllStatesGenerator
+ * Step 2 of the Devroey-replication audit: run AllStatesGenerator
  * 10 times on the same casestudies SVM model and check whether the result
  * is stable (deterministic) or varies (non-deterministic). If it is
  * stable but != 5, the 3-vs-5 difference is a deterministic property of

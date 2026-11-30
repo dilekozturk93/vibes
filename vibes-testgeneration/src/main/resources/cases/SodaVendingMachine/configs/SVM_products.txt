@@ -1,0 +1,15 @@
+P0001: <s>:1 features
+P0002: <t>:1 features
+P0003: <s, t>:2 features
+P0004: <f, t>:2 features
+P0005: <s, f>:2 features
+P0006: <s, f, t>:3 features
+P0007: <f, c, t>:3 features
+P0008: <s, c>:2 features
+P0009: <c, t>:2 features
+P0010: <s, c, t>:3 features
+P0011: <s, f, c, t>:4 features
+P0012: <s, f, c>:3 features
+Total Valid Products in SPL: 12
+Total Sampled Products: 12
+--------------------------------------------------

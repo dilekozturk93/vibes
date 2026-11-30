@@ -1,0 +1,403 @@
+P001: <T, C, 5Y, UR, S5, FSD, WS, MS, AW, CI, AWD, Ca, AD, S>:14 features
+P002: <T, C, 5Y, QS, FSD, MC, AWL, ACT, MX, CI, PD, S6, TuW, YS, TP, Ca, AD, S>:18 features
+P003: <T, F, SB, S5, AWL, WS, MX, CW, CI, AWD, TP, Ca, AD, S>:14 features
+P004: <T, F, SG, ABI, FSD, AWL, CC, ACT, MX, CW, AWD, S7, YS, TP, Ca, AD, S>:17 features
+P005: <T, C, UR, BWI, S5, FSD, MC, AWL, WS, MX, CW, AWD, TP, Ca, AD, S>:16 features
+P006: <T, F, UR, S5, FSD, SS, DAP, WS, MS, TeW, CI, PD, Ca, AD, S>:15 features
+P007: <T, L, Mo, QS, ABI, S5, DAP, WS, MS, AW, AWD, Ca, AD, S>:14 features
+P008: <T, F, Mo, DBM, S5, FSD, AWL, SS, WS, MS, TeW, CI, PD, Ca, AD, S>:16 features
+P009: <T, C, PWh, S5, FSD, MC, RR, DAP, WS, MS, TeW, CI, PD, Ca, AD, S>:16 features
+P010: <T, F, Mo, UR, FSD, CC, WS, MX, CW, CI, PD, S6, TP, Ca, AD, S>:16 features
+P011: <T, F, SB, BWI, S5, FSD, HC, AWL, WS, MX, AWD, TuW, TP, Ca, AD, S>:16 features
+P012: <T, L, Mo, LRAWD, SG, BWI, FSD, AWL, SS, WS, MY, GW, S7, Ca, AD, S>:16 features
+P013: <T, F, Mo, SG, MC, AWL, CC, DAP, WS, MX, CW, CI, PD, S6, TP, Ca, AD, S>:18 features
+P014: <T, F, UR, BWI, FSD, HC, CC, DAP, MX, AWD, S6, TuW, YS, TP, Ca, AD, S>:17 features
+P015: <T, M3, F, RWD, DBM, NW, BWI, S5, FSD, CCT, WS, Ca, AD, S>:14 features
+P016: <T, L, Mo, PWh, S5, HC, MC, AWL, DAP, WS, MS, AW, CI, PD, Ca, AD, S>:17 features
+P017: <T, C, 5Y, DBM, ABI, FSD, ACT, MX, PD, S6, TuW, YS, TP, Ca, AD, S>:16 features
+P018: <T, C, 5Y, PWh, BWI, FSD, HC, AWL, CC, ACT, DAP, WS, MX, CW, PD, S6, TP, Ca, AD, S>:20 features
+P019: <T, L, Mo, SB, S5, FSD, MC, RR, SS, DAP, WS, MS, TeW, CI, AWD, Ca, AD, S>:18 features
+P020: <T, C, SB, FSD, AWL, MX, CW, CI, AWD, S7, YS, TP, Ca, AD, S>:15 features
+P021: <T, F, LRRWD, UR, BWI, S5, HC, MC, WS, MY, GW, TP, Ca, AD, S>:15 features
+P022: <T, L, PWh, BWI, S5, HC, MC, AWL, WS, MX, CW, AWD, TP, Ca, AD, S>:16 features
+P023: <T, F, DBM, FSD, MC, MX, CW, CI, AWD, S7, YS, TP, Ca, AD, S>:15 features
+P024: <T, C, UR, FSD, HC, MC, AWL, CC, ACT, DAP, MX, CW, CI, AWD, S6, YS, TP, Ca, AD, S>:20 features
+P025: <T, F, Mo, QS, HC, AWL, DAP, MX, CI, PD, S6, TuW, YS, TP, Ca, AD, S>:17 features
+P026: <T, L, SB, BWI, HC, ACT, MX, AWD, S7, TuW, YS, TP, Ca, AD, S>:15 features
+P027: <T, C, 5Y, LRAWD, SG, ABI, FSD, HC, SS, WS, MY, GW, S7, TP, Ca, AD, S>:17 features
+P028: <T, C, 5Y, SG, ABI, MC, AWL, CC, ACT, DAP, MX, CW, PD, S6, YS, TP, Ca, AD, S>:19 features
+P029: <T, C, LRAWD, SB, BWI, FSD, HC, MC, AWL, WS, MY, GW, S7, Ca, AD, S>:16 features
+P030: <T, L, Mo, LRAWD, PWh, ABI, S5, HC, MC, AWL, WS, MY, GW, Ca, AD, S>:16 features
+P031: <T, C, 5Y, LRAWD, SB, ABI, MC, CCT, WS, MY, GW, S7, TP, Ca, AD, S>:16 features
+P032: <T, F, Mo, UR, ABI, FSD, HC, MC, AWL, CC, ACT, DAP, WS, MX, AWD, S6, TuW, TP, Ca, AD, S>:21 features
+P033: <T, C, 5Y, PWh, S5, AWL, SS, DAP, WS, MS, TeW, CI, AWD, Ca, AD, S>:16 features
+P034: <T, F, LRRWD, UR, ABI, S5, AWL, WS, MY, GW, TP, Ca, AD, S>:14 features
+P035: <T, M3, F, Mo, PAWD, QS, WW, ABI, S5, FSD, HC, RR, WS, Ca, AD, S>:16 features
+P036: <T, L, Mo, LRAWD, DBM, ABI, S5, FSD, CCT, WS, MY, IW, TP, Ca, AD, S>:16 features
+P037: <T, C, QS, HC, MC, CC, ACT, WS, MX, CW, CI, AWD, S7, TP, Ca, AD, S>:17 features
+P038: <T, F, SG, ABI, HC, MC, AWL, ACT, DAP, WS, MX, PD, S6, TuW, TP, Ca, AD, S>:18 features
+P039: <T, L, SG, ABI, FSD, HC, MC, CC, ACT, DAP, MX, CW, AWD, S6, YS, TP, Ca, AD, S>:19 features
+P040: <T, F, Mo, SG, ABI, FSD, MC, AWL, CC, MX, AWD, S7, TuW, YS, TP, Ca, AD, S>:18 features
+P041: <T, C, SG, S5, HC, DAP, MS, AW, CI, AWD, YS, Ca, AD, S>:14 features
+P042: <T, L, LRAWD, QS, ABI, S5, FSD, HC, WS, MY, GW, TP, Ca, AD, S>:15 features
+P043: <T, C, 5Y, QS, BWI, S5, HC, AWL, MX, CW, AWD, YS, TP, Ca, AD, S>:16 features
+P044: <T, C, 5Y, UR, BWI, S5, HC, MC, RR, DAP, WS, MS, AW, PD, Ca, AD, S>:17 features
+P045: <T, C, DBM, ABI, MC, AWL, CC, ACT, MX, CW, AWD, S6, YS, TP, Ca, AD, S>:17 features
+P046: <T, C, SB, BWI, S5, MC, AWL, MX, CW, AWD, YS, TP, Ca, AD, S>:15 features
+P047: <T, C, PWh, ABI, S5, MC, SS, MS, TeW, AWD, YS, Ca, AD, S>:14 features
+P048: <T, L, LRAWD, DBM, BWI, S5, FSD, MC, CCT, AWL, WS, MY, IW, TP, Ca, AD, S>:17 features
+P049: <T, F, Mo, SB, S5, FSD, MC, AWL, SS, DAP, WS, MS, TeW, CI, AWD, Ca, AD, S>:18 features
+P050: <T, C, SG, S5, HC, MC, RR, MS, AW, CI, AWD, YS, Ca, AD, S>:15 features
+P051: <T, L, SB, ABI, HC, MC, WS, MX, AWD, S7, TuW, TP, Ca, AD, S>:15 features
+P052: <T, M3, F, Mo, LRRWD, PWh, PW, ABI, S5, RR, WS, Ca, AD, S>:14 features
+P053: <T, F, Mo, QS, BWI, S5, FSD, HC, DAP, WS, MS, AW, AWD, Ca, AD, S>:16 features
+P054: <T, L, SB, FSD, HC, AWL, CC, WS, MX, CW, CI, PD, S6, TP, Ca, AD, S>:17 features
+P055: <T, C, 5Y, DBM, BWI, HC, ACT, DAP, WS, MX, CW, AWD, S6, TP, Ca, AD, S>:17 features
+P056: <T, M3, L, RWD, PWh, NW, BWI, S5, HC, MC, AWL, RR, WS, Ca, AD, S>:16 features
+P057: <T, L, LRAWD, SG, ABI, S5, FSD, HC, CCT, WS, MY, IW, TP, Ca, AD, S>:16 features
+P058: <T, C, SB, BWI, AWL, ACT, MX, CW, AWD, S6, YS, TP, Ca, AD, S>:15 features
+P059: <T, F, PWh, BWI, S5, HC, AWL, MX, AWD, TuW, YS, TP, Ca, AD, S>:15 features
+P060: <T, C, 5Y, SG, ABI, S5, HC, MC, AWL, RR, SS, DAP, WS, MS, TeW, PD, Ca, AD, S>:19 features
+P061: <T, M3, L, Mo, RWD, SB, NW, ABI, S5, FSD, CCT, WS, Ca, AD, S>:15 features
+P062: <T, C, 5Y, PWh, ABI, HC, MC, AWL, CC, DAP, MX, CW, PD, S6, YS, TP, Ca, AD, S>:19 features
+P063: <T, F, Mo, UR, S5, SS, DAP, WS, MS, AW, CI, AWD, Ca, AD, S>:15 features
+P064: <T, C, QS, BWI, MC, CC, DAP, MX, CW, AWD, S7, YS, TP, Ca, AD, S>:16 features
+P065: <T, C, LRRWD, DBM, BWI, S5, MC, SS, WS, MY, IW, Ca, AD, S>:14 features
+P066: <T, F, Mo, SB, ABI, FSD, HC, MC, MX, CW, AWD, S6, YS, TP, Ca, AD, S>:17 features
+P067: <T, F, SB, BWI, HC, AWL, ACT, MX, CW, AWD, S7, YS, TP, Ca, AD, S>:16 features
+P068: <T, F, DBM, MC, AWL, CC, DAP, MX, CI, AWD, S6, TuW, YS, TP, Ca, AD, S>:17 features
+P069: <T, C, SG, HC, MC, CC, WS, MX, CW, CI, AWD, S6, TP, Ca, AD, S>:16 features
+P070: <T, F, UR, ABI, S5, FSD, HC, MC, CC, ACT, DAP, WS, MX, CW, AWD, TP, Ca, AD, S>:19 features
+P071: <T, F, Mo, SG, ABI, S5, FSD, MC, AWL, MS, TeW, PD, YS, Ca, AD, S>:16 features
+P072: <T, F, Mo, SG, S5, MC, AWL, DAP, MS, AW, CI, AWD, YS, Ca, AD, S>:16 features
+P073: <T, F, Mo, UR, BWI, MC, AWL, CC, DAP, MX, AWD, S7, TuW, YS, TP, Ca, AD, S>:18 features
+P074: <T, L, Mo, SG, HC, MC, MX, CW, CI, PD, S6, YS, TP, Ca, AD, S>:16 features
+P075: <T, L, SG, S5, AWL, SS, WS, MS, AW, CI, PD, Ca, AD, S>:14 features
+P076: <T, L, PWh, ABI, S5, FSD, HC, MC, SS, DAP, WS, MS, TeW, AWD, Ca, AD, S>:17 features
+P077: <T, F, LRAWD, UR, BWI, FSD, WS, MY, GW, S7, TP, Ca, AD, S>:14 features
+P078: <T, C, 5Y, LRAWD, SB, BWI, S5, FSD, HC, CCT, AWL, SS, WS, MY, IW, Ca, AD, S>:18 features
+P079: <T, M3, C, LRAWD, SG, NW, BWI, S5, FSD, MC, AWL, RR, WS, Ca, AD, S>:16 features
+P080: <T, C, SB, BWI, HC, AWL, CC, MX, AWD, S6, TuW, YS, TP, Ca, AD, S>:16 features
+P081: <T, F, UR, ABI, HC, MC, MX, PD, S6, TuW, YS, TP, Ca, AD, S>:15 features
+P082: <T, F, QS, BWI, MC, AWL, ACT, DAP, MX, CW, AWD, S7, YS, TP, Ca, AD, S>:17 features
+P083: <T, C, 5Y, PWh, BWI, FSD, HC, CC, ACT, MX, CW, PD, S6, YS, TP, Ca, AD, S>:18 features
+P084: <T, F, UR, BWI, S5, FSD, MC, AWL, ACT, MX, CW, AWD, YS, TP, Ca, AD, S>:17 features
+P085: <T, C, 5Y, QS, ABI, S5, HC, AWL, CC, MX, AWD, TuW, YS, TP, Ca, AD, S>:17 features
+P086: <T, F, Mo, SB, FSD, HC, MC, AWL, WS, MX, CW, CI, AWD, S7, TP, Ca, AD, S>:18 features
+P087: <T, C, 5Y, QS, BWI, S5, AWL, WS, MS, AW, PD, Ca, AD, S>:14 features
+P088: <T, L, LRAWD, SB, BWI, S5, FSD, AWL, SS, WS, MY, IW, Ca, AD, S>:15 features
+P089: <T, C, 5Y, SB, BWI, FSD, HC, CC, WS, MX, CW, AWD, S7, TP, Ca, AD, S>:17 features
+P090: <T, L, PAWD, QS, ABI, S5, MC, CCT, SS, WS, MY, UW, Ca, AD, S>:15 features
+P091: <T, F, DBM, BWI, FSD, AWL, CC, ACT, MX, CW, PD, S6, YS, TP, Ca, AD, S>:17 features
+P092: <T, C, PWh, S5, FSD, AWL, RR, SS, DAP, MS, AW, CI, PD, YS, Ca, AD, S>:17 features
+P093: <T, F, PWh, FSD, ACT, MX, CI, PD, S6, TuW, YS, TP, Ca, AD, S>:15 features
+P094: <T, M3, L, Mo, LRRWD, QS, PW, ABI, S5, HC, CCT, AWL, WS, Ca, AD, S>:16 features
+P095: <T, L, Mo, UR, FSD, AWL, ACT, DAP, MX, CW, CI, AWD, S7, YS, TP, Ca, AD, S>:18 features
+P096: <T, L, Mo, LRAWD, DBM, BWI, HC, SS, WS, MY, IW, S7, TP, Ca, AD, S>:16 features
+P097: <T, C, PWh, BWI, FSD, AWL, ACT, DAP, WS, MX, CW, AWD, S6, TP, Ca, AD, S>:17 features
+P098: <T, L, DBM, FSD, HC, MC, CC, ACT, MX, CI, PD, S6, TuW, YS, TP, Ca, AD, S>:18 features
+P099: <T, F, Mo, DBM, ABI, S5, AWL, SS, WS, MS, TeW, AWD, Ca, AD, S>:15 features
+P100: <T, M3, L, Mo, LRRWD, QS, NW, ABI, S5, HC, RR, WS, Ca, AD, S>:15 features
+P101: <T, C, 5Y, QS, DAP, MX, CI, AWD, S6, TuW, YS, TP, Ca, AD, S>:15 features
+P102: <T, L, Mo, DBM, ABI, S5, FSD, MC, ACT, MX, AWD, TuW, YS, TP, Ca, AD, S>:17 features
+P103: <T, F, QS, ABI, FSD, DAP, WS, MX, CW, AWD, S7, TP, Ca, AD, S>:15 features
+P104: <T, F, DBM, ABI, S5, FSD, MC, SS, WS, MS, TeW, AWD, Ca, AD, S>:15 features
+P105: <T, C, 5Y, UR, BWI, S5, HC, AWL, DAP, WS, MS, AW, PD, Ca, AD, S>:16 features
+P106: <T, L, SB, ABI, FSD, HC, AWL, DAP, MX, CW, AWD, S6, YS, TP, Ca, AD, S>:17 features
+P107: <T, C, QS, ABI, FSD, DAP, WS, MX, AWD, S7, TuW, TP, Ca, AD, S>:15 features
+P108: <T, F, QS, BWI, S5, CC, ACT, DAP, MX, AWD, TuW, YS, TP, Ca, AD, S>:16 features
+P109: <T, C, SG, ABI, S5, AWL, CC, DAP, MX, AWD, TuW, YS, TP, Ca, AD, S>:16 features
+P110: <T, F, PWh, S5, CC, MX, CW, CI, AWD, YS, TP, Ca, AD, S>:14 features
+P111: <T, L, LRAWD, QS, ABI, S5, HC, MC, AWL, WS, MY, IW, TP, Ca, AD, S>:16 features
+P112: <T, L, PAWD, PWh, BWI, S5, FSD, MC, WS, MY, UW, TP, Ca, AD, S>:15 features
+P113: <T, C, 5Y, UR, ABI, S5, MC, AWL, ACT, WS, MX, CW, AWD, TP, Ca, AD, S>:17 features
+P114: <T, M3, C, LRRWD, SG, PW, BWI, S5, FSD, HC, CCT, AWL, WS, Ca, AD, S>:16 features
+P115: <T, C, 5Y, QS, S5, MC, MS, TeW, CI, AWD, YS, Ca, AD, S>:14 features
+P116: <T, L, Mo, LRAWD, UR, BWI, HC, CCT, AWL, SS, WS, MY, IW, S7, Ca, AD, S>:17 features
+P117: <T, F, LRAWD, QS, BWI, FSD, MC, AWL, WS, MY, IW, S7, TP, Ca, AD, S>:16 features
+P118: <T, M3, L, Mo, PAWD, SG, WW, BWI, S5, MC, RR, WS, Ca, AD, S>:15 features
+P119: <T, C, UR, S5, FSD, AWL, RR, WS, MS, TeW, CI, PD, Ca, AD, S>:15 features
+P120: <T, C, 5Y, DBM, ABI, HC, MC, CC, DAP, MX, AWD, S6, TuW, YS, TP, Ca, AD, S>:18 features
+P121: <T, L, Mo, PWh, BWI, S5, HC, AWL, RR, DAP, MS, TeW, AWD, YS, Ca, AD, S>:17 features
+P122: <T, L, UR, FSD, HC, MC, AWL, CC, ACT, DAP, WS, MX, CI, PD, S6, TuW, TP, Ca, AD, S>:20 features
+P123: <T, F, SG, BWI, S5, HC, MC, WS, MS, AW, PD, Ca, AD, S>:14 features
+P124: <T, L, PWh, ABI, FSD, HC, MC, AWL, MX, AWD, S6, TuW, YS, TP, Ca, AD, S>:17 features
+P125: <T, M3, L, Mo, RWD, PWh, NW, BWI, S5, FSD, MC, CCT, AWL, WS, Ca, AD, S>:17 features
+P126: <T, F, UR, BWI, S5, HC, MC, AWL, ACT, DAP, WS, MX, CW, AWD, TP, Ca, AD, S>:18 features
+P127: <T, C, 5Y, SB, BWI, FSD, MC, CC, ACT, DAP, WS, MX, CW, PD, S6, TP, Ca, AD, S>:19 features
+P128: <T, C, 5Y, UR, S5, HC, AWL, SS, DAP, WS, MS, AW, CI, AWD, Ca, AD, S>:17 features
+P129: <T, L, DBM, S5, HC, AWL, CC, DAP, MX, CW, CI, AWD, YS, TP, Ca, AD, S>:17 features
+P130: <T, C, 5Y, PWh, FSD, MC, CC, ACT, MX, CW, CI, AWD, S6, YS, TP, Ca, AD, S>:18 features
+P131: <T, L, UR, BWI, FSD, HC, MC, AWL, CC, DAP, WS, MX, AWD, S6, TuW, TP, Ca, AD, S>:19 features
+P132: <T, L, Mo, LRRWD, QS, BWI, S5, MC, CCT, AWL, SS, WS, MY, GW, Ca, AD, S>:17 features
+P133: <T, F, LRAWD, UR, ABI, FSD, MC, WS, MY, IW, S7, TP, Ca, AD, S>:15 features
+P134: <T, C, 5Y, LRRWD, DBM, BWI, S5, FSD, CCT, AWL, WS, MY, GW, Ca, AD, S>:16 features
+P135: <T, F, PWh, AWL, CC, ACT, WS, MX, CW, CI, PD, S6, TP, Ca, AD, S>:16 features
+P136: <T, M3, L, Mo, LRAWD, UR, NW, ABI, S5, FSD, MC, CCT, AWL, RR, WS, Ca, AD, S>:18 features
+P137: <T, L, SG, BWI, S5, FSD, MC, AWL, MS, TeW, PD, YS, Ca, AD, S>:15 features
+P138: <T, L, Mo, SB, BWI, S5, FSD, AWL, ACT, WS, MX, CW, AWD, TP, Ca, AD, S>:17 features
+P139: <T, L, Mo, QS, ABI, S5, FSD, HC, AWL, SS, DAP, WS, MS, TeW, AWD, Ca, AD, S>:18 features
+P140: <T, C, DBM, S5, HC, MC, AWL, RR, SS, MS, TeW, CI, AWD, YS, Ca, AD, S>:17 features
+P141: <T, L, SG, BWI, AWL, CC, MX, CW, AWD, S7, YS, TP, Ca, AD, S>:15 features
+P142: <T, F, Mo, LRAWD, UR, BWI, S5, FSD, HC, CCT, AWL, SS, WS, MY, IW, Ca, AD, S>:18 features
+P143: <T, C, UR, S5, HC, MC, ACT, WS, MX, CW, CI, AWD, TP, Ca, AD, S>:16 features
+P144: <T, L, SB, BWI, S5, HC, AWL, RR, DAP, WS, MS, AW, AWD, Ca, AD, S>:16 features
+P145: <T, F, Mo, LRAWD, UR, BWI, HC, MC, AWL, SS, WS, MY, IW, S7, Ca, AD, S>:17 features
+P146: <T, F, Mo, LRRWD, QS, ABI, S5, AWL, SS, WS, MY, GW, TP, Ca, AD, S>:16 features
+P147: <T, C, UR, ABI, S5, MC, AWL, DAP, MS, TeW, AWD, YS, Ca, AD, S>:15 features
+P148: <T, F, Mo, SB, BWI, MC, AWL, CC, MX, CW, PD, S6, YS, TP, Ca, AD, S>:17 features
+P149: <T, F, QS, HC, ACT, WS, MX, CI, AWD, S6, TuW, TP, Ca, AD, S>:15 features
+P150: <T, L, SG, S5, FSD, HC, MC, DAP, MX, CW, CI, AWD, YS, TP, Ca, AD, S>:17 features
+P151: <T, L, Mo, UR, ABI, S5, FSD, HC, AWL, CC, ACT, MX, AWD, TuW, YS, TP, Ca, AD, S>:19 features
+P152: <T, C, 5Y, SG, ABI, FSD, MC, CC, ACT, DAP, WS, MX, AWD, S6, TuW, TP, Ca, AD, S>:19 features
+P153: <T, L, Mo, SG, ABI, S5, HC, MC, MX, CW, AWD, YS, TP, Ca, AD, S>:16 features
+P154: <T, F, Mo, UR, FSD, CC, ACT, DAP, MX, CW, CI, AWD, S6, YS, TP, Ca, AD, S>:18 features
+P155: <T, C, PAWD, DBM, BWI, S5, MC, SS, WS, MY, UW, Ca, AD, S>:14 features
+P156: <T, L, QS, BWI, FSD, MC, AWL, MX, AWD, S6, TuW, YS, TP, Ca, AD, S>:16 features
+P157: <T, L, DBM, ABI, S5, HC, MC, RR, DAP, MS, AW, PD, YS, Ca, AD, S>:16 features
+P158: <T, F, LRAWD, SB, BWI, S5, FSD, WS, MY, IW, Ca, AD, S>:13 features
+P159: <T, F, UR, HC, AWL, DAP, WS, MX, CW, CI, AWD, S7, TP, Ca, AD, S>:16 features
+P160: <T, F, PWh, ABI, S5, RR, DAP, MS, TeW, AWD, YS, Ca, AD, S>:14 features
+P161: <T, F, QS, BWI, FSD, AWL, WS, MX, AWD, S6, TuW, TP, Ca, AD, S>:15 features
+P162: <T, C, SG, BWI, S5, MC, AWL, RR, MS, AW, AWD, YS, Ca, AD, S>:15 features
+P163: <T, M3, F, LRAWD, DBM, PW, ABI, S5, CCT, WS, Ca, AD, S>:13 features
+P164: <T, F, UR, S5, FSD, HC, RR, DAP, WS, MS, AW, CI, PD, Ca, AD, S>:16 features
+P165: <T, L, QS, ABI, HC, WS, MX, CW, AWD, S7, TP, Ca, AD, S>:14 features
+P166: <T, C, LRAWD, SG, ABI, HC, MC, CCT, AWL, WS, MY, GW, S7, Ca, AD, S>:16 features
+P167: <T, C, 5Y, UR, BWI, S5, AWL, RR, DAP, WS, MS, TeW, PD, Ca, AD, S>:16 features
+P168: <T, L, Mo, SB, BWI, S5, AWL, SS, DAP, WS, MS, TeW, PD, Ca, AD, S>:16 features
+P169: <T, L, LRAWD, DBM, ABI, S5, HC, MC, AWL, SS, WS, MY, IW, Ca, AD, S>:16 features
+P170: <T, C, 5Y, QS, S5, FSD, AWL, WS, MS, TeW, CI, PD, Ca, AD, S>:15 features
+P171: <T, L, Mo, PAWD, SG, ABI, S5, FSD, HC, CCT, AWL, SS, WS, MY, UW, Ca, AD, S>:18 features
+P172: <T, L, SB, ABI, CC, DAP, MX, AWD, S6, TuW, YS, TP, Ca, AD, S>:15 features
+P173: <T, C, QS, AWL, CC, MX, CW, CI, PD, S6, YS, TP, Ca, AD, S>:15 features
+P174: <T, M3, L, Mo, LRRWD, PWh, NW, BWI, S5, FSD, MC, CCT, WS, Ca, AD, S>:16 features
+P175: <T, F, Mo, DBM, BWI, FSD, HC, AWL, ACT, MX, PD, S6, TuW, YS, TP, Ca, AD, S>:18 features
+P176: <T, F, Mo, QS, BWI, HC, DAP, WS, MX, PD, S6, TuW, TP, Ca, AD, S>:16 features
+P177: <T, C, UR, BWI, S5, FSD, HC, MC, RR, WS, MS, TeW, PD, Ca, AD, S>:16 features
+P178: <T, L, Mo, SB, ABI, S5, HC, MC, SS, DAP, WS, MS, TeW, PD, Ca, AD, S>:17 features
+P179: <T, L, Mo, PAWD, SB, ABI, S5, MC, CCT, WS, MY, UW, Ca, AD, S>:15 features
+P180: <T, C, 5Y, DBM, S5, FSD, MC, DAP, MS, TeW, CI, AWD, YS, Ca, AD, S>:16 features
+P181: <T, C, 5Y, SB, BWI, S5, HC, AWL, RR, SS, DAP, WS, MS, AW, PD, Ca, AD, S>:18 features
+P182: <T, F, LRAWD, SB, BWI, FSD, HC, CCT, AWL, WS, MY, IW, S7, Ca, AD, S>:16 features
+P183: <T, M3, L, LRRWD, DBM, PW, ABI, S5, FSD, AWL, RR, WS, Ca, AD, S>:15 features
+P184: <T, F, Mo, QS, BWI, S5, DAP, WS, MS, TeW, AWD, Ca, AD, S>:14 features
+P185: <T, C, 5Y, PWh, BWI, S5, HC, MC, CC, ACT, DAP, WS, MX, AWD, TuW, TP, Ca, AD, S>:19 features
+P186: <T, F, UR, S5, FSD, HC, MC, CC, ACT, MX, CW, CI, AWD, YS, TP, Ca, AD, S>:18 features
+P187: <T, L, LRAWD, DBM, BWI, S5, MC, AWL, SS, WS, MY, IW, TP, Ca, AD, S>:16 features
+P188: <T, F, Mo, SB, BWI, CC, ACT, DAP, MX, AWD, S6, TuW, YS, TP, Ca, AD, S>:17 features
+P189: <T, F, LRAWD, SB, ABI, AWL, WS, MY, IW, S7, TP, Ca, AD, S>:14 features
+P190: <T, C, 5Y, SB, ABI, MC, AWL, CC, ACT, DAP, MX, AWD, S6, TuW, YS, TP, Ca, AD, S>:19 features
+P191: <T, C, 5Y, SG, ABI, S5, FSD, HC, MC, CC, ACT, MX, AWD, TuW, YS, TP, Ca, AD, S>:19 features
+P192: <T, F, SB, BWI, S5, HC, MC, ACT, DAP, MX, AWD, TuW, YS, TP, Ca, AD, S>:17 features
+P193: <T, C, SG, BWI, FSD, MC, AWL, ACT, DAP, MX, CW, AWD, S6, YS, TP, Ca, AD, S>:18 features
+P194: <T, F, DBM, BWI, FSD, WS, MX, CW, AWD, S7, TP, Ca, AD, S>:14 features
+P195: <T, L, SB, MC, AWL, CC, DAP, MX, CI, AWD, S6, TuW, YS, TP, Ca, AD, S>:17 features
+P196: <T, F, Mo, SB, BWI, S5, FSD, AWL, CC, ACT, DAP, MX, AWD, TuW, YS, TP, Ca, AD, S>:19 features
+P197: <T, L, UR, BWI, S5, FSD, HC, RR, SS, MS, TeW, PD, YS, Ca, AD, S>:16 features
+P198: <T, L, SB, ABI, HC, AWL, CC, ACT, WS, MX, CW, AWD, S7, TP, Ca, AD, S>:17 features
+P199: <T, L, Mo, QS, S5, FSD, HC, RR, WS, MS, AW, CI, AWD, Ca, AD, S>:16 features
+P200: <T, C, 5Y, QS, S5, HC, MC, AWL, DAP, WS, MS, TeW, CI, PD, Ca, AD, S>:17 features
+P201: <T, F, Mo, DBM, ABI, FSD, AWL, CC, ACT, WS, MX, PD, S6, TuW, TP, Ca, AD, S>:18 features
+P202: <T, C, 5Y, LRAWD, DBM, BWI, HC, MC, CCT, AWL, WS, MY, IW, S7, Ca, AD, S>:17 features
+P203: <T, L, SG, MC, CC, ACT, DAP, MX, CW, CI, AWD, S7, YS, TP, Ca, AD, S>:17 features
+P204: <T, F, UR, BWI, S5, FSD, MC, SS, MS, TeW, PD, YS, Ca, AD, S>:15 features
+P205: <T, L, DBM, FSD, HC, MC, CC, DAP, MX, CW, CI, AWD, S6, YS, TP, Ca, AD, S>:18 features
+P206: <T, C, 5Y, SB, ABI, S5, FSD, MC, AWL, RR, MS, AW, AWD, YS, Ca, AD, S>:17 features
+P207: <T, F, DBM, ABI, S5, FSD, HC, RR, MS, AW, PD, YS, Ca, AD, S>:15 features
+P208: <T, C, SG, ABI, FSD, HC, MC, AWL, CC, ACT, DAP, WS, MX, AWD, S7, TuW, TP, Ca, AD, S>:20 features
+P209: <T, C, UR, ABI, S5, HC, MC, RR, SS, WS, MS, TeW, AWD, Ca, AD, S>:16 features
+P210: <T, L, Mo, PWh, ABI, S5, FSD, WS, MS, AW, AWD, Ca, AD, S>:14 features
+P211: <T, L, Mo, DBM, FSD, HC, MX, CI, AWD, S6, TuW, YS, TP, Ca, AD, S>:16 features
+P212: <T, L, DBM, BWI, S5, FSD, MC, DAP, WS, MX, AWD, TuW, TP, Ca, AD, S>:16 features
+P213: <T, F, PWh, BWI, S5, FSD, MC, AWL, SS, WS, MS, AW, AWD, Ca, AD, S>:16 features
+P214: <T, F, QS, S5, FSD, HC, DAP, MS, AW, CI, PD, YS, Ca, AD, S>:15 features
+P215: <T, C, 5Y, DBM, ABI, FSD, MC, AWL, DAP, MX, AWD, S6, TuW, YS, TP, Ca, AD, S>:18 features
+P216: <T, C, 5Y, UR, ABI, S5, HC, RR, WS, MS, AW, AWD, Ca, AD, S>:15 features
+P217: <T, F, Mo, LRAWD, SG, ABI, MC, CCT, AWL, SS, WS, MY, IW, S7, Ca, AD, S>:17 features
+P218: <T, L, LRRWD, QS, BWI, S5, FSD, SS, WS, MY, IW, Ca, AD, S>:14 features
+P219: <T, C, DBM, S5, AWL, RR, SS, WS, MS, AW, CI, AWD, Ca, AD, S>:15 features
+P220: <T, L, PWh, ABI, FSD, HC, MC, AWL, CC, ACT, DAP, WS, MX, AWD, S6, TuW, TP, Ca, AD, S>:20 features
+P221: <T, C, QS, ABI, AWL, CC, DAP, WS, MX, PD, S6, TuW, TP, Ca, AD, S>:16 features
+P222: <T, F, SG, ABI, S5, FSD, HC, MC, AWL, CC, MX, AWD, TuW, YS, TP, Ca, AD, S>:18 features
+P223: <T, L, Mo, PWh, ABI, FSD, MC, AWL, CC, ACT, MX, CW, AWD, S6, YS, TP, Ca, AD, S>:19 features
+P224: <T, C, 5Y, PWh, ABI, FSD, AWL, CC, DAP, WS, MX, AWD, S7, TuW, TP, Ca, AD, S>:18 features
+P225: <T, F, LRAWD, DBM, BWI, HC, MC, CCT, WS, MY, IW, S7, Ca, AD, S>:15 features
+P226: <T, L, Mo, QS, S5, MC, WS, MS, TeW, CI, AWD, Ca, AD, S>:14 features
+P227: <T, F, Mo, SG, DAP, MX, CW, CI, AWD, S7, YS, TP, Ca, AD, S>:15 features
+P228: <T, F, PAWD, SG, BWI, S5, FSD, HC, CCT, WS, MY, UW, Ca, AD, S>:15 features
+P229: <T, M3, C, LRAWD, SG, PW, BWI, S5, HC, RR, WS, Ca, AD, S>:14 features
+P230: <T, C, 5Y, PWh, ABI, FSD, HC, AWL, DAP, WS, MX, PD, S6, TuW, TP, Ca, AD, S>:18 features
+P231: <T, L, Mo, DBM, ABI, S5, FSD, HC, CC, ACT, WS, MX, AWD, TuW, TP, Ca, AD, S>:18 features
+P232: <T, C, UR, ABI, S5, FSD, MC, AWL, RR, DAP, MS, AW, AWD, YS, Ca, AD, S>:17 features
+P233: <T, L, Mo, SB, ABI, S5, HC, DAP, MX, CW, AWD, YS, TP, Ca, AD, S>:16 features
+P234: <T, C, PWh, BWI, S5, AWL, SS, WS, MS, TeW, AWD, Ca, AD, S>:14 features
+P235: <T, F, Mo, DBM, ABI, FSD, HC, AWL, MX, PD, S6, TuW, YS, TP, Ca, AD, S>:17 features
+P236: <T, C, 5Y, PWh, ABI, HC, MC, CC, ACT, MX, CW, AWD, S6, YS, TP, Ca, AD, S>:18 features
+P237: <T, L, Mo, LRAWD, DBM, ABI, S5, HC, MC, CCT, SS, WS, MY, IW, TP, Ca, AD, S>:18 features
+P238: <T, C, UR, BWI, S5, HC, AWL, DAP, WS, MX, CW, AWD, TP, Ca, AD, S>:16 features
+P239: <T, L, LRRWD, QS, BWI, S5, FSD, CCT, WS, MY, GW, TP, Ca, AD, S>:15 features
+P240: <T, L, Mo, SB, BWI, S5, AWL, DAP, WS, MS, TeW, AWD, Ca, AD, S>:15 features
+P241: <T, C, 5Y, PWh, FSD, AWL, MX, CW, CI, PD, S6, YS, TP, Ca, AD, S>:16 features
+P242: <T, C, 5Y, PWh, BWI, FSD, MC, WS, MX, AWD, S6, TuW, TP, Ca, AD, S>:16 features
+P243: <T, C, 5Y, DBM, BWI, S5, DAP, MS, AW, PD, YS, Ca, AD, S>:14 features
+P244: <T, C, 5Y, PWh, ABI, AWL, DAP, WS, MX, CW, PD, S6, TP, Ca, AD, S>:16 features
+P245: <T, L, SG, BWI, S5, FSD, DAP, WS, MS, TeW, AWD, Ca, AD, S>:14 features
+P246: <T, M3, C, 5Y, RWD, SB, PW, ABI, S5, FSD, HC, RR, WS, Ca, AD, S>:16 features
+P247: <T, L, UR, S5, RR, SS, MS, AW, CI, AWD, YS, Ca, AD, S>:14 features
+P248: <T, L, PWh, FSD, MC, WS, MX, CW, CI, PD, S6, TP, Ca, AD, S>:15 features
+P249: <T, C, 5Y, LRRWD, UR, ABI, S5, FSD, CCT, AWL, SS, WS, MY, IW, Ca, AD, S>:17 features
+P250: <T, C, 5Y, LRRWD, DBM, BWI, S5, FSD, MC, AWL, WS, MY, GW, TP, Ca, AD, S>:17 features
+P251: <T, C, PWh, BWI, MC, CC, ACT, MX, CW, AWD, S7, YS, TP, Ca, AD, S>:16 features
+P252: <T, C, SB, BWI, CC, WS, MX, CW, AWD, S7, TP, Ca, AD, S>:14 features
+P253: <T, L, Mo, SG, ABI, AWL, DAP, WS, MX, CW, AWD, S7, TP, Ca, AD, S>:16 features
+P254: <T, F, Mo, QS, BWI, HC, AWL, CC, ACT, WS, MX, CW, AWD, S6, TP, Ca, AD, S>:18 features
+P255: <T, F, Mo, SG, BWI, FSD, HC, DAP, WS, MX, AWD, S6, TuW, TP, Ca, AD, S>:17 features
+P256: <T, F, UR, BWI, FSD, HC, AWL, MX, AWD, S7, TuW, YS, TP, Ca, AD, S>:16 features
+P257: <T, F, Mo, DBM, HC, AWL, CC, DAP, MX, CI, AWD, S6, TuW, YS, TP, Ca, AD, S>:18 features
+P258: <T, L, Mo, QS, ABI, S5, FSD, RR, SS, DAP, WS, MS, AW, PD, Ca, AD, S>:17 features
+P259: <T, L, Mo, UR, ABI, DAP, MX, CW, PD, S6, YS, TP, Ca, AD, S>:15 features
+P260: <T, L, DBM, FSD, DAP, MX, CI, AWD, S7, TuW, YS, TP, Ca, AD, S>:15 features
+P261: <T, F, UR, S5, FSD, RR, SS, DAP, MS, TeW, CI, AWD, YS, Ca, AD, S>:16 features
+P262: <T, L, DBM, BWI, S5, FSD, HC, DAP, WS, MS, TeW, PD, Ca, AD, S>:15 features
+P263: <T, L, QS, BWI, FSD, MC, CC, DAP, WS, MX, CW, PD, S6, TP, Ca, AD, S>:17 features
+P264: <T, L, UR, HC, MC, ACT, MX, CW, CI, PD, S6, YS, TP, Ca, AD, S>:16 features
+P265: <T, L, SG, ABI, ACT, WS, MX, AWD, S7, TuW, TP, Ca, AD, S>:14 features
+P266: <T, F, Mo, SG, BWI, S5, FSD, HC, MC, AWL, MX, CW, AWD, YS, TP, Ca, AD, S>:18 features
+P267: <T, C, 5Y, QS, ABI, S5, HC, AWL, SS, DAP, WS, MS, TeW, AWD, Ca, AD, S>:17 features
+P268: <T, F, Mo, SG, FSD, HC, AWL, DAP, MX, CW, CI, PD, S6, YS, TP, Ca, AD, S>:18 features
+P269: <T, F, Mo, SG, S5, MC, AWL, CC, ACT, WS, MX, CW, CI, AWD, TP, Ca, AD, S>:18 features
+P270: <T, L, Mo, PWh, MC, AWL, CC, ACT, DAP, MX, CI, AWD, S7, TuW, YS, TP, Ca, AD, S>:19 features
+P271: <T, L, UR, ABI, MC, DAP, MX, CW, AWD, S7, YS, TP, Ca, AD, S>:15 features
+P272: <T, C, 5Y, QS, BWI, HC, ACT, WS, MX, PD, S6, TuW, TP, Ca, AD, S>:16 features
+P273: <T, C, 5Y, LRAWD, SG, ABI, HC, MC, AWL, SS, WS, MY, GW, S7, Ca, AD, S>:17 features
+P274: <T, L, SG, S5, FSD, MC, SS, WS, MS, AW, CI, AWD, Ca, AD, S>:15 features
+P275: <T, L, Mo, PWh, ABI, FSD, AWL, CC, ACT, MX, CW, PD, S6, YS, TP, Ca, AD, S>:18 features
+P276: <T, F, Mo, UR, ABI, HC, MC, ACT, WS, MX, PD, S6, TuW, TP, Ca, AD, S>:17 features
+P277: <T, F, Mo, PWh, BWI, S5, HC, MC, AWL, SS, DAP, MS, TeW, PD, YS, Ca, AD, S>:18 features
+P278: <T, F, SB, FSD, HC, MC, DAP, MX, CW, CI, AWD, S6, YS, TP, Ca, AD, S>:17 features
+P279: <T, F, SB, ABI, FSD, AWL, MX, CW, PD, S6, YS, TP, Ca, AD, S>:15 features
+P280: <T, L, Mo, DBM, BWI, HC, MX, AWD, S7, TuW, YS, TP, Ca, AD, S>:15 features
+P281: <T, C, LRAWD, SG, BWI, S5, FSD, HC, WS, MY, GW, Ca, AD, S>:14 features
+P282: <T, C, PAWD, QS, ABI, S5, HC, CCT, SS, WS, MY, UW, TP, Ca, AD, S>:16 features
+P283: <T, F, Mo, PWh, S5, HC, MC, CC, ACT, DAP, WS, MX, CW, CI, AWD, TP, Ca, AD, S>:19 features
+P284: <T, C, 5Y, PWh, FSD, MC, AWL, ACT, MX, CW, CI, AWD, S6, YS, TP, Ca, AD, S>:18 features
+P285: <T, F, Mo, SB, FSD, MC, AWL, CC, ACT, DAP, MX, CW, CI, PD, S6, YS, TP, Ca, AD, S>:20 features
+P286: <T, L, DBM, BWI, HC, CC, DAP, WS, MX, AWD, S7, TuW, TP, Ca, AD, S>:16 features
+P287: <T, C, PWh, FSD, MC, AWL, ACT, DAP, MX, CI, PD, S6, TuW, YS, TP, Ca, AD, S>:18 features
+P288: <T, C, 5Y, LRAWD, SB, ABI, S5, HC, CCT, WS, MY, IW, Ca, AD, S>:15 features
+P289: <T, L, QS, HC, CC, ACT, DAP, WS, MX, CI, AWD, S7, TuW, TP, Ca, AD, S>:17 features
+P290: <T, F, QS, BWI, S5, HC, SS, DAP, MS, TeW, PD, YS, Ca, AD, S>:15 features
+P291: <T, L, Mo, SB, BWI, CC, ACT, DAP, WS, MX, AWD, S7, TuW, TP, Ca, AD, S>:17 features
+P292: <T, F, Mo, SG, ABI, HC, MX, AWD, S7, TuW, YS, TP, Ca, AD, S>:15 features
+P293: <T, M3, F, Mo, LRRWD, SG, PW, BWI, S5, FSD, HC, MC, AWL, RR, WS, Ca, AD, S>:18 features
+P294: <T, L, QS, FSD, HC, MC, WS, MX, CI, PD, S6, TuW, TP, Ca, AD, S>:16 features
+P295: <T, F, Mo, LRRWD, SB, ABI, S5, FSD, AWL, SS, WS, MY, GW, TP, Ca, AD, S>:17 features
+P296: <T, C, 5Y, QS, BWI, HC, MC, AWL, CC, DAP, MX, AWD, S7, TuW, YS, TP, Ca, AD, S>:19 features
+P297: <T, C, 5Y, SG, BWI, CC, ACT, DAP, WS, MX, CW, AWD, S6, TP, Ca, AD, S>:17 features
+P298: <T, C, 5Y, SG, ABI, S5, HC, MC, DAP, WS, MX, AWD, TuW, TP, Ca, AD, S>:17 features
+P299: <T, L, Mo, UR, BWI, S5, FSD, HC, CC, DAP, MX, AWD, TuW, YS, TP, Ca, AD, S>:18 features
+P300: <T, M3, C, LRAWD, SB, NW, BWI, S5, FSD, CCT, AWL, RR, WS, Ca, AD, S>:16 features
+P301: <T, L, PWh, S5, FSD, HC, AWL, RR, DAP, MS, TeW, CI, PD, YS, Ca, AD, S>:17 features
+P302: <T, L, Mo, SG, FSD, HC, CC, ACT, MX, CI, AWD, S7, TuW, YS, TP, Ca, AD, S>:18 features
+P303: <T, C, QS, BWI, FSD, ACT, DAP, WS, MX, CW, AWD, S7, TP, Ca, AD, S>:16 features
+P304: <T, C, QS, FSD, MC, CC, DAP, WS, MX, CW, CI, AWD, S7, TP, Ca, AD, S>:17 features
+P305: <T, M3, L, LRAWD, UR, NW, ABI, S5, FSD, MC, RR, WS, Ca, AD, S>:15 features
+P306: <T, C, DBM, S5, HC, AWL, ACT, DAP, MX, CW, CI, AWD, YS, TP, Ca, AD, S>:17 features
+P307: <T, F, Mo, PWh, ABI, HC, DAP, MX, CW, PD, S6, YS, TP, Ca, AD, S>:16 features
+P308: <T, F, SG, ABI, S5, FSD, HC, RR, DAP, MS, TeW, AWD, YS, Ca, AD, S>:16 features
+P309: <T, L, LRRWD, PWh, ABI, S5, FSD, MC, CCT, AWL, SS, WS, MY, IW, Ca, AD, S>:17 features
+P310: <T, C, 5Y, SG, FSD, AWL, ACT, DAP, WS, MX, CW, CI, PD, S6, TP, Ca, AD, S>:18 features
+P311: <T, L, SB, ABI, S5, MC, AWL, SS, MS, TeW, PD, YS, Ca, AD, S>:15 features
+P312: <T, C, SB, S5, AWL, CC, MX, CW, CI, AWD, YS, TP, Ca, AD, S>:15 features
+P313: <T, F, Mo, PWh, BWI, S5, FSD, MC, DAP, WS, MX, CW, AWD, TP, Ca, AD, S>:17 features
+P314: <T, F, QS, BWI, FSD, CC, ACT, WS, MX, AWD, S7, TuW, TP, Ca, AD, S>:16 features
+P315: <T, L, Mo, PWh, BWI, S5, RR, DAP, MS, AW, AWD, YS, Ca, AD, S>:15 features
+P316: <T, L, Mo, UR, FSD, MC, AWL, CC, ACT, DAP, WS, MX, CI, AWD, S7, TuW, TP, Ca, AD, S>:20 features
+P317: <T, C, 5Y, LRAWD, PWh, BWI, S5, FSD, WS, MY, GW, TP, Ca, AD, S>:15 features
+P318: <T, L, Mo, LRAWD, DBM, ABI, S5, AWL, WS, MY, GW, TP, Ca, AD, S>:15 features
+P319: <T, F, LRAWD, DBM, BWI, S5, HC, CCT, SS, WS, MY, GW, Ca, AD, S>:15 features
+P320: <T, F, SG, FSD, MC, AWL, WS, MX, CI, AWD, S7, TuW, TP, Ca, AD, S>:16 features
+P321: <T, C, QS, ABI, S5, FSD, MC, WS, MS, TeW, AWD, Ca, AD, S>:14 features
+P322: <T, F, Mo, UR, S5, FSD, HC, CC, MX, CI, AWD, TuW, YS, TP, Ca, AD, S>:17 features
+P323: <T, L, PWh, ABI, HC, CC, WS, MX, AWD, S6, TuW, TP, Ca, AD, S>:15 features
+P324: <T, L, Mo, DBM, S5, FSD, HC, MC, AWL, SS, MS, TeW, CI, AWD, YS, Ca, AD, S>:18 features
+P325: <T, F, SG, BWI, FSD, HC, CC, DAP, MX, AWD, S6, TuW, YS, TP, Ca, AD, S>:17 features
+P326: <T, F, PWh, ABI, S5, HC, AWL, DAP, MX, AWD, TuW, YS, TP, Ca, AD, S>:16 features
+P327: <T, L, SB, ABI, MC, AWL, DAP, MX, CW, PD, S6, YS, TP, Ca, AD, S>:16 features
+P328: <T, C, 5Y, SG, ABI, FSD, HC, MC, AWL, ACT, WS, MX, CW, AWD, S6, TP, Ca, AD, S>:19 features
+P329: <T, F, PWh, S5, FSD, AWL, RR, DAP, MS, AW, CI, AWD, YS, Ca, AD, S>:16 features
+P330: <T, C, 5Y, SB, ABI, HC, MC, ACT, DAP, MX, CW, AWD, S7, YS, TP, Ca, AD, S>:18 features
+P331: <T, F, PWh, S5, MC, AWL, RR, SS, DAP, WS, MS, TeW, CI, AWD, Ca, AD, S>:17 features
+P332: <T, F, QS, ABI, S5, FSD, AWL, WS, MX, AWD, TuW, TP, Ca, AD, S>:15 features
+P333: <T, M3, L, PAWD, UR, WW, BWI, S5, HC, AWL, RR, WS, Ca, AD, S>:15 features
+P334: <T, M3, L, LRAWD, UR, NW, BWI, S5, HC, MC, CCT, AWL, WS, Ca, AD, S>:16 features
+P335: <T, C, SG, S5, AWL, RR, SS, WS, MS, AW, CI, AWD, Ca, AD, S>:15 features
+P336: <T, C, 5Y, LRAWD, PWh, ABI, FSD, HC, AWL, SS, WS, MY, IW, S7, TP, Ca, AD, S>:18 features
+P337: <T, F, Mo, QS, FSD, AWL, ACT, MX, CI, AWD, S7, TuW, YS, TP, Ca, AD, S>:17 features
+P338: <T, M3, C, 5Y, RWD, SB, PW, ABI, S5, FSD, HC, AWL, WS, Ca, AD, S>:16 features
+P339: <T, F, DBM, BWI, S5, HC, AWL, DAP, MS, TeW, AWD, YS, Ca, AD, S>:15 features
+P340: <T, F, PAWD, SG, ABI, S5, HC, MC, SS, WS, MY, UW, Ca, AD, S>:15 features
+P341: <T, L, Mo, LRAWD, PWh, ABI, MC, CCT, WS, MY, IW, S7, Ca, AD, S>:15 features
+P342: <T, L, Mo, DBM, BWI, S5, FSD, HC, MC, AWL, CC, WS, MX, AWD, TuW, TP, Ca, AD, S>:19 features
+P343: <T, L, DBM, ABI, FSD, HC, CC, WS, MX, AWD, S6, TuW, TP, Ca, AD, S>:16 features
+P344: <T, F, Mo, PWh, S5, FSD, RR, SS, MS, AW, CI, AWD, YS, Ca, AD, S>:16 features
+P345: <T, M3, F, Mo, LRRWD, SG, NW, BWI, S5, CCT, AWL, RR, WS, Ca, AD, S>:16 features
+P346: <T, C, SB, BWI, AWL, CC, ACT, MX, AWD, S6, TuW, YS, TP, Ca, AD, S>:16 features
+P347: <T, L, Mo, SB, BWI, HC, AWL, CC, ACT, DAP, MX, AWD, S6, TuW, YS, TP, Ca, AD, S>:19 features
+P348: <T, L, Mo, SB, HC, MC, AWL, DAP, WS, MX, CI, AWD, S7, TuW, TP, Ca, AD, S>:18 features
+P349: <T, L, UR, ABI, FSD, MC, ACT, DAP, MX, CW, AWD, S7, YS, TP, Ca, AD, S>:17 features
+P350: <T, C, 5Y, UR, BWI, FSD, HC, MC, ACT, WS, MX, AWD, S6, TuW, TP, Ca, AD, S>:18 features
+P351: <T, L, Mo, UR, FSD, HC, MC, CC, WS, MX, CI, PD, S6, TuW, TP, Ca, AD, S>:18 features
+P352: <T, F, Mo, UR, S5, FSD, MC, ACT, DAP, MX, CW, CI, AWD, YS, TP, Ca, AD, S>:18 features
+P353: <T, C, 5Y, DBM, BWI, S5, MC, AWL, RR, SS, MS, AW, PD, YS, Ca, AD, S>:17 features
+P354: <T, F, DBM, BWI, S5, FSD, HC, MC, AWL, CC, ACT, MX, AWD, TuW, YS, TP, Ca, AD, S>:19 features
+P355: <T, L, SG, S5, FSD, DAP, WS, MS, TeW, CI, PD, Ca, AD, S>:14 features
+P356: <T, C, 5Y, UR, BWI, MC, CC, DAP, MX, PD, S6, TuW, YS, TP, Ca, AD, S>:17 features
+P357: <T, L, DBM, ABI, CC, ACT, DAP, WS, MX, CW, PD, S6, TP, Ca, AD, S>:16 features
+P358: <T, F, Mo, SG, ABI, MC, AWL, CC, ACT, WS, MX, CW, PD, S6, TP, Ca, AD, S>:18 features
+P359: <T, L, Mo, SG, ABI, S5, FSD, AWL, ACT, DAP, WS, MX, CW, AWD, TP, Ca, AD, S>:18 features
+P360: <T, L, LRAWD, DBM, BWI, S5, HC, MC, CCT, SS, WS, MY, GW, Ca, AD, S>:16 features
+P361: <T, F, Mo, SG, BWI, S5, FSD, HC, MC, RR, WS, MS, AW, PD, Ca, AD, S>:17 features
+P362: <T, F, Mo, PAWD, PWh, BWI, S5, FSD, CCT, WS, MY, UW, TP, Ca, AD, S>:16 features
+P363: <T, L, Mo, QS, BWI, HC, CC, ACT, WS, MX, AWD, S6, TuW, TP, Ca, AD, S>:17 features
+P364: <T, F, Mo, PWh, BWI, S5, FSD, HC, MC, AWL, SS, DAP, WS, MS, AW, AWD, Ca, AD, S>:19 features
+P365: <T, L, SG, BWI, HC, MC, DAP, MX, CW, PD, S6, YS, TP, Ca, AD, S>:16 features
+P366: <T, L, Mo, UR, ABI, S5, FSD, MC, AWL, SS, MS, AW, PD, YS, Ca, AD, S>:17 features
+P367: <T, C, 5Y, SB, S5, MC, AWL, RR, WS, MS, TeW, CI, PD, Ca, AD, S>:16 features
+P368: <T, F, QS, BWI, S5, FSD, HC, MC, AWL, RR, SS, WS, MS, AW, PD, Ca, AD, S>:18 features
+P369: <T, C, 5Y, QS, ABI, S5, FSD, HC, ACT, DAP, WS, MX, AWD, TuW, TP, Ca, AD, S>:18 features
+P370: <T, F, Mo, SG, BWI, FSD, MX, CW, AWD, S7, YS, TP, Ca, AD, S>:15 features
+P371: <T, C, 5Y, SB, FSD, CC, ACT, DAP, WS, MX, CI, PD, S6, TuW, TP, Ca, AD, S>:18 features
+P372: <T, L, Mo, DBM, FSD, MC, AWL, CC, ACT, DAP, MX, CI, AWD, S6, TuW, YS, TP, Ca, AD, S>:20 features
+P373: <T, C, 5Y, SG, ABI, CC, ACT, DAP, WS, MX, PD, S6, TuW, TP, Ca, AD, S>:17 features
+P374: <T, F, PAWD, SG, BWI, S5, MC, CCT, SS, WS, MY, UW, TP, Ca, AD, S>:16 features
+P375: <T, C, 5Y, DBM, BWI, HC, MC, DAP, MX, PD, S6, TuW, YS, TP, Ca, AD, S>:17 features
+P376: <T, F, Mo, SG, ABI, CC, ACT, WS, MX, AWD, S6, TuW, TP, Ca, AD, S>:16 features
+P377: <T, F, SG, MC, AWL, DAP, WS, MX, CW, CI, AWD, S6, TP, Ca, AD, S>:16 features
+P378: <T, F, SG, ABI, CC, WS, MX, CW, AWD, S7, TP, Ca, AD, S>:14 features
+P379: <T, L, Mo, PAWD, SB, BWI, S5, HC, MC, AWL, WS, MY, UW, TP, Ca, AD, S>:17 features
+P380: <T, F, SG, ABI, S5, FSD, RR, MS, TeW, PD, YS, Ca, AD, S>:14 features
+P381: <T, F, SG, FSD, HC, MC, CC, DAP, WS, MX, CI, AWD, S7, TuW, TP, Ca, AD, S>:18 features
+P382: <T, C, PWh, MC, AWL, DAP, WS, MX, CW, CI, AWD, S6, TP, Ca, AD, S>:16 features
+P383: <T, F, Mo, QS, FSD, AWL, CC, DAP, MX, CI, AWD, S7, TuW, YS, TP, Ca, AD, S>:18 features
+P384: <T, M3, L, LRAWD, PWh, PW, ABI, S5, HC, CCT, RR, WS, Ca, AD, S>:15 features
+P385: <T, F, Mo, QS, BWI, AWL, CC, ACT, WS, MX, CW, AWD, S6, TP, Ca, AD, S>:17 features
+P386: <T, F, Mo, PWh, S5, HC, AWL, DAP, MS, TeW, CI, PD, YS, Ca, AD, S>:16 features
+P387: <T, M3, F, Mo, RWD, PWh, PW, BWI, S5, FSD, HC, MC, CCT, AWL, WS, Ca, AD, S>:18 features
+P388: <T, L, SG, S5, FSD, CC, WS, MX, CW, CI, AWD, TP, Ca, AD, S>:15 features
+P389: <T, L, SG, BWI, FSD, AWL, CC, MX, CW, PD, S6, YS, TP, Ca, AD, S>:16 features
+P390: <T, M3, L, Mo, RWD, DBM, NW, ABI, S5, HC, MC, AWL, WS, Ca, AD, S>:16 features
+P391: <T, F, DBM, BWI, FSD, AWL, CC, ACT, MX, AWD, S7, TuW, YS, TP, Ca, AD, S>:17 features
+P392: <T, L, SB, FSD, AWL, ACT, DAP, WS, MX, CW, CI, AWD, S6, TP, Ca, AD, S>:17 features
+P393: <T, C, UR, BWI, HC, MC, AWL, CC, ACT, DAP, WS, MX, CW, AWD, S6, TP, Ca, AD, S>:19 features
+P394: <T, M3, C, LRAWD, PWh, NW, ABI, S5, FSD, HC, MC, AWL, RR, WS, Ca, AD, S>:17 features
+P395: <T, C, PWh, BWI, FSD, MC, DAP, MX, CW, AWD, S6, YS, TP, Ca, AD, S>:16 features
+P396: <T, C, UR, BWI, FSD, CC, DAP, MX, CW, AWD, S7, YS, TP, Ca, AD, S>:16 features
+P397: <T, C, QS, HC, ACT, DAP, MX, CW, CI, PD, S6, YS, TP, Ca, AD, S>:16 features
+P398: <T, L, PAWD, SB, ABI, S5, HC, MC, CCT, SS, WS, MY, UW, TP, Ca, AD, S>:17 features
+P399: <T, C, 5Y, UR, BWI, FSD, HC, MC, CC, MX, CW, AWD, S7, YS, TP, Ca, AD, S>:18 features
+P400: <T, F, DBM, BWI, HC, MC, MX, PD, S6, TuW, YS, TP, Ca, AD, S>:15 features
+Total Valid Products in SPL: 400
+Total Sampled Products read from UniGen: 400
+--------------------------------------------------

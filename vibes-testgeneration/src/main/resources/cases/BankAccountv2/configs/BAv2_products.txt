@@ -1,0 +1,507 @@
+P0001: <b, d, w, tl>:4 features
+P0002: <b, d, w, eu>:4 features
+P0003: <b, d, w, us>:4 features
+P0004: <b, d, w, us, up>:5 features
+P0005: <b, d, w, tl, up>:5 features
+P0006: <b, d, w, eu, up>:5 features
+P0007: <b, d, w, us, up, t>:6 features
+P0008: <b, d, w, tl, t>:5 features
+P0009: <b, d, w, eu, t>:5 features
+P0010: <b, d, w, us, t>:5 features
+P0011: <b, d, w, eu, up, t>:6 features
+P0012: <b, d, w, tl, up, t>:6 features
+P0013: <b, d, w, cd, eu, up, t>:7 features
+P0014: <b, d, w, cd, tl>:5 features
+P0015: <b, d, w, cd, eu>:5 features
+P0016: <b, d, w, cd, us>:5 features
+P0017: <b, d, w, cd, us, up>:6 features
+P0018: <b, d, w, cd, tl, up>:6 features
+P0019: <b, d, w, cd, eu, up>:6 features
+P0020: <b, d, w, cd, us, up, t>:7 features
+P0021: <b, d, w, cd, tl, t>:6 features
+P0022: <b, d, w, cd, eu, t>:6 features
+P0023: <b, d, w, cd, us, t>:6 features
+P0024: <b, d, w, cd, tl, up, t>:7 features
+P0025: <b, d, w, cw, cd, tl, up, t>:8 features
+P0026: <b, d, w, cw, tl>:5 features
+P0027: <b, d, w, cw, eu>:5 features
+P0028: <b, d, w, cw, us>:5 features
+P0029: <b, d, w, cw, us, up>:6 features
+P0030: <b, d, w, cw, tl, up>:6 features
+P0031: <b, d, w, cw, eu, up>:6 features
+P0032: <b, d, w, cw, us, up, t>:7 features
+P0033: <b, d, w, cw, tl, t>:6 features
+P0034: <b, d, w, cw, eu, t>:6 features
+P0035: <b, d, w, cw, us, t>:6 features
+P0036: <b, d, w, cw, eu, up, t>:7 features
+P0037: <b, d, w, cw, tl, up, t>:7 features
+P0038: <b, d, w, cw, cd, eu, up, t>:8 features
+P0039: <b, d, w, cw, cd, tl>:6 features
+P0040: <b, d, w, cw, cd, eu>:6 features
+P0041: <b, d, w, cw, cd, us>:6 features
+P0042: <b, d, w, cw, cd, us, up>:7 features
+P0043: <b, d, w, cw, cd, tl, up>:7 features
+P0044: <b, d, w, cw, cd, eu, up>:7 features
+P0045: <b, d, w, cw, cd, us, up, t>:8 features
+P0046: <b, d, w, cw, cd, tl, t>:7 features
+P0047: <b, d, w, cw, cd, eu, t>:7 features
+P0048: <b, d, w, cw, cd, us, t>:7 features
+P0049: <b, d, w, cw, cd, c, tl, up, t>:9 features
+P0050: <b, d, w, c, tl>:5 features
+P0051: <b, d, w, c, eu>:5 features
+P0052: <b, d, w, c, us>:5 features
+P0053: <b, d, w, c, us, up>:6 features
+P0054: <b, d, w, c, tl, up>:6 features
+P0055: <b, d, w, c, eu, up>:6 features
+P0056: <b, d, w, c, us, up, t>:7 features
+P0057: <b, d, w, c, tl, t>:6 features
+P0058: <b, d, w, c, eu, t>:6 features
+P0059: <b, d, w, c, us, t>:6 features
+P0060: <b, d, w, c, eu, up, t>:7 features
+P0061: <b, d, w, c, tl, up, t>:7 features
+P0062: <b, d, w, cd, c, eu, up, t>:8 features
+P0063: <b, d, w, cd, c, tl>:6 features
+P0064: <b, d, w, cd, c, eu>:6 features
+P0065: <b, d, w, cd, c, us>:6 features
+P0066: <b, d, w, cd, c, us, up>:7 features
+P0067: <b, d, w, cd, c, tl, up>:7 features
+P0068: <b, d, w, cd, c, eu, up>:7 features
+P0069: <b, d, w, cd, c, us, up, t>:8 features
+P0070: <b, d, w, cd, c, tl, t>:7 features
+P0071: <b, d, w, cd, c, eu, t>:7 features
+P0072: <b, d, w, cd, c, us, t>:7 features
+P0073: <b, d, w, cd, c, tl, up, t>:8 features
+P0074: <b, d, w, cw, c, tl, up, t>:8 features
+P0075: <b, d, w, cw, c, tl>:6 features
+P0076: <b, d, w, cw, c, eu>:6 features
+P0077: <b, d, w, cw, c, us>:6 features
+P0078: <b, d, w, cw, c, us, up>:7 features
+P0079: <b, d, w, cw, c, tl, up>:7 features
+P0080: <b, d, w, cw, c, eu, up>:7 features
+P0081: <b, d, w, cw, c, us, up, t>:8 features
+P0082: <b, d, w, cw, c, tl, t>:7 features
+P0083: <b, d, w, cw, c, eu, t>:7 features
+P0084: <b, d, w, cw, c, us, t>:7 features
+P0085: <b, d, w, cw, c, eu, up, t>:8 features
+P0086: <b, d, w, cw, cd, c, eu, up, t>:9 features
+P0087: <b, d, w, cw, cd, c, tl>:7 features
+P0088: <b, d, w, cw, cd, c, eu>:7 features
+P0089: <b, d, w, cw, cd, c, us>:7 features
+P0090: <b, d, w, cw, cd, c, us, up>:8 features
+P0091: <b, d, w, cw, cd, c, tl, up>:8 features
+P0092: <b, d, w, cw, cd, c, eu, up>:8 features
+P0093: <b, d, w, cw, cd, c, us, up, t>:9 features
+P0094: <b, d, w, cw, cd, c, tl, t>:8 features
+P0095: <b, d, w, cw, cd, c, eu, t>:8 features
+P0096: <b, d, w, cw, cd, c, us, t>:8 features
+P0097: <b, d, w, cw, cd, c, i, tl, up, t>:10 features
+P0098: <b, d, w, i, tl>:5 features
+P0099: <b, d, w, i, eu>:5 features
+P0100: <b, d, w, i, us>:5 features
+P0101: <b, d, w, i, us, up>:6 features
+P0102: <b, d, w, i, tl, up>:6 features
+P0103: <b, d, w, i, eu, up>:6 features
+P0104: <b, d, w, i, us, up, t>:7 features
+P0105: <b, d, w, i, tl, t>:6 features
+P0106: <b, d, w, i, eu, t>:6 features
+P0107: <b, d, w, i, us, t>:6 features
+P0108: <b, d, w, i, eu, up, t>:7 features
+P0109: <b, d, w, i, tl, up, t>:7 features
+P0110: <b, d, w, cd, i, eu, up, t>:8 features
+P0111: <b, d, w, cd, i, tl>:6 features
+P0112: <b, d, w, cd, i, eu>:6 features
+P0113: <b, d, w, cd, i, us>:6 features
+P0114: <b, d, w, cd, i, us, up>:7 features
+P0115: <b, d, w, cd, i, tl, up>:7 features
+P0116: <b, d, w, cd, i, eu, up>:7 features
+P0117: <b, d, w, cd, i, us, up, t>:8 features
+P0118: <b, d, w, cd, i, tl, t>:7 features
+P0119: <b, d, w, cd, i, eu, t>:7 features
+P0120: <b, d, w, cd, i, us, t>:7 features
+P0121: <b, d, w, cd, i, tl, up, t>:8 features
+P0122: <b, d, w, cw, cd, i, tl, up, t>:9 features
+P0123: <b, d, w, cw, i, tl>:6 features
+P0124: <b, d, w, cw, i, eu>:6 features
+P0125: <b, d, w, cw, i, us>:6 features
+P0126: <b, d, w, cw, i, us, up>:7 features
+P0127: <b, d, w, cw, i, tl, up>:7 features
+P0128: <b, d, w, cw, i, eu, up>:7 features
+P0129: <b, d, w, cw, i, us, up, t>:8 features
+P0130: <b, d, w, cw, i, tl, t>:7 features
+P0131: <b, d, w, cw, i, eu, t>:7 features
+P0132: <b, d, w, cw, i, us, t>:7 features
+P0133: <b, d, w, cw, i, eu, up, t>:8 features
+P0134: <b, d, w, cw, i, tl, up, t>:8 features
+P0135: <b, d, w, cw, cd, i, eu, up, t>:9 features
+P0136: <b, d, w, cw, cd, i, tl>:7 features
+P0137: <b, d, w, cw, cd, i, eu>:7 features
+P0138: <b, d, w, cw, cd, i, us>:7 features
+P0139: <b, d, w, cw, cd, i, us, up>:8 features
+P0140: <b, d, w, cw, cd, i, tl, up>:8 features
+P0141: <b, d, w, cw, cd, i, eu, up>:8 features
+P0142: <b, d, w, cw, cd, i, us, up, t>:9 features
+P0143: <b, d, w, cw, cd, i, tl, t>:8 features
+P0144: <b, d, w, cw, cd, i, eu, t>:8 features
+P0145: <b, d, w, cw, cd, i, us, t>:8 features
+P0146: <b, d, w, cd, c, i, tl, up, t>:9 features
+P0147: <b, d, w, c, i, tl>:6 features
+P0148: <b, d, w, c, i, eu>:6 features
+P0149: <b, d, w, c, i, us>:6 features
+P0150: <b, d, w, c, i, us, up>:7 features
+P0151: <b, d, w, c, i, tl, up>:7 features
+P0152: <b, d, w, c, i, eu, up>:7 features
+P0153: <b, d, w, c, i, us, up, t>:8 features
+P0154: <b, d, w, c, i, tl, t>:7 features
+P0155: <b, d, w, c, i, eu, t>:7 features
+P0156: <b, d, w, c, i, us, t>:7 features
+P0157: <b, d, w, c, i, eu, up, t>:8 features
+P0158: <b, d, w, c, i, tl, up, t>:8 features
+P0159: <b, d, w, cd, c, i, eu, up, t>:9 features
+P0160: <b, d, w, cd, c, i, tl>:7 features
+P0161: <b, d, w, cd, c, i, eu>:7 features
+P0162: <b, d, w, cd, c, i, us>:7 features
+P0163: <b, d, w, cd, c, i, us, up>:8 features
+P0164: <b, d, w, cd, c, i, tl, up>:8 features
+P0165: <b, d, w, cd, c, i, eu, up>:8 features
+P0166: <b, d, w, cd, c, i, us, up, t>:9 features
+P0167: <b, d, w, cd, c, i, tl, t>:8 features
+P0168: <b, d, w, cd, c, i, eu, t>:8 features
+P0169: <b, d, w, cd, c, i, us, t>:8 features
+P0170: <b, d, w, cw, cd, c, i, tl, up>:9 features
+P0171: <b, d, w, cw, c, i, tl>:7 features
+P0172: <b, d, w, cw, c, i, eu>:7 features
+P0173: <b, d, w, cw, c, i, us>:7 features
+P0174: <b, d, w, cw, c, i, us, up>:8 features
+P0175: <b, d, w, cw, c, i, tl, up>:8 features
+P0176: <b, d, w, cw, c, i, eu, up>:8 features
+P0177: <b, d, w, cw, c, i, us, up, t>:9 features
+P0178: <b, d, w, cw, c, i, tl, t>:8 features
+P0179: <b, d, w, cw, c, i, eu, t>:8 features
+P0180: <b, d, w, cw, c, i, us, t>:8 features
+P0181: <b, d, w, cw, c, i, eu, up, t>:9 features
+P0182: <b, d, w, cw, c, i, tl, up, t>:9 features
+P0183: <b, d, w, cw, cd, c, i, eu, up, t>:10 features
+P0184: <b, d, w, cw, cd, c, i, tl>:8 features
+P0185: <b, d, w, cw, cd, c, i, eu>:8 features
+P0186: <b, d, w, cw, cd, c, i, us>:8 features
+P0187: <b, d, w, cw, cd, c, i, us, up>:9 features
+P0188: <b, d, w, cw, cd, c, i, eu, up>:9 features
+P0189: <b, d, w, cw, cd, c, i, us, up, t>:10 features
+P0190: <b, d, w, cw, cd, c, i, tl, t>:9 features
+P0191: <b, d, w, cw, cd, c, i, eu, t>:9 features
+P0192: <b, d, w, cw, cd, c, i, us, t>:9 features
+P0193: <b, d, w, cw, cd, c, i, ie, tl, up, t>:11 features
+P0194: <b, d, w, i, ie, tl>:6 features
+P0195: <b, d, w, i, ie, eu>:6 features
+P0196: <b, d, w, i, ie, us>:6 features
+P0197: <b, d, w, i, ie, us, up>:7 features
+P0198: <b, d, w, i, ie, tl, up>:7 features
+P0199: <b, d, w, i, ie, eu, up>:7 features
+P0200: <b, d, w, i, ie, us, up, t>:8 features
+P0201: <b, d, w, i, ie, tl, t>:7 features
+P0202: <b, d, w, i, ie, eu, t>:7 features
+P0203: <b, d, w, i, ie, us, t>:7 features
+P0204: <b, d, w, i, ie, eu, up, t>:8 features
+P0205: <b, d, w, i, ie, tl, up, t>:8 features
+P0206: <b, d, w, cd, i, ie, eu, up, t>:9 features
+P0207: <b, d, w, cd, i, ie, tl>:7 features
+P0208: <b, d, w, cd, i, ie, eu>:7 features
+P0209: <b, d, w, cd, i, ie, us>:7 features
+P0210: <b, d, w, cd, i, ie, us, up>:8 features
+P0211: <b, d, w, cd, i, ie, tl, up>:8 features
+P0212: <b, d, w, cd, i, ie, eu, up>:8 features
+P0213: <b, d, w, cd, i, ie, us, up, t>:9 features
+P0214: <b, d, w, cd, i, ie, tl, t>:8 features
+P0215: <b, d, w, cd, i, ie, eu, t>:8 features
+P0216: <b, d, w, cd, i, ie, us, t>:8 features
+P0217: <b, d, w, cd, i, ie, tl, up, t>:9 features
+P0218: <b, d, w, cw, cd, i, ie, tl, up, t>:10 features
+P0219: <b, d, w, cw, i, ie, tl>:7 features
+P0220: <b, d, w, cw, i, ie, eu>:7 features
+P0221: <b, d, w, cw, i, ie, us>:7 features
+P0222: <b, d, w, cw, i, ie, us, up>:8 features
+P0223: <b, d, w, cw, i, ie, tl, up>:8 features
+P0224: <b, d, w, cw, i, ie, eu, up>:8 features
+P0225: <b, d, w, cw, i, ie, us, up, t>:9 features
+P0226: <b, d, w, cw, i, ie, tl, t>:8 features
+P0227: <b, d, w, cw, i, ie, eu, t>:8 features
+P0228: <b, d, w, cw, i, ie, us, t>:8 features
+P0229: <b, d, w, cw, i, ie, eu, up, t>:9 features
+P0230: <b, d, w, cw, i, ie, tl, up, t>:9 features
+P0231: <b, d, w, cw, cd, i, ie, eu, up, t>:10 features
+P0232: <b, d, w, cw, cd, i, ie, tl>:8 features
+P0233: <b, d, w, cw, cd, i, ie, eu>:8 features
+P0234: <b, d, w, cw, cd, i, ie, us>:8 features
+P0235: <b, d, w, cw, cd, i, ie, us, up>:9 features
+P0236: <b, d, w, cw, cd, i, ie, tl, up>:9 features
+P0237: <b, d, w, cw, cd, i, ie, eu, up>:9 features
+P0238: <b, d, w, cw, cd, i, ie, us, up, t>:10 features
+P0239: <b, d, w, cw, cd, i, ie, tl, t>:9 features
+P0240: <b, d, w, cw, cd, i, ie, eu, t>:9 features
+P0241: <b, d, w, cw, cd, i, ie, us, t>:9 features
+P0242: <b, d, w, cd, c, i, ie, tl, up, t>:10 features
+P0243: <b, d, w, c, i, ie, tl>:7 features
+P0244: <b, d, w, c, i, ie, eu>:7 features
+P0245: <b, d, w, c, i, ie, us>:7 features
+P0246: <b, d, w, c, i, ie, us, up>:8 features
+P0247: <b, d, w, c, i, ie, tl, up>:8 features
+P0248: <b, d, w, c, i, ie, eu, up>:8 features
+P0249: <b, d, w, c, i, ie, us, up, t>:9 features
+P0250: <b, d, w, c, i, ie, tl, t>:8 features
+P0251: <b, d, w, c, i, ie, eu, t>:8 features
+P0252: <b, d, w, c, i, ie, us, t>:8 features
+P0253: <b, d, w, c, i, ie, eu, up, t>:9 features
+P0254: <b, d, w, c, i, ie, tl, up, t>:9 features
+P0255: <b, d, w, cd, c, i, ie, eu, up, t>:10 features
+P0256: <b, d, w, cd, c, i, ie, tl>:8 features
+P0257: <b, d, w, cd, c, i, ie, eu>:8 features
+P0258: <b, d, w, cd, c, i, ie, us>:8 features
+P0259: <b, d, w, cd, c, i, ie, us, up>:9 features
+P0260: <b, d, w, cd, c, i, ie, tl, up>:9 features
+P0261: <b, d, w, cd, c, i, ie, eu, up>:9 features
+P0262: <b, d, w, cd, c, i, ie, us, up, t>:10 features
+P0263: <b, d, w, cd, c, i, ie, tl, t>:9 features
+P0264: <b, d, w, cd, c, i, ie, eu, t>:9 features
+P0265: <b, d, w, cd, c, i, ie, us, t>:9 features
+P0266: <b, d, w, cw, cd, c, i, ie, tl, up>:10 features
+P0267: <b, d, w, cw, c, i, ie, tl>:8 features
+P0268: <b, d, w, cw, c, i, ie, eu>:8 features
+P0269: <b, d, w, cw, c, i, ie, us>:8 features
+P0270: <b, d, w, cw, c, i, ie, us, up>:9 features
+P0271: <b, d, w, cw, c, i, ie, tl, up>:9 features
+P0272: <b, d, w, cw, c, i, ie, eu, up>:9 features
+P0273: <b, d, w, cw, c, i, ie, us, up, t>:10 features
+P0274: <b, d, w, cw, c, i, ie, tl, t>:9 features
+P0275: <b, d, w, cw, c, i, ie, eu, t>:9 features
+P0276: <b, d, w, cw, c, i, ie, us, t>:9 features
+P0277: <b, d, w, cw, c, i, ie, eu, up, t>:10 features
+P0278: <b, d, w, cw, c, i, ie, tl, up, t>:10 features
+P0279: <b, d, w, cw, cd, c, i, ie, eu, up, t>:11 features
+P0280: <b, d, w, cw, cd, c, i, ie, tl>:9 features
+P0281: <b, d, w, cw, cd, c, i, ie, eu>:9 features
+P0282: <b, d, w, cw, cd, c, i, ie, us>:9 features
+P0283: <b, d, w, cw, cd, c, i, ie, us, up>:10 features
+P0284: <b, d, w, cw, cd, c, i, ie, eu, up>:10 features
+P0285: <b, d, w, cw, cd, c, i, ie, us, up, t>:11 features
+P0286: <b, d, w, cw, cd, c, i, ie, tl, t>:10 features
+P0287: <b, d, w, cw, cd, c, i, ie, eu, t>:10 features
+P0288: <b, d, w, cw, cd, c, i, ie, us, t>:10 features
+P0289: <b, d, w, cw, dl, cd, c, i, ie, tl, up, t>:12 features
+P0290: <b, d, w, cw, dl, tl>:6 features
+P0291: <b, d, w, cw, dl, eu>:6 features
+P0292: <b, d, w, cw, dl, us>:6 features
+P0293: <b, d, w, cw, dl, us, up>:7 features
+P0294: <b, d, w, cw, dl, tl, up>:7 features
+P0295: <b, d, w, cw, dl, eu, up>:7 features
+P0296: <b, d, w, cw, dl, us, up, t>:8 features
+P0297: <b, d, w, cw, dl, tl, t>:7 features
+P0298: <b, d, w, cw, dl, eu, t>:7 features
+P0299: <b, d, w, cw, dl, us, t>:7 features
+P0300: <b, d, w, cw, dl, eu, up, t>:8 features
+P0301: <b, d, w, cw, dl, tl, up, t>:8 features
+P0302: <b, d, w, cw, dl, cd, eu, up, t>:9 features
+P0303: <b, d, w, cw, dl, cd, tl>:7 features
+P0304: <b, d, w, cw, dl, cd, eu>:7 features
+P0305: <b, d, w, cw, dl, cd, us>:7 features
+P0306: <b, d, w, cw, dl, cd, us, up>:8 features
+P0307: <b, d, w, cw, dl, cd, tl, up>:8 features
+P0308: <b, d, w, cw, dl, cd, eu, up>:8 features
+P0309: <b, d, w, cw, dl, cd, us, up, t>:9 features
+P0310: <b, d, w, cw, dl, cd, tl, t>:8 features
+P0311: <b, d, w, cw, dl, cd, eu, t>:8 features
+P0312: <b, d, w, cw, dl, cd, us, t>:8 features
+P0313: <b, d, w, cw, dl, cd, tl, up, t>:9 features
+P0314: <b, d, w, cw, dl, cd, c, tl, up, t>:10 features
+P0315: <b, d, w, cw, dl, c, tl>:7 features
+P0316: <b, d, w, cw, dl, c, eu>:7 features
+P0317: <b, d, w, cw, dl, c, us>:7 features
+P0318: <b, d, w, cw, dl, c, us, up>:8 features
+P0319: <b, d, w, cw, dl, c, tl, up>:8 features
+P0320: <b, d, w, cw, dl, c, eu, up>:8 features
+P0321: <b, d, w, cw, dl, c, us, up, t>:9 features
+P0322: <b, d, w, cw, dl, c, tl, t>:8 features
+P0323: <b, d, w, cw, dl, c, eu, t>:8 features
+P0324: <b, d, w, cw, dl, c, us, t>:8 features
+P0325: <b, d, w, cw, dl, c, eu, up, t>:9 features
+P0326: <b, d, w, cw, dl, c, tl, up, t>:9 features
+P0327: <b, d, w, cw, dl, cd, c, eu, up, t>:10 features
+P0328: <b, d, w, cw, dl, cd, c, tl>:8 features
+P0329: <b, d, w, cw, dl, cd, c, eu>:8 features
+P0330: <b, d, w, cw, dl, cd, c, us>:8 features
+P0331: <b, d, w, cw, dl, cd, c, us, up>:9 features
+P0332: <b, d, w, cw, dl, cd, c, tl, up>:9 features
+P0333: <b, d, w, cw, dl, cd, c, eu, up>:9 features
+P0334: <b, d, w, cw, dl, cd, c, us, up, t>:10 features
+P0335: <b, d, w, cw, dl, cd, c, tl, t>:9 features
+P0336: <b, d, w, cw, dl, cd, c, eu, t>:9 features
+P0337: <b, d, w, cw, dl, cd, c, us, t>:9 features
+P0338: <b, d, w, cw, dl, o, cd, tl, up, t>:10 features
+P0339: <b, d, w, cw, dl, o, tl>:7 features
+P0340: <b, d, w, cw, dl, o, eu>:7 features
+P0341: <b, d, w, cw, dl, o, us>:7 features
+P0342: <b, d, w, cw, dl, o, us, up>:8 features
+P0343: <b, d, w, cw, dl, o, tl, up>:8 features
+P0344: <b, d, w, cw, dl, o, eu, up>:8 features
+P0345: <b, d, w, cw, dl, o, us, up, t>:9 features
+P0346: <b, d, w, cw, dl, o, tl, t>:8 features
+P0347: <b, d, w, cw, dl, o, eu, t>:8 features
+P0348: <b, d, w, cw, dl, o, us, t>:8 features
+P0349: <b, d, w, cw, dl, o, eu, up, t>:9 features
+P0350: <b, d, w, cw, dl, o, tl, up, t>:9 features
+P0351: <b, d, w, cw, dl, o, cd, eu, up, t>:10 features
+P0352: <b, d, w, cw, dl, o, cd, tl>:8 features
+P0353: <b, d, w, cw, dl, o, cd, eu>:8 features
+P0354: <b, d, w, cw, dl, o, cd, us>:8 features
+P0355: <b, d, w, cw, dl, o, cd, us, up>:9 features
+P0356: <b, d, w, cw, dl, o, cd, tl, up>:9 features
+P0357: <b, d, w, cw, dl, o, cd, eu, up>:9 features
+P0358: <b, d, w, cw, dl, o, cd, us, up, t>:10 features
+P0359: <b, d, w, cw, dl, o, cd, tl, t>:9 features
+P0360: <b, d, w, cw, dl, o, cd, eu, t>:9 features
+P0361: <b, d, w, cw, dl, o, cd, us, t>:9 features
+P0362: <b, d, w, cw, dl, o, cd, i, tl, up, t>:11 features
+P0363: <b, d, w, cw, dl, i, tl>:7 features
+P0364: <b, d, w, cw, dl, i, eu>:7 features
+P0365: <b, d, w, cw, dl, i, us>:7 features
+P0366: <b, d, w, cw, dl, i, us, up>:8 features
+P0367: <b, d, w, cw, dl, i, tl, up>:8 features
+P0368: <b, d, w, cw, dl, i, eu, up>:8 features
+P0369: <b, d, w, cw, dl, i, us, up, t>:9 features
+P0370: <b, d, w, cw, dl, i, tl, t>:8 features
+P0371: <b, d, w, cw, dl, i, eu, t>:8 features
+P0372: <b, d, w, cw, dl, i, us, t>:8 features
+P0373: <b, d, w, cw, dl, i, eu, up, t>:9 features
+P0374: <b, d, w, cw, dl, i, tl, up, t>:9 features
+P0375: <b, d, w, cw, dl, cd, i, eu, up, t>:10 features
+P0376: <b, d, w, cw, dl, cd, i, tl>:8 features
+P0377: <b, d, w, cw, dl, cd, i, eu>:8 features
+P0378: <b, d, w, cw, dl, cd, i, us>:8 features
+P0379: <b, d, w, cw, dl, cd, i, us, up>:9 features
+P0380: <b, d, w, cw, dl, cd, i, tl, up>:9 features
+P0381: <b, d, w, cw, dl, cd, i, eu, up>:9 features
+P0382: <b, d, w, cw, dl, cd, i, us, up, t>:10 features
+P0383: <b, d, w, cw, dl, cd, i, tl, t>:9 features
+P0384: <b, d, w, cw, dl, cd, i, eu, t>:9 features
+P0385: <b, d, w, cw, dl, cd, i, us, t>:9 features
+P0386: <b, d, w, cw, dl, cd, i, tl, up, t>:10 features
+P0387: <b, d, w, cw, dl, cd, c, i, tl, up, t>:11 features
+P0388: <b, d, w, cw, dl, c, i, tl>:8 features
+P0389: <b, d, w, cw, dl, c, i, eu>:8 features
+P0390: <b, d, w, cw, dl, c, i, us>:8 features
+P0391: <b, d, w, cw, dl, c, i, us, up>:9 features
+P0392: <b, d, w, cw, dl, c, i, tl, up>:9 features
+P0393: <b, d, w, cw, dl, c, i, eu, up>:9 features
+P0394: <b, d, w, cw, dl, c, i, us, up, t>:10 features
+P0395: <b, d, w, cw, dl, c, i, tl, t>:9 features
+P0396: <b, d, w, cw, dl, c, i, eu, t>:9 features
+P0397: <b, d, w, cw, dl, c, i, us, t>:9 features
+P0398: <b, d, w, cw, dl, c, i, eu, up, t>:10 features
+P0399: <b, d, w, cw, dl, c, i, tl, up, t>:10 features
+P0400: <b, d, w, cw, dl, cd, c, i, eu, up, t>:11 features
+P0401: <b, d, w, cw, dl, cd, c, i, tl>:9 features
+P0402: <b, d, w, cw, dl, cd, c, i, eu>:9 features
+P0403: <b, d, w, cw, dl, cd, c, i, us>:9 features
+P0404: <b, d, w, cw, dl, cd, c, i, us, up>:10 features
+P0405: <b, d, w, cw, dl, cd, c, i, tl, up>:10 features
+P0406: <b, d, w, cw, dl, cd, c, i, eu, up>:10 features
+P0407: <b, d, w, cw, dl, cd, c, i, us, up, t>:11 features
+P0408: <b, d, w, cw, dl, cd, c, i, tl, t>:10 features
+P0409: <b, d, w, cw, dl, cd, c, i, eu, t>:10 features
+P0410: <b, d, w, cw, dl, cd, c, i, us, t>:10 features
+P0411: <b, d, w, cw, dl, o, i, tl, up, t>:10 features
+P0412: <b, d, w, cw, dl, o, i, tl>:8 features
+P0413: <b, d, w, cw, dl, o, i, eu>:8 features
+P0414: <b, d, w, cw, dl, o, i, us>:8 features
+P0415: <b, d, w, cw, dl, o, i, us, up>:9 features
+P0416: <b, d, w, cw, dl, o, i, tl, up>:9 features
+P0417: <b, d, w, cw, dl, o, i, eu, up>:9 features
+P0418: <b, d, w, cw, dl, o, i, us, up, t>:10 features
+P0419: <b, d, w, cw, dl, o, i, tl, t>:9 features
+P0420: <b, d, w, cw, dl, o, i, eu, t>:9 features
+P0421: <b, d, w, cw, dl, o, i, us, t>:9 features
+P0422: <b, d, w, cw, dl, o, i, eu, up, t>:10 features
+P0423: <b, d, w, cw, dl, o, cd, i, eu, up, t>:11 features
+P0424: <b, d, w, cw, dl, o, cd, i, tl>:9 features
+P0425: <b, d, w, cw, dl, o, cd, i, eu>:9 features
+P0426: <b, d, w, cw, dl, o, cd, i, us>:9 features
+P0427: <b, d, w, cw, dl, o, cd, i, us, up>:10 features
+P0428: <b, d, w, cw, dl, o, cd, i, tl, up>:10 features
+P0429: <b, d, w, cw, dl, o, cd, i, eu, up>:10 features
+P0430: <b, d, w, cw, dl, o, cd, i, us, up, t>:11 features
+P0431: <b, d, w, cw, dl, o, cd, i, tl, t>:10 features
+P0432: <b, d, w, cw, dl, o, cd, i, eu, t>:10 features
+P0433: <b, d, w, cw, dl, o, cd, i, us, t>:10 features
+P0434: <b, d, w, cw, dl, o, cd, i, ie, tl, up, t>:12 features
+P0435: <b, d, w, cw, dl, i, ie, tl>:8 features
+P0436: <b, d, w, cw, dl, i, ie, eu>:8 features
+P0437: <b, d, w, cw, dl, i, ie, us>:8 features
+P0438: <b, d, w, cw, dl, i, ie, us, up>:9 features
+P0439: <b, d, w, cw, dl, i, ie, tl, up>:9 features
+P0440: <b, d, w, cw, dl, i, ie, eu, up>:9 features
+P0441: <b, d, w, cw, dl, i, ie, us, up, t>:10 features
+P0442: <b, d, w, cw, dl, i, ie, tl, t>:9 features
+P0443: <b, d, w, cw, dl, i, ie, eu, t>:9 features
+P0444: <b, d, w, cw, dl, i, ie, us, t>:9 features
+P0445: <b, d, w, cw, dl, i, ie, eu, up, t>:10 features
+P0446: <b, d, w, cw, dl, i, ie, tl, up, t>:10 features
+P0447: <b, d, w, cw, dl, cd, i, ie, eu, up, t>:11 features
+P0448: <b, d, w, cw, dl, cd, i, ie, tl>:9 features
+P0449: <b, d, w, cw, dl, cd, i, ie, eu>:9 features
+P0450: <b, d, w, cw, dl, cd, i, ie, us>:9 features
+P0451: <b, d, w, cw, dl, cd, i, ie, us, up>:10 features
+P0452: <b, d, w, cw, dl, cd, i, ie, tl, up>:10 features
+P0453: <b, d, w, cw, dl, cd, i, ie, eu, up>:10 features
+P0454: <b, d, w, cw, dl, cd, i, ie, us, up, t>:11 features
+P0455: <b, d, w, cw, dl, cd, i, ie, tl, t>:10 features
+P0456: <b, d, w, cw, dl, cd, i, ie, eu, t>:10 features
+P0457: <b, d, w, cw, dl, cd, i, ie, us, t>:10 features
+P0458: <b, d, w, cw, dl, cd, i, ie, tl, up, t>:11 features
+P0459: <b, d, w, cw, dl, c, i, ie, tl, up, t>:11 features
+P0460: <b, d, w, cw, dl, c, i, ie, tl>:9 features
+P0461: <b, d, w, cw, dl, c, i, ie, eu>:9 features
+P0462: <b, d, w, cw, dl, c, i, ie, us>:9 features
+P0463: <b, d, w, cw, dl, c, i, ie, us, up>:10 features
+P0464: <b, d, w, cw, dl, c, i, ie, tl, up>:10 features
+P0465: <b, d, w, cw, dl, c, i, ie, eu, up>:10 features
+P0466: <b, d, w, cw, dl, c, i, ie, us, up, t>:11 features
+P0467: <b, d, w, cw, dl, c, i, ie, tl, t>:10 features
+P0468: <b, d, w, cw, dl, c, i, ie, eu, t>:10 features
+P0469: <b, d, w, cw, dl, c, i, ie, us, t>:10 features
+P0470: <b, d, w, cw, dl, c, i, ie, eu, up, t>:11 features
+P0471: <b, d, w, cw, dl, cd, c, i, ie, eu, up, t>:12 features
+P0472: <b, d, w, cw, dl, cd, c, i, ie, tl>:10 features
+P0473: <b, d, w, cw, dl, cd, c, i, ie, eu>:10 features
+P0474: <b, d, w, cw, dl, cd, c, i, ie, us>:10 features
+P0475: <b, d, w, cw, dl, cd, c, i, ie, us, up>:11 features
+P0476: <b, d, w, cw, dl, cd, c, i, ie, tl, up>:11 features
+P0477: <b, d, w, cw, dl, cd, c, i, ie, eu, up>:11 features
+P0478: <b, d, w, cw, dl, cd, c, i, ie, us, up, t>:12 features
+P0479: <b, d, w, cw, dl, cd, c, i, ie, tl, t>:11 features
+P0480: <b, d, w, cw, dl, cd, c, i, ie, eu, t>:11 features
+P0481: <b, d, w, cw, dl, cd, c, i, ie, us, t>:11 features
+P0482: <b, d, w, cw, dl, o, i, ie, tl, up, t>:11 features
+P0483: <b, d, w, cw, dl, o, i, ie, tl>:9 features
+P0484: <b, d, w, cw, dl, o, i, ie, eu>:9 features
+P0485: <b, d, w, cw, dl, o, i, ie, us>:9 features
+P0486: <b, d, w, cw, dl, o, i, ie, us, up>:10 features
+P0487: <b, d, w, cw, dl, o, i, ie, tl, up>:10 features
+P0488: <b, d, w, cw, dl, o, i, ie, eu, up>:10 features
+P0489: <b, d, w, cw, dl, o, i, ie, us, up, t>:11 features
+P0490: <b, d, w, cw, dl, o, i, ie, tl, t>:10 features
+P0491: <b, d, w, cw, dl, o, i, ie, eu, t>:10 features
+P0492: <b, d, w, cw, dl, o, i, ie, us, t>:10 features
+P0493: <b, d, w, cw, dl, o, i, ie, eu, up, t>:11 features
+P0494: <b, d, w, cw, dl, o, cd, i, ie, eu, up, t>:12 features
+P0495: <b, d, w, cw, dl, o, cd, i, ie, tl>:10 features
+P0496: <b, d, w, cw, dl, o, cd, i, ie, eu>:10 features
+P0497: <b, d, w, cw, dl, o, cd, i, ie, us>:10 features
+P0498: <b, d, w, cw, dl, o, cd, i, ie, us, up>:11 features
+P0499: <b, d, w, cw, dl, o, cd, i, ie, tl, up>:11 features
+P0500: <b, d, w, cw, dl, o, cd, i, ie, eu, up>:11 features
+P0501: <b, d, w, cw, dl, o, cd, i, ie, us, up, t>:12 features
+P0502: <b, d, w, cw, dl, o, cd, i, ie, tl, t>:11 features
+P0503: <b, d, w, cw, dl, o, cd, i, ie, eu, t>:11 features
+P0504: <b, d, w, cw, dl, o, cd, i, ie, us, t>:11 features
+Total Valid Products in SPL: 504
+Total Sampled Products: 504
+--------------------------------------------------

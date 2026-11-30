@@ -18,7 +18,7 @@ import java.util.Map;
 /**
  * Minimal FeatureIDE feature-model XML to DIMACS exporter.
  *
- * <p>Handles the subset of FeatureIDE schema actually used by the user's
+ * <p>Handles the subset of FeatureIDE schema actually used by the
  * bundled SPLs:
  * <ul>
  *   <li>{@code <and>} groups — each child is mandatory or optional per its
@@ -30,7 +30,7 @@ import java.util.Map;
  *   <li>{@code mandatory="true"} on children of an {@code <and>} parent.</li>
  *   <li>{@code abstract="true"} flag — abstract features participate in
  *       the SAT encoding as boolean variables just like concrete features
- *       (matches the user's existing SVM / Tesla DIMACS files).</li>
+ *       (matches the existing SVM / Tesla DIMACS files).</li>
  *   <li>{@code <constraints>}: {@code <imp>} (implication), {@code <eq>}
  *       (biconditional), {@code <not>}, {@code <var>}, {@code <disj>},
  *       {@code <conj>}.</li>
@@ -71,14 +71,14 @@ public final class FeatureIdeToDimacsExporter {
             throw new IOException("No root feature element under <struct>");
         }
         // Assign sequential IDs by DFS so the root gets id 1, matching the
-        // user's existing DIMACS files.
+        // existing DIMACS files.
         assignIds(root);
         // Root is mandatory: always selected.
         addClause(idOf(root));
         // Walk the tree and emit structural clauses.
         encodeStructure(root, null);
         // "At-least-one optional concrete feature" clause — ports the
-        // user's ESG-Fx-side SATSolverGenerationFromFeatureModel
+        // ESG-Fx-side SATSolverGenerationFromFeatureModel
         // .addOptionalConcreteFeatureClauses logic (their thesis +
         // published-paper convention). Excludes the root-only trivial
         // product without spuriously rejecting any product that selects
@@ -96,7 +96,7 @@ public final class FeatureIdeToDimacsExporter {
 
     /**
      * Emits a single clause {@code f_1 ∨ f_2 ∨ … ∨ f_k} where the
-     * features are exactly the user's ESG-Fx
+     * features are exactly the ESG-Fx
      * {@code optionalConcreteFeatures} set (from
      * {@code SATSolverGenerationFromFeatureModel.addFeatureClauses /
      * addMandatoryORFeatureClauses / addOptionalORFeatureClauses}).
@@ -259,7 +259,7 @@ public final class FeatureIdeToDimacsExporter {
         // "abstract -> at least one child". An abstract feature has no
         // semantic meaning of its own; it is only "selected" when at
         // least one descendant is. This is exactly the FeatureIDE
-        // semantics that the user's prior published study relies on.
+        // semantics that the earlier ESG-Fx study relies on.
         // The constraint is redundant for <or> / <alt> (which already
         // require at least one child if selected) but matters for
         // abstract <and> features whose children are all optional —

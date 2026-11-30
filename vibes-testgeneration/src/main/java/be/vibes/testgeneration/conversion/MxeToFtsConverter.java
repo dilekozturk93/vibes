@@ -256,7 +256,7 @@ public class MxeToFtsConverter {
             }
             // Synthetic "__end__" transition for any non-init class whose
             // representative has at least one ]-edge in the original ESG.
-            // This is the back-to-INIT analogue of the user's ESG-Fx-side
+            // This is the back-to-INIT analogue of the ESG-Fx-side
             // "]-->[" rewiring: it makes the FTS strongly connected even
             // when the ESG-vertex has BOTH ]-edges and non-]-edges (mixed
             // terminal). Without this, Elevator's FTS — every event of

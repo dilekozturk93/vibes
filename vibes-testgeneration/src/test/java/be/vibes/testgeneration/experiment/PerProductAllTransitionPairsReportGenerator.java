@@ -150,7 +150,7 @@ public final class PerProductAllTransitionPairsReportGenerator {
                 + "structural pruning) operating on the obsolete `be.unamur.transitionsystem.*` "
                 + "namespace; it does not contain anything for pair-graph / k-tuple coverage "
                 + "transformation and is dormant. The L=2 pair graph here is the FTS analog of "
-                + "the ESG-Fx-side `TransformedESGFxGenerator` (from the user's prior published "
+                + "the ESG-Fx-side `TransformedESGFxGenerator` (from the earlier "
                 + "study); we re-implement against the current `be.vibes.ts.*` types directly.\n\n");
         md.write("**Reduction insight.** The pair-coverage problem on FTS *F* reduces to the "
                 + "edge-coverage problem on a transformed FTS *P(F)* — the *pair graph*. A "
@@ -310,7 +310,7 @@ public final class PerProductAllTransitionPairsReportGenerator {
         // set even if their underlying TestCases were structurally different
         // (e.g. two trips that both display as "open mailbox" alone, coming
         // from different points in the Hierholzer cycle). The action-pair
-        // criterion is what the user's prior ESG-Fx work measures and what is
+        // criterion is what the earlier ESG-Fx work measures and what is
         // operationally meaningful for SUT testing; the strict transition-pair
         // criterion would keep them, but the displayed test cases would still
         // look identical and confuse readers.
